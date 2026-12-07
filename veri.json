@@ -1,14 +1,14 @@
 {
- "guncelleme": "07.12.2026 16:18",
+ "guncelleme": "07.12.2026 16:50",
  "hisseler": [
   {
    "hisse": "ASELS",
    "son_tarih": "2026-12-07",
-   "kapanis": 334.0,
+   "kapanis": 333.0,
    "direnc": 339.56,
-   "direnc_yuzde": 1.7,
+   "direnc_yuzde": 2.0,
    "destek": 316.45,
-   "destek_yuzde": -5.3,
+   "destek_yuzde": -5.0,
    "direncler": [
     {
      "bas": "2026-05-06",
@@ -53,11 +53,11 @@
   {
    "hisse": "GARAN",
    "son_tarih": "2026-12-07",
-   "kapanis": 137.8,
+   "kapanis": 137.5,
    "direnc": 141.17,
-   "direnc_yuzde": 2.4,
+   "direnc_yuzde": 2.7,
    "destek": 137.3,
-   "destek_yuzde": -0.4,
+   "destek_yuzde": -0.1,
    "direncler": [
     {
      "bas": "2026-02-04",
@@ -95,9 +95,9 @@
   {
    "hisse": "AEFES",
    "son_tarih": "2026-12-07",
-   "kapanis": 15.12,
+   "kapanis": 15.09,
    "direnc": 15.34,
-   "direnc_yuzde": 1.5,
+   "direnc_yuzde": 1.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -129,11 +129,11 @@
   {
    "hisse": "ENKAI",
    "son_tarih": "2026-12-07",
-   "kapanis": 77.95,
+   "kapanis": 77.9,
    "direnc": 81.24,
-   "direnc_yuzde": 4.2,
+   "direnc_yuzde": 4.3,
    "destek": 76.71,
-   "destek_yuzde": -1.6,
+   "destek_yuzde": -1.5,
    "direncler": [
     {
      "bas": "2026-05-08",
@@ -175,11 +175,11 @@
   {
    "hisse": "TUPRS",
    "son_tarih": "2026-12-07",
-   "kapanis": 333.5,
+   "kapanis": 334.0,
    "direnc": 351.99,
-   "direnc_yuzde": 5.5,
+   "direnc_yuzde": 5.4,
    "destek": 320.59,
-   "destek_yuzde": -3.9,
+   "destek_yuzde": -4.0,
    "direncler": [
     {
      "bas": "2026-09-21",
@@ -221,11 +221,11 @@
   {
    "hisse": "FROTO",
    "son_tarih": "2026-12-07",
-   "kapanis": 65.75,
+   "kapanis": 65.35,
    "direnc": 69.71,
-   "direnc_yuzde": 6.0,
+   "direnc_yuzde": 6.7,
    "destek": 65.3,
-   "destek_yuzde": -0.7,
+   "destek_yuzde": -0.1,
    "direncler": [
     {
      "bas": "2026-02-16",
@@ -256,7 +256,7 @@
   {
    "hisse": "BIMAS",
    "son_tarih": "2026-12-07",
-   "kapanis": 364.25,
+   "kapanis": 364.0,
    "direnc": 388.51,
    "direnc_yuzde": 6.7,
    "destek": 362.3,
@@ -322,11 +322,11 @@
   {
    "hisse": "EREGL",
    "son_tarih": "2026-12-07",
-   "kapanis": 30.2,
+   "kapanis": 30.14,
    "direnc": 33.03,
-   "direnc_yuzde": 9.4,
+   "direnc_yuzde": 9.6,
    "destek": 28.8,
-   "destek_yuzde": -4.6,
+   "destek_yuzde": -4.4,
    "direncler": [
     {
      "bas": "2026-07-23",
@@ -349,15 +349,15 @@
   },
   {
    "hisse": "AKBNKAHGAZ",
-   "hata": "API Error: TradingView error: ['cs_vd34yx46w72f', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_s7l6zj0hf4g6', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
    "hisse": "AGHOL",
    "son_tarih": "2026-12-07",
-   "kapanis": 23.16,
+   "kapanis": 23.02,
    "direnc": 30.41,
-   "direnc_yuzde": 31.3,
+   "direnc_yuzde": 32.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -382,9 +382,9 @@
   {
    "hisse": "AKCNS",
    "son_tarih": "2026-12-07",
-   "kapanis": 158.0,
+   "kapanis": 158.2,
    "direnc": 191.65,
-   "direnc_yuzde": 21.3,
+   "direnc_yuzde": 21.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -413,7 +413,7 @@
   {
    "hisse": "AKFYE",
    "son_tarih": "2026-12-07",
-   "kapanis": 2.67,
+   "kapanis": 2.64,
    "direnc": null,
    "direnc_yuzde": null,
    "destek": null,
@@ -424,17 +424,17 @@
   },
   {
    "hisse": "AKSAAKSEN",
-   "hata": "API Error: TradingView error: ['cs_r3r4navjztro', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_4f5say7o6u7m', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
    "hisse": "ALARK",
    "son_tarih": "2026-12-07",
-   "kapanis": 108.4,
+   "kapanis": 108.1,
    "direnc": 111.07,
-   "direnc_yuzde": 2.5,
+   "direnc_yuzde": 2.7,
    "destek": 103.22,
-   "destek_yuzde": -4.8,
+   "destek_yuzde": -4.5,
    "direncler": [
     {
      "bas": "2026-09-09",
@@ -476,9 +476,9 @@
   {
    "hisse": "ALBRK",
    "son_tarih": "2026-12-07",
-   "kapanis": 6.93,
+   "kapanis": 6.88,
    "direnc": 8.63,
-   "direnc_yuzde": 24.5,
+   "direnc_yuzde": 25.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -503,9 +503,9 @@
   {
    "hisse": "ALTNY",
    "son_tarih": "2026-12-07",
-   "kapanis": 10.1,
+   "kapanis": 10.02,
    "direnc": 10.82,
-   "direnc_yuzde": 7.1,
+   "direnc_yuzde": 8.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -547,7 +547,7 @@
   },
   {
    "hisse": "ANHYTANSGR",
-   "hata": "API Error: TradingView error: ['cs_9c48e7vj25h6', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_0wwrrz8gfpx7', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
@@ -598,11 +598,11 @@
   {
    "hisse": "ASTOR",
    "son_tarih": "2026-12-07",
-   "kapanis": 157.2,
+   "kapanis": 155.7,
    "direnc": 167.26,
-   "direnc_yuzde": 6.4,
+   "direnc_yuzde": 7.4,
    "destek": 137.27,
-   "destek_yuzde": -12.7,
+   "destek_yuzde": -11.8,
    "direncler": [
     {
      "bas": "2026-06-03",
@@ -633,11 +633,11 @@
   {
    "hisse": "AYGAZ",
    "son_tarih": "2026-12-07",
-   "kapanis": 243.3,
+   "kapanis": 241.9,
    "direnc": 257.75,
-   "direnc_yuzde": 5.9,
+   "direnc_yuzde": 6.6,
    "destek": 239.05,
-   "destek_yuzde": -1.7,
+   "destek_yuzde": -1.2,
    "direncler": [
     {
      "bas": "2026-09-10",
@@ -674,17 +674,17 @@
   },
   {
    "hisse": "BERABINHO",
-   "hata": "API Error: TradingView error: ['cs_7n74ecjc3zj2', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_stglnswd7uf6', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
    "hisse": "BRSAN",
    "son_tarih": "2026-12-07",
-   "kapanis": 657.0,
+   "kapanis": 653.5,
    "direnc": 704.26,
-   "direnc_yuzde": 7.2,
+   "direnc_yuzde": 7.8,
    "destek": 616.86,
-   "destek_yuzde": -6.1,
+   "destek_yuzde": -5.6,
    "direncler": [
     {
      "bas": "2026-02-10",
@@ -722,9 +722,9 @@
   {
    "hisse": "BRYAT",
    "son_tarih": "2026-12-07",
-   "kapanis": 1113.0,
+   "kapanis": 1109.0,
    "direnc": 1188.84,
-   "direnc_yuzde": 6.8,
+   "direnc_yuzde": 7.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -756,9 +756,9 @@
   {
    "hisse": "BTCIM",
    "son_tarih": "2026-12-07",
-   "kapanis": 1.63,
+   "kapanis": 1.62,
    "direnc": 1.79,
-   "direnc_yuzde": 9.8,
+   "direnc_yuzde": 10.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
