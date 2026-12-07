@@ -2,7 +2,7 @@ name: Günlük tarama
 
 on:
   schedule:
-    - cron: "*/10 7-15 * * 1-5"
+    - cron: "7,22,37,52 7-15 * * 1-5"
   workflow_dispatch:
 
 permissions:
