@@ -19,7 +19,11 @@ KIRILIM_GUN = 5   # son kaç işlem gününün kırılımları gösterilsin
 HAFIZA_GUN = 3    # geri dönen kırılımlar kaç gün hatırlansın
 
 HISSELER = ["ASELS", "GARAN", "AEFES", "ENKAI", "TUPRS",
-            "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK"]
+            "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK"
+           "AHGAZ", "AGHOL", "AKCNS", "AKFYE", "AKSA"
+           "AKSEN", "ALARK", "ALBRK", "ALTNY", "ANHYT"
+           "ANSGR", "ARCLK", "ASTOR", "AYGAZ", "BERA"
+           "BINHO", "BRSAN", "BRYAT", "BTCIM", "CANTE"]
 
 TZ = ZoneInfo("Europe/Istanbul")
 SIMDI = datetime.now(TZ)
