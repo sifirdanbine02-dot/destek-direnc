@@ -1,14 +1,14 @@
 {
- "guncelleme": "07.12.2026 17:53",
+ "guncelleme": "07.12.2026 19:14",
  "hisseler": [
   {
    "hisse": "ASELS",
    "son_tarih": "2026-12-07",
-   "kapanis": 333.5,
+   "kapanis": 333.75,
    "direnc": 339.56,
-   "direnc_yuzde": 1.8,
+   "direnc_yuzde": 1.7,
    "destek": 316.45,
-   "destek_yuzde": -5.1,
+   "destek_yuzde": -5.2,
    "direncler": [
     {
      "bas": "2026-05-06",
@@ -53,9 +53,9 @@
   {
    "hisse": "GARAN",
    "son_tarih": "2026-12-07",
-   "kapanis": 137.2,
+   "kapanis": 137.1,
    "direnc": 141.17,
-   "direnc_yuzde": 2.9,
+   "direnc_yuzde": 3.0,
    "destek": 124.13,
    "destek_yuzde": -9.5,
    "direncler": [
@@ -87,7 +87,7 @@
     {
      "tur": "destek",
      "tarih": "2026-12-07",
-     "kapanis": 137.2,
+     "kapanis": 137.1,
      "seviye": 137.3,
      "cizgi_bas": "2026-10-23",
      "cizgi_bit": "2026-11-27",
@@ -99,9 +99,9 @@
   {
    "hisse": "AEFES",
    "son_tarih": "2026-12-07",
-   "kapanis": 15.0,
+   "kapanis": 15.02,
    "direnc": 15.34,
-   "direnc_yuzde": 2.3,
+   "direnc_yuzde": 2.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -133,11 +133,11 @@
   {
    "hisse": "ENKAI",
    "son_tarih": "2026-12-07",
-   "kapanis": 77.35,
+   "kapanis": 77.15,
    "direnc": 81.24,
-   "direnc_yuzde": 5.0,
+   "direnc_yuzde": 5.3,
    "destek": 76.71,
-   "destek_yuzde": -0.8,
+   "destek_yuzde": -0.6,
    "direncler": [
     {
      "bas": "2026-05-08",
@@ -179,11 +179,11 @@
   {
    "hisse": "TUPRS",
    "son_tarih": "2026-12-07",
-   "kapanis": 333.25,
+   "kapanis": 332.5,
    "direnc": 351.99,
-   "direnc_yuzde": 5.6,
+   "direnc_yuzde": 5.9,
    "destek": 320.59,
-   "destek_yuzde": -3.8,
+   "destek_yuzde": -3.6,
    "direncler": [
     {
      "bas": "2026-09-21",
@@ -225,7 +225,7 @@
   {
    "hisse": "FROTO",
    "son_tarih": "2026-12-07",
-   "kapanis": 65.05,
+   "kapanis": 65.0,
    "direnc": 69.71,
    "direnc_yuzde": 7.2,
    "destek": null,
@@ -251,7 +251,7 @@
     {
      "tur": "destek",
      "tarih": "2026-12-07",
-     "kapanis": 65.05,
+     "kapanis": 65.0,
      "seviye": 65.3,
      "cizgi_bas": "2026-10-23",
      "cizgi_bit": "2026-11-26",
@@ -263,11 +263,11 @@
   {
    "hisse": "BIMAS",
    "son_tarih": "2026-12-07",
-   "kapanis": 363.75,
+   "kapanis": 365.75,
    "direnc": 388.51,
-   "direnc_yuzde": 6.8,
+   "direnc_yuzde": 6.2,
    "destek": 362.3,
-   "destek_yuzde": -0.4,
+   "destek_yuzde": -0.9,
    "direncler": [
     {
      "bas": "2026-09-22",
@@ -309,9 +309,9 @@
   {
    "hisse": "THYAO",
    "son_tarih": "2026-12-07",
-   "kapanis": 309.75,
+   "kapanis": 310.5,
    "direnc": 331.23,
-   "direnc_yuzde": 6.9,
+   "direnc_yuzde": 6.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -356,15 +356,15 @@
   },
   {
    "hisse": "AKBNKAHGAZ",
-   "hata": "API Error: TradingView error: ['cs_ynmnm0pcy2rl', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_oztms8a1fj6j', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
    "hisse": "AGHOL",
    "son_tarih": "2026-12-07",
-   "kapanis": 22.92,
+   "kapanis": 22.84,
    "direnc": 30.41,
-   "direnc_yuzde": 32.7,
+   "direnc_yuzde": 33.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -389,9 +389,9 @@
   {
    "hisse": "AKCNS",
    "son_tarih": "2026-12-07",
-   "kapanis": 159.1,
+   "kapanis": 158.6,
    "direnc": 191.65,
-   "direnc_yuzde": 20.5,
+   "direnc_yuzde": 20.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -431,7 +431,7 @@
   },
   {
    "hisse": "AKSAAKSEN",
-   "hata": "API Error: TradingView error: ['cs_sclwkwpp73bi', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_fjnfmecz8rn9', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
@@ -483,9 +483,9 @@
   {
    "hisse": "ALBRK",
    "son_tarih": "2026-12-07",
-   "kapanis": 6.83,
+   "kapanis": 6.79,
    "direnc": 8.63,
-   "direnc_yuzde": 26.4,
+   "direnc_yuzde": 27.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -554,15 +554,15 @@
   },
   {
    "hisse": "ANHYTANSGR",
-   "hata": "API Error: TradingView error: ['cs_kq1520newdb7', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_km0r596ut957', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
    "hisse": "ARCLK",
    "son_tarih": "2026-12-07",
-   "kapanis": 58.4,
+   "kapanis": 58.55,
    "direnc": 64.18,
-   "direnc_yuzde": 9.9,
+   "direnc_yuzde": 9.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -605,9 +605,9 @@
   {
    "hisse": "ASTOR",
    "son_tarih": "2026-12-07",
-   "kapanis": 155.7,
+   "kapanis": 155.6,
    "direnc": 167.26,
-   "direnc_yuzde": 7.4,
+   "direnc_yuzde": 7.5,
    "destek": 137.27,
    "destek_yuzde": -11.8,
    "direncler": [
@@ -681,17 +681,17 @@
   },
   {
    "hisse": "BERABINHO",
-   "hata": "API Error: TradingView error: ['cs_ys3v6q7e8nc1', 'ser_1', 'invalid symbol']",
+   "hata": "API Error: TradingView error: ['cs_q9qfbsd6iv1w', 'ser_1', 'invalid symbol']",
    "kirilimlar": []
   },
   {
    "hisse": "BRSAN",
    "son_tarih": "2026-12-07",
-   "kapanis": 652.0,
+   "kapanis": 647.5,
    "direnc": 704.26,
-   "direnc_yuzde": 8.0,
+   "direnc_yuzde": 8.8,
    "destek": 616.86,
-   "destek_yuzde": -5.4,
+   "destek_yuzde": -4.7,
    "direncler": [
     {
      "bas": "2026-02-10",
@@ -729,9 +729,9 @@
   {
    "hisse": "BRYAT",
    "son_tarih": "2026-12-07",
-   "kapanis": 1114.0,
+   "kapanis": 1111.0,
    "direnc": 1188.84,
-   "direnc_yuzde": 6.7,
+   "direnc_yuzde": 7.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -763,9 +763,9 @@
   {
    "hisse": "BTCIM",
    "son_tarih": "2026-12-07",
-   "kapanis": 1.6,
+   "kapanis": 1.65,
    "direnc": 1.79,
-   "direnc_yuzde": 11.9,
+   "direnc_yuzde": 8.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -797,9 +797,9 @@
   {
    "hisse": "CANTE",
    "son_tarih": "2026-12-07",
-   "kapanis": 0.83,
+   "kapanis": 0.82,
    "direnc": 0.9,
-   "direnc_yuzde": 8.4,
+   "direnc_yuzde": 9.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
