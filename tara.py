@@ -19,11 +19,25 @@ KIRILIM_GUN = 5   # son kaç işlem gününün kırılımları gösterilsin
 HAFIZA_GUN = 3    # geri dönen kırılımlar kaç gün hatırlansın
 
 HISSELER = ["ASELS", "GARAN", "AEFES", "ENKAI", "TUPRS",
-            "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK"
-           "AHGAZ", "AGHOL", "AKCNS", "AKFYE", "AKSA"
-           "AKSEN", "ALARK", "ALBRK", "ALTNY", "ANHYT"
-           "ANSGR", "ARCLK", "ASTOR", "AYGAZ", "BERA"
-           "BINHO", "BRSAN", "BRYAT", "BTCIM", "CANTE"]
+            "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK",
+           "AHGAZ", "AGHOL", "AKCNS", "AKFYE", "AKSA",
+           "AKSEN", "ALARK", "ALBRK", "ALTNY", "ANHYT",
+           "ANSGR", "ARCLK", "ASTOR", "AYGAZ", "BERA",
+           "BINHO", "BRSAN", "BRYAT", "BTCIM", "CANTE",
+           "CCOLA", "CIMSA", "CVKMD", "CWENE", "DOAS",
+           "DOHOL", "ECILC", "ECZYT", "EGEEN", "EGGUB",
+           "EKGYO", "ENERY", "ENJSA", "ENTRA", "EUREN",
+           "FENER", "GLRMK", "GRSEL", "GUBRF", "GWIND",
+           "HALKB", "HEKTS", "ISCTR", "ISDMR", "ISMEN",
+           "KARSN", "KATMR", "KCAER", "KCHOL", "KORDS",
+           "KRDMD", "LMKDC", "MAVI", "MGROS", "MPARK",
+           "OBAMS", "ODAS", "OTKAR", "OYAKC", "PAHOL",
+           "PETKM", "PGSUS", "RGYAS", "RYSAS", "SAHOL,
+           "SASA", "SISE", "SNGYO", "SOKM", "TABGD",
+           "TAVHL", "TCELL", "TCKRC", "TKFEN", "TOASO",
+           "TRALT", "TRENJ", "TRGYO", "TRMET", "TSKB",
+           "TTKOM", "TTRAK", "TUKAS", "TURSG", "ULKER",
+           "VAKBN", "VESTL", "YKBNK", "ZOREN"]
 
 TZ = ZoneInfo("Europe/Istanbul")
 SIMDI = datetime.now(TZ)
