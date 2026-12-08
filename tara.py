@@ -12,7 +12,8 @@ SOL, SAG = 3, 3
 PIVOT_SAYISI = 25
 MIN_ARALIK = 10
 MIN_FARK = 2.0
-TOL = 0.006
+TOLERANSLAR = {"siki": 0.0, "esnek": 0.006}   # iki ayarla da hesaplanır
+EPS = 1e-9   # kayan nokta gürültüsüne karşı
 MAX_CIZGI = 3
 
 KIRILIM_GUN = 5   # son kaç işlem gününün kırılımları gösterilsin
@@ -32,7 +33,7 @@ SIMDI_STR = SIMDI.strftime("%d.%m.%Y %H:%M")
 
 
 def hesapla(df, sol=SOL, sag=SAG, pivot_sayisi=PIVOT_SAYISI, min_aralik=MIN_ARALIK,
-            min_fark=MIN_FARK, tol=TOL, max_cizgi=MAX_CIZGI):
+            min_fark=MIN_FARK, tol=0.006, max_cizgi=MAX_CIZGI):
     H = df["High"].values; L = df["Low"].values; C = df["Close"].values
     n = len(df)
     tepeler, dipler = [], []
@@ -48,8 +49,8 @@ def hesapla(df, sol=SOL, sag=SAG, pivot_sayisi=PIVOT_SAYISI, min_aralik=MIN_ARAL
         j = np.arange(bas, t + 1)
         seviye = y1 + e * (j - x1)
         if direnc:
-            return not np.any(H[bas:t + 1] > seviye * (1 + tol))
-        return not np.any(L[bas:t + 1] < seviye * (1 - tol))
+            return not np.any(H[bas:t + 1] > seviye * (1 + tol) * (1 + EPS))
+        return not np.any(L[bas:t + 1] < seviye * (1 - tol) * (1 - EPS))
 
     for t in range(n):
         i = t - sag
@@ -114,8 +115,38 @@ def bugunku(df, c):
     return c[1] + (c[3] - c[1]) / (c[2] - c[0]) * (son - c[0])
 
 
-def cizgi_bilgisi(df, c):
+def ayar_adi(adlar):
+    return "ikisi" if len(adlar) > 1 else next(iter(adlar))
+
+
+def birlestir(listeler):
+    """{"siki": [cizgi...], "esnek": [...]} -> [(cizgi, {ayarlar})] (aynı çizgi tek sayılır)"""
+    harita = {}
+    for ad, cizgiler in listeler.items():
+        for c in cizgiler:
+            k = (c[0], c[2])
+            if k in harita:
+                harita[k][1].add(ad)
+            else:
+                harita[k] = [c, {ad}]
+    return list(harita.values())
+
+
+def olaylari_birlestir(listeler):
+    harita = {}
+    for ad, olaylar in listeler.items():
+        for (t, tur, c, seviye) in olaylar:
+            k = (t, tur, c[0], c[2])
+            if k in harita:
+                harita[k][4].add(ad)
+            else:
+                harita[k] = [t, tur, c, seviye, {ad}]
+    return list(harita.values())
+
+
+def cizgi_bilgisi(df, c, adlar):
     return {
+        "ayar": ayar_adi(adlar),
         "bas": str(df.index[c[0]].date()),
         "bas_fiyat": round(float(c[1]), 2),
         "bit": str(df.index[c[2]].date()),
@@ -150,18 +181,22 @@ for sembol in HISSELER:
     try:
         v = bp.Ticker(sembol).history(period="5y", interval="1d")
         v = v[["High", "Low", "Close"]].dropna()
-        d, s, olaylar = hesapla(v)
+        D, S, O = {}, {}, {}
+        for ad, tol in TOLERANSLAR.items():
+            D[ad], S[ad], O[ad] = hesapla(v, tol=tol)
         n = len(v)
         kapanis = float(v["Close"].iloc[-1])
-        dr = [cizgi_bilgisi(v, c) for c in d]
-        ds = [cizgi_bilgisi(v, c) for c in s]
+        dr = [cizgi_bilgisi(v, c, a) for c, a in birlestir(D)]
+        ds = [cizgi_bilgisi(v, c, a) for c, a in birlestir(S)]
+        olaylar = olaylari_birlestir(O)
         yd = min((x["bugun"] for x in dr), default=None)
         ys = max((x["bugun"] for x in ds), default=None)
 
         yeni = []
-        for (t, tur, c, seviye) in olaylar:
+        for (t, tur, c, seviye, adlar) in olaylar:
             if t >= n - KIRILIM_GUN:
                 yeni.append({
+                    "ayar": ayar_adi(adlar),
                     "tur": tur,   # direnc = yukarı kırılım, destek = aşağı kırılım
                     "tarih": str(v.index[t].date()),
                     "kapanis": round(float(v["Close"].iloc[t]), 2),
