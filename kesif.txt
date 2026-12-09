@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/runner/work/destek-direnc/destek-direnc/kesif.py", line 11, in <module>
+    gelir = h.get_income_stmt(quarterly=True, last_n="all")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Ticker.get_income_stmt() got an unexpected keyword argument 'last_n'
+borsapy: 0.6.0
+SEKTÖR: TEKNOLOJİ | TEKNOLOJİ
