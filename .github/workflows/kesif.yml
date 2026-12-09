@@ -1,0 +1,51 @@
+name: Bilanço keşfi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kesif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install borsapy pandas
+      - name: Veriyi çek
+        run: |
+          cat > kesif.py << 'EOF'
+          import traceback
+          import borsapy as bp
+          import pandas as pd
+          pd.set_option("display.width", 250)
+          pd.set_option("display.max_columns", 40)
+          pd.set_option("display.max_rows", 400)
+          try:
+              print("borsapy:", bp.__version__)
+              h = bp.Ticker("ASELS")
+              print("SEKTÖR:", h.info.get("sector"), "|", h.info.get("industry"))
+              gelir = h.get_income_stmt(quarterly=True, last_n="all")
+              bilanco = h.get_balance_sheet(quarterly=True, last_n="all")
+              print("GELİR boyut:", gelir.shape)
+              print("GELİR sütunlar:", list(gelir.columns))
+              print("GELİR satırlar:", list(gelir.index))
+              print(gelir.iloc[:12, :6])
+              print("BİLANÇO boyut:", bilanco.shape)
+              print("BİLANÇO sütunlar:", list(bilanco.columns))
+              print("BİLANÇO satırlar:", list(bilanco.index))
+              print(bilanco.iloc[:8, :4])
+          except Exception:
+              traceback.print_exc()
+          EOF
+          python kesif.py > kesif.txt 2>&1 || true
+      - name: Sonucu kaydet
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add kesif.txt
+          git commit -m "Keşif sonucu" || true
+          git push
