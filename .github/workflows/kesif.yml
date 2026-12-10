@@ -14,34 +14,60 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install borsapy pandas
-      - name: Veriyi çek
+      - name: Kur ve veriyi çek
         run: |
           cat > kesif.py << 'EOF'
           import traceback
-          import borsapy as bp
           import pandas as pd
           pd.set_option("display.width", 250)
           pd.set_option("display.max_columns", 40)
           pd.set_option("display.max_rows", 400)
+
+          def bolum(b):
+              print("\n=== " + b + " ===")
+
+          bolum("1) borsapy")
           try:
-              print("borsapy:", bp.__version__)
+              import borsapy as bp
+              print("sürüm:", bp.__version__)
               h = bp.Ticker("ASELS")
-              print("SEKTÖR:", h.info.get("sector"), "|", h.info.get("industry"))
-              gelir = h.get_income_stmt(quarterly=True, last_n="all")
-              bilanco = h.get_balance_sheet(quarterly=True, last_n="all")
-              print("GELİR boyut:", gelir.shape)
-              print("GELİR sütunlar:", list(gelir.columns))
-              print("GELİR satırlar:", list(gelir.index))
-              print(gelir.iloc[:12, :6])
-              print("BİLANÇO boyut:", bilanco.shape)
-              print("BİLANÇO sütunlar:", list(bilanco.columns))
-              print("BİLANÇO satırlar:", list(bilanco.index))
-              print(bilanco.iloc[:8, :4])
+              print("sektör:", h.info.get("sector"), "|", h.info.get("industry"))
+              for ad in ["get_income_stmt", "get_balance_sheet"]:
+                  for kw in [{"quarterly": True, "last_n": "all"}, {"quarterly": True}]:
+                      try:
+                          df = getattr(h, ad)(**kw)
+                          print(ad, kw, "-> boyut", df.shape)
+                          print("sütunlar:", list(df.columns)[:12])
+                          print("satırlar:", list(df.index)[:90])
+                          print(df.iloc[:10, :6])
+                          break
+                      except Exception as e:
+                          print(ad, kw, "-> HATA:", type(e).__name__, str(e)[:150])
+          except Exception:
+              traceback.print_exc()
+
+          bolum("2) Doğrudan İş Yatırım")
+          try:
+              import httpx
+              url = ("https://www.isyatirim.com.tr/_layouts/15/IsYatirim.Website/Common/Data.aspx/MaliTablo"
+                     "?companyCode=ASELS&exchange=TRY&financialGroup=XI_29"
+                     "&year1=2025&period1=9&year2=2025&period2=6&year3=2025&period3=3&year4=2024&period4=12")
+              r = httpx.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+              print("durum:", r.status_code)
+              kayitlar = r.json().get("value", [])
+              print("kayıt sayısı:", len(kayitlar))
+              for k in kayitlar:
+                  print(k.get("itemCode"), "|", k.get("itemDescTr"), "|", k.get("value1"), "|", k.get("value2"), "|", k.get("value3"), "|", k.get("value4"))
           except Exception:
               traceback.print_exc()
           EOF
-          python kesif.py > kesif.txt 2>&1 || true
+          python --version > kesif.txt
+          echo "=== pip: tradingview-screener sürümleri ===" >> kesif.txt
+          pip index versions tradingview-screener >> kesif.txt 2>&1 || true
+          echo "=== pip: borsapy>=0.11 kurulum denemesi ===" >> kesif.txt
+          pip install "borsapy>=0.11" pandas httpx 2>&1 | tail -n 8 >> kesif.txt || true
+          pip install borsapy pandas httpx -q 2>&1 | tail -n 3 >> kesif.txt || true
+          python kesif.py >> kesif.txt 2>&1 || true
       - name: Sonucu kaydet
         run: |
           git config user.name "github-actions"
