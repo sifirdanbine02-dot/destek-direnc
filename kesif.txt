@@ -1,89 +1,43 @@
-Python 3.11.18
-=== pip: tradingview-screener sürümleri ===
-ERROR: No matching distribution found for tradingview-screener
-=== pip: borsapy>=0.11 kurulum denemesi ===
-Collecting pydantic>=2.0.0 (from borsapy>=0.11)
-  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
-Collecting pymupdf4llm>=0.2.9 (from borsapy>=0.11)
-  Downloading pymupdf4llm-2.2-py3-none-any.whl.metadata (648 bytes)
-Collecting rich>=13.0.0 (from borsapy>=0.11)
-  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
-ERROR: Could not find a version that satisfies the requirement tradingview-screener>=3.0.0 (from borsapy) (from versions: none)
-ERROR: No matching distribution found for tradingview-screener>=3.0.0 (from borsapy)
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
-    yield
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
-    resp = self._pool.handle_request(req)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
-    raise exc from None
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
-    response = connection.handle_request(
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
-    return self._connection.handle_request(request)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
-    raise exc
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
-    ) = self._receive_response_headers(**kwargs)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
-    event = self._receive_event(timeout=timeout)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
-    data = self._network_stream.read(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 126, in read
-    with map_exceptions(exc_map):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py", line 158, in __exit__
-    self.gen.throw(typ, value, traceback)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
-    raise to_exc(exc) from exc
-httpcore.ReadTimeout: The read operation timed out
+=== 1) Bağlantı ===
+durum: 200
+{"totalCount":649,"data":[{"s":"BIST:ASELS","d":["ASELS",350]},{"s":"BIST:QNBTR","d":["QNBTR",132.2]},{"s":"BIST:TUPRS","d":["TUPRS",337]}]}
 
-The above exception was the direct cause of the following exception:
+=== 2) Kolon kolon deneme (geçerli mi?) ===
+OK   sector -> [['ASELS', 'Electronic Technology'], ['QNBTR', 'Finance']]
+OK   industry -> [['ASELS', 'Aerospace & Defense'], ['QNBTR', 'Major Banks']]
+OK   market_cap_basic -> [['ASELS', 1512780000000], ['QNBTR', 731500000000]]
+OK   close -> [['ASELS', 350], ['QNBTR', 132.2]]
+OK   price_earnings_ttm -> [['ASELS', 36.62505362954281], ['QNBTR', 12.643942002371933]]
+OK   price_book_fq -> [['ASELS', 4.764535303981437], ['QNBTR', 3.4091178688319976]]
+OK   price_book_ratio -> [['ASELS', 6.373029049723101], ['QNBTR', 4.205930234370849]]
+OK   enterprise_value_ebitda_ttm -> [['ASELS', 24.797533392984533], ['QNBTR', None]]
+OK   return_on_equity -> [['ASELS', 16.7174759121432], ['QNBTR', 31.3559785116396]]
+OK   return_on_equity_fq -> [['ASELS', 16.7174759121432], ['QNBTR', 31.3559785116396]]
+OK   debt_to_equity -> [['ASELS', 0.275234459316004], ['QNBTR', 4.19057956404931]]
+OK   debt_to_equity_fq -> [['ASELS', 0.275234459316004], ['QNBTR', 4.19057956404931]]
+OK   net_income_fq -> [['ASELS', 11227027000], ['QNBTR', 14360000000]]
+OK   net_income_ttm -> [['ASELS', 43576635000], ['QNBTR', 57505941000]]
+OK   net_income_yoy_growth_ttm -> [['ASELS', 115.82789986654585], ['QNBTR', 34.014625148082516]]
+OK   earnings_per_share_diluted_yoy_growth_ttm -> [['ASELS', 115.82988910721144], ['QNBTR', 34.013509529729944]]
+OK   earnings_per_share_diluted_yoy_growth_fq -> [['ASELS', 135.60765550239236], ['QNBTR', 19.219178082191785]]
+OK   total_revenue_ttm -> [['ASELS', 233722835000], ['QNBTR', 550219965000]]
+OK   total_revenue_yoy_growth_ttm -> [['ASELS', 61.22926329992151], ['QNBTR', 9.594664956387986]]
+OK   ebitda_ttm -> [['ASELS', 63644431000], ['QNBTR', None]]
+OK   earnings_release_date -> [['ASELS', 1793115240], ['QNBTR', None]]
+OK   earnings_release_next_date -> [['ASELS', 1803988800], ['QNBTR', None]]
 
-Traceback (most recent call last):
-  File "/home/runner/work/destek-direnc/destek-direnc/kesif.py", line 36, in <module>
-    r = httpx.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_api.py", line 195, in get
-    return request(
-           ^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_api.py", line 109, in request
-    return client.request(
-           ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_client.py", line 825, in request
-    return self.send(request, auth=auth, follow_redirects=follow_redirects)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
-    response = self._send_handling_auth(
-               ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
-    response = self._send_handling_redirects(
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
-    response = self._send_single_request(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
-    response = transport.handle_request(request)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_transports/default.py", line 249, in handle_request
-    with map_httpcore_exceptions():
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/contextlib.py", line 158, in __exit__
-    self.gen.throw(typ, value, traceback)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
-    raise mapped_exc(message) from exc
-httpx.ReadTimeout: The read operation timed out
-
-=== 1) borsapy ===
-sürüm: 0.6.0
-sektör: TEKNOLOJİ | TEKNOLOJİ
-get_income_stmt {'quarterly': True, 'last_n': 'all'} -> HATA: TypeError Ticker.get_income_stmt() got an unexpected keyword argument 'last_n'
-get_income_stmt {'quarterly': True} -> HATA: DataNotAvailableError No financial data available for ASELS
-get_balance_sheet {'quarterly': True, 'last_n': 'all'} -> HATA: TypeError Ticker.get_balance_sheet() got an unexpected keyword argument 'last_n'
-get_balance_sheet {'quarterly': True} -> HATA: DataNotAvailableError No financial data available for ASELS
-
-=== 2) Doğrudan İş Yatırım ===
+=== 3) Geçerli kolonlarla ilk 12 hisse ===
+toplam kayıt: 649
+['name', 'sector', 'industry', 'market_cap_basic', 'close', 'price_earnings_ttm', 'price_book_fq', 'price_book_ratio', 'enterprise_value_ebitda_ttm', 'return_on_equity', 'return_on_equity_fq', 'debt_to_equity', 'debt_to_equity_fq', 'net_income_fq', 'net_income_ttm', 'net_income_yoy_growth_ttm', 'earnings_per_share_diluted_yoy_growth_ttm', 'earnings_per_share_diluted_yoy_growth_fq', 'total_revenue_ttm', 'total_revenue_yoy_growth_ttm', 'ebitda_ttm', 'earnings_release_date', 'earnings_release_next_date']
+BIST:ASELS ['ASELS', 'Electronic Technology', 'Aerospace & Defense', 1512780000000, 350, 36.62505362954281, 4.764535303981437, 6.373029049723101, 24.797533392984533, 16.7174759121432, 16.7174759121432, 0.275234459316004, 0.275234459316004, 11227027000, 43576635000, 115.82789986654585, 115.82988910721144, 135.60765550239236, 233722835000, 61.22926329992151, 63644431000, 1793115240, 1803988800]
+BIST:QNBTR ['QNBTR', 'Finance', 'Major Banks', 731500000000, 132.2, 12.643942002371933, 3.4091178688319976, 4.205930234370849, None, 31.3559785116396, 31.3559785116396, 4.19057956404931, 4.19057956404931, 14360000000, 57505941000, 34.014625148082516, 34.013509529729944, 19.219178082191785, 550219965000, 9.594664956387986, None, None, None]
+BIST:TUPRS ['TUPRS', 'Energy Minerals', 'Oil Refining/Marketing', 635842565918, 337, 5.154859946891175, 1.2418128330117333, 1.7833876225807779, 2.367686370609729, 29.090805476778, 29.090805476778, 0.0969473772616146, 0.0969473772616146, 68676738000, 125964692000, 386.6331233528067, 386.63262419794256, 464.70420482271305, 1351075904000, 74.66899860682732, 185402197000, 1793966400, 1802347200]
+BIST:GARAN ['GARAN', 'Finance', 'Major Banks', 574979974365, 135.8, 4.636268043208107, 1.0983035012103985, 1.2843838688574083, None, 26.1585268640345, 26.1585268640345, 1.4244227917814, 1.4244227917814, 33181000000, 123021526000, 13.499269815352486, 13.498998337666777, 8.867667121418819, 1191291748000, 25.711039379942303, None, 1793138400, 1801656000]
+BIST:KCHOL ['KCHOL', 'Energy Minerals', 'Oil Refining/Marketing', 461026274336, 181.1, 7.303832999935471, 0.5389708192984409, 0.6777746103385441, 3.9270621181981076, 8.40164728746931, 8.40164728746931, 1.9664166050317602, 1.9664166050317602, 34937000000, 62856000000, 265.88858490016884, 265.889002021633, 356.698810352255, 3475628000000, 39.509048989133504, 325369000000, 1794394500, 1802865600]
+BIST:ENKAI ['ENKAI', 'Industrial Services', 'Engineering & Construction', 452244569296, 77.8, 14.371213240727059, 1.0850019538402793, 1.2266560882031947, 8.002324103663689, 8.08340296448087, 8.08340296448087, 0.018305690858987502, 0.018305690858987502, 3422270000, 31775030000, -5.453561377243515, -5.561370455655579, -68.04970168044228, 177763114000, 26.375549876149012, 33758088000.000004, 1793966400, 1804680000]
+BIST:BIMAS ['BIMAS', 'Retail Trade', 'Food Retail', 441406615906, 377.25, 13.896511966287376, 2.0136193795532953, 2.701552850430075, 8.377433822085992, 17.255571813808, 17.255571813808, 0.31142315706637, 0.31142315706637, 10385559000, 32246057000, 109.31628487684402, 108.18807181146803, 95.28089887640446, 889203555000, 40.53005058596956, 56055620000, 1794258120, 1804852800]
+BIST:THYAO ['THYAO', 'Transportation', 'Airlines', 427455000000, 309.75, 3.7980690236970083, 0.417360178478977, 0.4668385265445743, 7.247886719884893, 12.6578146267628, 12.6578146267628, 0.8976129018955991, 0.8976129018955991, 8949000000, 112059000000, 10.878147726710532, 10.919100946329323, -66.6135902844621, 1132505000000, 37.54792901708016, 144562000000, 1793783820, 1804075200]
+BIST:ISCTR ['ISCTR', 'Finance', 'Major Banks', 304270282835, 11.17, 4.350874459548942, 0.6094300710365221, 0.6523602944440161, None, 15.3072957755014, 15.3072957755014, 3.30379188808747, 3.30379188808747, 10349000000, 64183452000, 17.08551980484072, 17.08396041410134, -26.54364797728886, 1349557082000, 25.38922632897106, None, 1793829600, 1802260800]
+BIST:ISBTR ['ISBTR', 'Finance', 'Major Banks', 304270282835, 360000, 495.4874853624739, 69.40436770631428, 74.29343139207775, None, 15.3072957755014, 15.3072957755014, 3.30379188808747, 3.30379188808747, 10349000000, 64183452000, 17.08551980484072, 17.085253109041545, -26.544192981642112, 1349557082000, 25.38922632897106, None, 1793829600, 1802260800]
+BIST:AKBNK ['AKBNK', 'Finance', 'Regional Banks', 290159996033, 56.3, 4.554352925949295, 0.886453076086645, 0.9438169095779814, None, 21.1572952542071, 21.1572952542071, 3.1707321504269403, 3.1707321504269403, 11600000000, 64281516000, 33.49129846444809, 33.49099390955034, -17.51830215188938, 891742630000, 15.638920567507785, None, 1793102400, 1801569600]
+BIST:VAKBN ['VAKBN', 'Finance', 'Major Banks', 286768461382, 28.64, 3.525400361895149, 0.7569062408822398, 0.8645361766430942, None, 24.7758096103457, 24.7758096103457, 4.80327078019515, 4.80327078019515, 18133000000, 80555583000, 28.370478327840132, 28.37210037292207, 29.980808870566488, 1317317140000, 18.197301188124577, None, 1793880000, 1802174400]
