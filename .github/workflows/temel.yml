@@ -1,0 +1,171 @@
+name: Temel analiz
+
+on:
+  schedule:
+    - cron: "40 16 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  temel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Veriyi çek
+        run: |
+          pip install -q httpx
+          cat > temel.py << 'EOF'
+          import json
+          import statistics
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          import httpx
+
+          TZ = ZoneInfo("Europe/Istanbul")
+          URL = "https://scanner.tradingview.com/turkey/scan"
+          HEADERS = {"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"}
+
+          KOLONLAR = [
+              "name", "sector", "industry", "market_cap_basic", "close",
+              "price_earnings_ttm", "price_book_fq", "enterprise_value_ebitda_ttm",
+              "return_on_equity", "debt_to_equity",
+              "net_income_fq", "net_income_ttm", "net_income_yoy_growth_ttm",
+              "earnings_per_share_diluted_yoy_growth_fq", "total_revenue_yoy_growth_ttm",
+              "earnings_release_date", "earnings_release_next_date",
+          ]
+
+          SEKTOR_TR = {
+              "Electronic Technology": "Elektronik Teknoloji",
+              "Finance": "Finans",
+              "Energy Minerals": "Enerji (Petrol/Kömür)",
+              "Industrial Services": "Endüstriyel Hizmetler",
+              "Retail Trade": "Perakende",
+              "Transportation": "Ulaştırma",
+              "Health Technology": "Sağlık Teknolojisi",
+              "Health Services": "Sağlık Hizmetleri",
+              "Consumer Non-Durables": "Dayanıksız Tüketim",
+              "Consumer Durables": "Dayanıklı Tüketim",
+              "Consumer Services": "Tüketici Hizmetleri",
+              "Distribution Services": "Dağıtım Hizmetleri",
+              "Commercial Services": "Ticari Hizmetler",
+              "Communications": "İletişim",
+              "Non-Energy Minerals": "Madencilik ve Malzeme",
+              "Process Industries": "Süreç Endüstrileri",
+              "Producer Manufacturing": "Üretici İmalat",
+              "Technology Services": "Teknoloji Hizmetleri",
+              "Utilities": "Elektrik/Gaz/Su",
+              "Miscellaneous": "Çeşitli",
+          }
+
+          def sayfa(bas, adet):
+              govde = {
+                  "filter": [],
+                  "options": {"lang": "tr"},
+                  "markets": ["turkey"],
+                  "symbols": {"query": {"types": []}, "tickers": []},
+                  "columns": KOLONLAR,
+                  "sort": {"sortBy": "market_cap_basic", "sortOrder": "desc"},
+                  "range": [bas, bas + adet],
+              }
+              r = httpx.post(URL, json=govde, headers=HEADERS, timeout=60)
+              r.raise_for_status()
+              return r.json().get("data", [])
+
+          def tarih(ts):
+              if ts is None:
+                  return None
+              return datetime.fromtimestamp(ts, TZ).strftime("%Y-%m-%d")
+
+          def yuv(x, n=2):
+              return None if x is None else round(float(x), n)
+
+          def bol(x, b, n=0):
+              return None if x is None else round(float(x) / b, n)
+
+          satirlar = []
+          bas = 0
+          while True:
+              veri = sayfa(bas, 300)
+              for x in veri:
+                  satirlar.append(dict(zip(KOLONLAR, x["d"])))
+              if len(veri) < 300:
+                  break
+              bas += 300
+
+          hisseler = []
+          for d in satirlar:
+              if not d["sector"] or not d["market_cap_basic"]:
+                  continue
+              hisseler.append({
+                  "hisse": d["name"],
+                  "sektor": SEKTOR_TR.get(d["sector"], d["sector"]),
+                  "sanayi": d["industry"],
+                  "piyasa_degeri_milyar": bol(d["market_cap_basic"], 1e9, 1),
+                  "kapanis": yuv(d["close"]),
+                  "fk": yuv(d["price_earnings_ttm"]),
+                  "pddd": yuv(d["price_book_fq"]),
+                  "fdfavok": yuv(d["enterprise_value_ebitda_ttm"]),
+                  "roe": yuv(d["return_on_equity"], 1),
+                  "borc_ozsermaye": yuv(d["debt_to_equity"]),
+                  "net_kar_ceyrek_milyon": bol(d["net_income_fq"], 1e6),
+                  "net_kar_12ay_milyon": bol(d["net_income_ttm"], 1e6),
+                  "kar_buyume_12ay": yuv(d["net_income_yoy_growth_ttm"], 1),
+                  "kar_buyume_ceyrek": yuv(d["earnings_per_share_diluted_yoy_growth_fq"], 1),
+                  "gelir_buyume_12ay": yuv(d["total_revenue_yoy_growth_ttm"], 1),
+                  "son_bilanco": tarih(d["earnings_release_date"]),
+                  "sonraki_bilanco": tarih(d["earnings_release_next_date"]),
+              })
+
+          # sektör içi sıralama (F/K ve PD/DD küçük iyi, ROE büyük iyi)
+          gruplar = {}
+          for h in hisseler:
+              gruplar.setdefault(h["sektor"], []).append(h)
+
+          sektorler = []
+          for sektor, grup in sorted(gruplar.items()):
+              ozet = {"sektor": sektor, "adet": len(grup)}
+              for anahtar, kucuk_iyi in [("fk", True), ("pddd", True), ("roe", False)]:
+                  gecerli = []
+                  for h in grup:
+                      v = h[anahtar]
+                      if v is None:
+                          continue
+                      if anahtar == "fk" and not (0 < v <= 100):
+                          continue
+                      if anahtar == "pddd" and not (v > 0):
+                          continue
+                      gecerli.append(h)
+                  gecerli.sort(key=lambda h: h[anahtar], reverse=not kucuk_iyi)
+                  for i, h in enumerate(gecerli, 1):
+                      h[anahtar + "_sira"] = str(i) + "/" + str(len(gecerli))
+                  med = statistics.median([h[anahtar] for h in gecerli]) if gecerli else None
+                  ozet[anahtar + "_ortanca"] = yuv(med)
+                  for h in grup:
+                      h[anahtar + "_sektor_ortanca"] = yuv(med)
+              sektorler.append(ozet)
+
+          hisseler.sort(key=lambda h: (h["sektor"], h["hisse"]))
+          cikti = {
+              "guncelleme": datetime.now(TZ).strftime("%d.%m.%Y %H:%M"),
+              "sektorler": sektorler,
+              "hisseler": hisseler,
+          }
+          with open("temel.json", "w", encoding="utf-8") as f:
+              json.dump(cikti, f, ensure_ascii=False, indent=1)
+          print(len(hisseler), "hisse,", len(sektorler), "sektör yazıldı")
+          EOF
+          python temel.py
+      - name: Sonucu kaydet
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add temel.json
+          git commit -m "Temel veri güncellendi" || true
+          git pull --rebase origin main || true
+          git push
