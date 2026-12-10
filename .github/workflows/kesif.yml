@@ -14,60 +14,73 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Kur ve veriyi çek
+      - name: Veriyi çek
         run: |
+          pip install -q httpx
           cat > kesif.py << 'EOF'
-          import traceback
-          import pandas as pd
-          pd.set_option("display.width", 250)
-          pd.set_option("display.max_columns", 40)
-          pd.set_option("display.max_rows", 400)
+          import json
+          import httpx
 
-          def bolum(b):
-              print("\n=== " + b + " ===")
+          URL = "https://scanner.tradingview.com/turkey/scan"
+          HEADERS = {"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"}
 
-          bolum("1) borsapy")
+          def tara(kolonlar, n=3):
+              govde = {
+                  "filter": [],
+                  "options": {"lang": "tr"},
+                  "markets": ["turkey"],
+                  "symbols": {"query": {"types": []}, "tickers": []},
+                  "columns": kolonlar,
+                  "sort": {"sortBy": "market_cap_basic", "sortOrder": "desc"},
+                  "range": [0, n],
+              }
+              return httpx.post(URL, json=govde, headers=HEADERS, timeout=40)
+
+          ADAYLAR = [
+              "sector", "industry", "market_cap_basic", "close",
+              "price_earnings_ttm", "price_book_fq", "price_book_ratio",
+              "enterprise_value_ebitda_ttm", "return_on_equity", "return_on_equity_fq",
+              "debt_to_equity", "debt_to_equity_fq",
+              "net_income_fq", "net_income_ttm", "net_income_yoy_growth_ttm",
+              "earnings_per_share_diluted_yoy_growth_ttm", "earnings_per_share_diluted_yoy_growth_fq",
+              "total_revenue_ttm", "total_revenue_yoy_growth_ttm", "ebitda_ttm",
+              "earnings_release_date", "earnings_release_next_date",
+          ]
+
+          print("=== 1) Bağlantı ===")
           try:
-              import borsapy as bp
-              print("sürüm:", bp.__version__)
-              h = bp.Ticker("ASELS")
-              print("sektör:", h.info.get("sector"), "|", h.info.get("industry"))
-              for ad in ["get_income_stmt", "get_balance_sheet"]:
-                  for kw in [{"quarterly": True, "last_n": "all"}, {"quarterly": True}]:
-                      try:
-                          df = getattr(h, ad)(**kw)
-                          print(ad, kw, "-> boyut", df.shape)
-                          print("sütunlar:", list(df.columns)[:12])
-                          print("satırlar:", list(df.index)[:90])
-                          print(df.iloc[:10, :6])
-                          break
-                      except Exception as e:
-                          print(ad, kw, "-> HATA:", type(e).__name__, str(e)[:150])
-          except Exception:
-              traceback.print_exc()
-
-          bolum("2) Doğrudan İş Yatırım")
-          try:
-              import httpx
-              url = ("https://www.isyatirim.com.tr/_layouts/15/IsYatirim.Website/Common/Data.aspx/MaliTablo"
-                     "?companyCode=ASELS&exchange=TRY&financialGroup=XI_29"
-                     "&year1=2025&period1=9&year2=2025&period2=6&year3=2025&period3=3&year4=2024&period4=12")
-              r = httpx.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+              r = tara(["name", "close"], 3)
               print("durum:", r.status_code)
-              kayitlar = r.json().get("value", [])
-              print("kayıt sayısı:", len(kayitlar))
-              for k in kayitlar:
-                  print(k.get("itemCode"), "|", k.get("itemDescTr"), "|", k.get("value1"), "|", k.get("value2"), "|", k.get("value3"), "|", k.get("value4"))
-          except Exception:
-              traceback.print_exc()
+              print(r.text[:500])
+          except Exception as e:
+              print("HATA:", type(e).__name__, str(e)[:200])
+
+          print("\n=== 2) Kolon kolon deneme (geçerli mi?) ===")
+          gecerli = []
+          for k in ADAYLAR:
+              try:
+                  r = tara(["name", k], 2)
+                  if r.status_code == 200:
+                      ornek = [x["d"] for x in r.json().get("data", [])]
+                      print("OK  ", k, "->", ornek)
+                      gecerli.append(k)
+                  else:
+                      print("YOK ", k, "->", r.status_code, r.text[:120].replace("\n", " "))
+              except Exception as e:
+                  print("HATA", k, "->", type(e).__name__, str(e)[:100])
+
+          print("\n=== 3) Geçerli kolonlarla ilk 12 hisse ===")
+          try:
+              r = tara(["name"] + gecerli, 12)
+              veri = r.json()
+              print("toplam kayıt:", veri.get("totalCount"))
+              print(["name"] + gecerli)
+              for x in veri.get("data", []):
+                  print(x["s"], x["d"])
+          except Exception as e:
+              print("HATA:", type(e).__name__, str(e)[:200])
           EOF
-          python --version > kesif.txt
-          echo "=== pip: tradingview-screener sürümleri ===" >> kesif.txt
-          pip index versions tradingview-screener >> kesif.txt 2>&1 || true
-          echo "=== pip: borsapy>=0.11 kurulum denemesi ===" >> kesif.txt
-          pip install "borsapy>=0.11" pandas httpx 2>&1 | tail -n 8 >> kesif.txt || true
-          pip install borsapy pandas httpx -q 2>&1 | tail -n 3 >> kesif.txt || true
-          python kesif.py >> kesif.txt 2>&1 || true
+          python kesif.py > kesif.txt 2>&1 || true
       - name: Sonucu kaydet
         run: |
           git config user.name "github-actions"
