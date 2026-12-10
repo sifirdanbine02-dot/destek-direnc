@@ -40,17 +40,18 @@ summary::-webkit-details-marker{display:none}
   <button data-m="temel">Temel</button>
 </div>
 <input type="text" id="ara" placeholder="Hisse ara (örn. ASELS)">
+<select id="katSec" style="display:none"></select>
 <label class="chk" id="bugunSatir"><input type="checkbox" id="bugunSec"> Sadece bugünkü kırılımlar</label>
 <div id="temelKontrol" style="display:none">
   <select id="sektorSec"></select>
-  <select id="sanayiSec"></select>
   <select id="siraSec"></select>
 </div>
 <div id="liste"></div>
 
 <script>
 let veri = null, temel = null, temelDurum = "yok", mod = "kirilim", ara = "", sadeceBugun = false, bugunISO = "";
-let sektor = "", sanayi = "", siraKey = "fk";
+let sektor = "", siraKey = "fk";
+let kat = {}, katOf = {}, katSecili = "", katIst = null;
 
 const SIRA = {
   fk:      {ad: "F/K (düşükten yükseğe)",               alan: "fk",                    yon: 1,  ok: v => v > 0 && v <= 100},
@@ -104,6 +105,70 @@ function kkart(x){
     "<div class='sm' style='margin-top:6px'>Kırılım günü: " + k.tarih + " · ilk görülme: " + k.ilk_gorulme + "</div>" + rozet + "</div>";
 }
 
+
+function katCoz(txt){
+  kat = {}; katOf = {};
+  txt.split(/\r?\n/).forEach(s => {
+    s = s.trim();
+    if (!s || s[0] === "#") return;
+    const i = s.indexOf(":");
+    if (i < 1) return;
+    const ad = s.slice(0, i).trim();
+    const kodlar = s.slice(i + 1).split(/[,;\s]+/).map(x => x.trim().toUpperCase().replace(/\.IS$/, "")).filter(Boolean);
+    if (!ad || !kodlar.length) return;
+    if (!kat[ad]) kat[ad] = new Set();
+    kodlar.forEach(k => {
+      kat[ad].add(k);
+      if (!katOf[k]) katOf[k] = [];
+      if (katOf[k].indexOf(ad) < 0) katOf[k].push(ad);
+    });
+  });
+}
+
+function katDoldur(){
+  const sec = document.getElementById("katSec");
+  const adlar = Object.keys(kat);
+  if (!adlar.length){ sec.style.display = "none"; return; }
+  sec.innerHTML = "";
+  sec.add(new Option("Kategori: tüm hisseler", ""));
+  adlar.forEach(a => sec.add(new Option("Kategori: " + a + " (" + kat[a].size + ")", a)));
+  sec.style.display = "block";
+}
+
+function katUygun(kod){ return !katSecili || (kat[katSecili] && kat[katSecili].has(kod)); }
+
+function eksikNot(kodlar, etiketMetni){
+  if (!katSecili || !kat[katSecili]) return "";
+  const var_ = new Set(kodlar);
+  const yok = Array.from(kat[katSecili]).filter(k => !var_.has(k));
+  return yok.length ? "<div class='sm' style='margin-top:14px'>" + etiketMetni + ": " + yok.join(", ") + "</div>" : "";
+}
+
+function medyan(a){
+  if (!a.length) return null;
+  const s = a.slice().sort((x, y) => x - y), m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
+
+function katIstatistik(){
+  if (!katSecili || !temel) return null;
+  const uyeler = temel.hisseler.filter(h => katUygun(h.hisse));
+  const out = {};
+  ["fk", "pddd", "roe"].forEach(a => {
+    const S = SIRA[a];
+    const g = uyeler.filter(h => h[a] != null && S.ok(h[a])).sort((x, y) => S.yon * (x[a] - y[a]));
+    const sira = {};
+    g.forEach((h, i) => { sira[h.hisse] = (i + 1) + "/" + g.length; });
+    out[a] = {ort: medyan(g.map(h => h[a])), sira: sira};
+  });
+  return out;
+}
+
+function ortMetni(h, a, d){
+  if (katIst) return "kategori ort. <b>" + n(katIst[a].ort, d) + "</b>" + sirali(katIst[a].sira[h.hisse]);
+  return "sektör ort. <b>" + n(h[a + "_sektor_ortanca"], d) + "</b>" + sirali(h[a + "_sira"]);
+}
+
 function sirali(s, o){ return s ? " · sıra " + s : ""; }
 
 function tkart(h){
@@ -111,14 +176,14 @@ function tkart(h){
     "<div>Net kâr: son çeyrek <b>" + n(h.net_kar_ceyrek_milyon, 0) + "</b> mn TL · 12 ay <b>" + n(h.net_kar_12ay_milyon, 0) + "</b> mn TL</div>" +
     "<div>Kâr büyümesi: 12 ay " + yz(h.kar_buyume_12ay) + " · son çeyrek " + yz(h.kar_buyume_ceyrek) + "</div>" +
     "<div>Gelir büyümesi (12 ay): " + yz(h.gelir_buyume_12ay) + "</div>" +
-    "<div>PD/DD sektör ort. <b>" + n(h.pddd_sektor_ortanca) + "</b>" + sirali(h.pddd_sira) + "</div>" +
-    "<div>ROE sektör ort. <b>" + n(h.roe_sektor_ortanca, 1) + "</b>" + sirali(h.roe_sira) + "</div>" +
+    "<div>PD/DD " + ortMetni(h, "pddd", 2) + "</div>" +
+    "<div>ROE " + ortMetni(h, "roe", 1) + "</div>" +
     "<div>Piyasa değeri: <b>" + n(h.piyasa_degeri_milyar, 1) + "</b> milyar TL · fiyat " + f(h.kapanis) + "</div>" +
     "<div>Son bilanço: " + (h.son_bilanco || "-") + " · sonraki: <b>" + (h.sonraki_bilanco || "-") + "</b></div></div>";
-  return "<details class='cd'><summary><b>" + h.hisse + "</b> <span class='sm'>" + h.sektor + (h.sanayi ? " · " + h.sanayi : "") + "</span>" +
+  return "<details class='cd'><summary><b>" + h.hisse + "</b> <span class='sm'>" + (katOf[h.hisse] || [h.sektor]).join(" · ") + "</span>" +
     "<div class='ln'><span>F/K <b>" + n(h.fk) + "</b></span><span>PD/DD <b>" + n(h.pddd) + "</b></span><span>ROE <b>" + n(h.roe, 1) + "</b></span></div>" +
     "<div class='ln'><span>FD/FAVÖK <b>" + n(h.fdfavok) + "</b></span><span>Borç/Öz <b>" + n(h.borc_ozsermaye) + "</b></span></div>" +
-    "<div class='sm' style='margin-top:6px'>F/K sektör ort. " + n(h.fk_sektor_ortanca) + sirali(h.fk_sira) + "</div></summary>" + detay + "</details>";
+    "<div class='sm' style='margin-top:6px'>F/K " + ortMetni(h, "fk", 2) + "</div></summary>" + detay + "</details>";
 }
 
 function renderTemel(){
@@ -126,24 +191,16 @@ function renderTemel(){
   if (temelDurum === "yukleniyor"){ L.innerHTML = "<div class='sm' style='margin-top:14px'>Temel veri yükleniyor...</div>"; return; }
   if (!temel){ L.innerHTML = "<div class='sm' style='margin-top:14px'>Temel veri bulunamadı. Actions'ta “Temel analiz” görevini çalıştır.</div>"; return; }
   const S = SIRA[siraKey], ar = ara.toUpperCase();
-  let l = temel.hisseler.filter(h => (!sektor || h.sektor === sektor) && (!sanayi || h.sanayi === sanayi) && h.hisse.includes(ar));
+  katIst = katIstatistik();
+  let l = temel.hisseler.filter(h => (!sektor || h.sektor === sektor) && katUygun(h.hisse) && h.hisse.includes(ar));
   l = l.filter(h => h[S.alan] != null && S.ok(h[S.alan]));
   l.sort((a, b) => S.yon * (a[S.alan] - b[S.alan]));
   const LIM = 100;
   let html = "<div class='sm' style='margin:8px 2px'>" + l.length + " hisse · " + S.ad + (l.length > LIM ? " · ilk " + LIM + " gösteriliyor" : "") + " · veri: " + temel.guncelleme + "</div>";
   html += l.slice(0, LIM).map(tkart).join("");
   if (!l.length) html += "<div class='sm' style='margin-top:14px'>Bu süzgece uyan hisse yok.</div>";
+  html += eksikNot(temel.hisseler.map(h => h.hisse), "Temel veride bulunamayan (kodu kontrol et)");
   L.innerHTML = html;
-}
-
-function sanayiDoldur(){
-  const set = new Set();
-  temel.hisseler.forEach(h => { if ((!sektor || h.sektor === sektor) && h.sanayi) set.add(h.sanayi); });
-  const sec = document.getElementById("sanayiSec");
-  sec.innerHTML = "";
-  sec.add(new Option("Tüm sanayiler", ""));
-  Array.from(set).sort().forEach(x => sec.add(new Option(x, x)));
-  sanayi = "";
 }
 
 function temelHazirla(){
@@ -151,7 +208,6 @@ function temelHazirla(){
   sk.innerHTML = "";
   sk.add(new Option("Tüm sektörler", ""));
   temel.sektorler.forEach(s => sk.add(new Option(s.sektor + " (" + s.adet + ")", s.sektor)));
-  sanayiDoldur();
   const sr = document.getElementById("siraSec");
   sr.innerHTML = "";
   Object.keys(SIRA).forEach(k => sr.add(new Option("Sırala: " + SIRA[k].ad, k)));
@@ -176,13 +232,13 @@ function render(){
 
   if (mod === "kirilim"){
     let l = [];
-    veri.hisseler.forEach(h => (h.kirilimlar || []).forEach(k => { if (h.hisse.includes(ar)) l.push({h: h.hisse, k: k}); }));
+    veri.hisseler.forEach(h => (h.kirilimlar || []).forEach(k => { if (h.hisse.includes(ar) && katUygun(h.hisse)) l.push({h: h.hisse, k: k}); }));
     if (sadeceBugun) l = l.filter(x => x.k.tarih === bugunISO);
     l.sort((a, b) => b.k.tarih.localeCompare(a.k.tarih) || sirala(b.k.ilk_gorulme).localeCompare(sirala(a.k.ilk_gorulme)));
     html = l.map(kkart).join("");
     if (!l.length) html = "<div class='sm' style='margin-top:14px'>" + (sadeceBugun ? "Bugün kırılım yok." : "Son günlerde kırılım yok.") + "</div>";
   } else {
-    let l = veri.hisseler.filter(h => !h.hata && h.hisse.includes(ar));
+    let l = veri.hisseler.filter(h => !h.hata && h.hisse.includes(ar) && katUygun(h.hisse));
     if (mod === "direnc") l = l.filter(h => h.direnc_yuzde != null).sort((a, b) => a.direnc_yuzde - b.direnc_yuzde);
     else if (mod === "destek") l = l.filter(h => h.destek_yuzde != null).sort((a, b) => b.destek_yuzde - a.destek_yuzde);
     else l.sort((a, b) => a.hisse.localeCompare(b.hisse));
@@ -192,6 +248,7 @@ function render(){
 
   const hatali = veri.hisseler.filter(h => h.hata).map(h => h.hisse);
   if (hatali.length) html += "<div class='sm' style='margin-top:14px'>Veri alınamayan: " + hatali.join(", ") + "</div>";
+  html += eksikNot(veri.hisseler.map(h => h.hisse), "Teknik listede yok (tara.py'ye eklenmeli)");
   document.getElementById("liste").innerHTML = html;
 }
 
@@ -203,9 +260,14 @@ document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
 });
 document.getElementById("ara").oninput = e => { ara = e.target.value.trim(); render(); };
 document.getElementById("bugunSec").onchange = e => { sadeceBugun = e.target.checked; render(); };
-document.getElementById("sektorSec").onchange = e => { sektor = e.target.value; sanayiDoldur(); render(); };
-document.getElementById("sanayiSec").onchange = e => { sanayi = e.target.value; render(); };
+document.getElementById("sektorSec").onchange = e => { sektor = e.target.value; render(); };
+document.getElementById("katSec").onchange = e => { katSecili = e.target.value; render(); };
 document.getElementById("siraSec").onchange = e => { siraKey = e.target.value; render(); };
+
+fetch("kategoriler.txt?v=" + Date.now())
+  .then(r => { if (!r.ok) throw new Error("yok"); return r.text(); })
+  .then(t => { katCoz(t); katDoldur(); render(); })
+  .catch(() => {});
 
 fetch("veri.json?v=" + Date.now())
   .then(r => r.json())
