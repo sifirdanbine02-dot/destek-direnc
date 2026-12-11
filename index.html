@@ -171,7 +171,7 @@ function ortMetni(h, a, d){
 
 function sirali(s, o){ return s ? " · sıra " + s : ""; }
 
-function tkart(h){
+function tkart(h, neden){
   const detay = "<div class='dt'>" +
     "<div>Net kâr: son çeyrek <b>" + n(h.net_kar_ceyrek_milyon, 0) + "</b> mn TL · 12 ay <b>" + n(h.net_kar_12ay_milyon, 0) + "</b> mn TL</div>" +
     "<div>Kâr büyümesi: 12 ay " + yz(h.kar_buyume_12ay) + " · son çeyrek " + yz(h.kar_buyume_ceyrek) + "</div>" +
@@ -180,10 +180,17 @@ function tkart(h){
     "<div>ROE " + ortMetni(h, "roe", 1) + "</div>" +
     "<div>Piyasa değeri: <b>" + n(h.piyasa_degeri_milyar, 1) + "</b> milyar TL · fiyat " + f(h.kapanis) + "</div>" +
     "<div>Son bilanço: " + (h.son_bilanco || "-") + " · sonraki: <b>" + (h.sonraki_bilanco || "-") + "</b></div></div>";
-  return "<details class='cd'><summary><b>" + h.hisse + "</b> <span class='sm'>" + (katOf[h.hisse] || [h.sektor]).join(" · ") + "</span>" +
+  return "<details class='cd'><summary><b>" + h.hisse + "</b> <span class='sm'>" + (katOf[h.hisse] || [h.sektor]).join(" · ") + "</span>" + (neden ? " <span class='rz' style='margin:0'>" + neden + "</span>" : "") +
     "<div class='ln'><span>F/K <b>" + n(h.fk) + "</b></span><span>PD/DD <b>" + n(h.pddd) + "</b></span><span>ROE <b>" + n(h.roe, 1) + "</b></span></div>" +
     "<div class='ln'><span>FD/FAVÖK <b>" + n(h.fdfavok) + "</b></span><span>Borç/Öz <b>" + n(h.borc_ozsermaye) + "</b></span></div>" +
     "<div class='sm' style='margin-top:6px'>F/K " + ortMetni(h, "fk", 2) + "</div></summary>" + detay + "</details>";
+}
+
+function nedenMetni(h, S){
+  const v = h[S.alan];
+  if (v == null) return "veri yok";
+  if (v <= 0) return "negatif değer";
+  return "uç değer";
 }
 
 function renderTemel(){
@@ -192,13 +199,20 @@ function renderTemel(){
   if (!temel){ L.innerHTML = "<div class='sm' style='margin-top:14px'>Temel veri bulunamadı. Actions'ta “Temel analiz” görevini çalıştır.</div>"; return; }
   const S = SIRA[siraKey], ar = ara.toUpperCase();
   katIst = katIstatistik();
-  let l = temel.hisseler.filter(h => (!sektor || h.sektor === sektor) && katUygun(h.hisse) && h.hisse.includes(ar));
-  l = l.filter(h => h[S.alan] != null && S.ok(h[S.alan]));
-  l.sort((a, b) => S.yon * (a[S.alan] - b[S.alan]));
-  const LIM = 100;
-  let html = "<div class='sm' style='margin:8px 2px'>" + l.length + " hisse · " + S.ad + (l.length > LIM ? " · ilk " + LIM + " gösteriliyor" : "") + " · veri: " + temel.guncelleme + "</div>";
-  html += l.slice(0, LIM).map(tkart).join("");
-  if (!l.length) html += "<div class='sm' style='margin-top:14px'>Bu süzgece uyan hisse yok.</div>";
+  const taban = temel.hisseler.filter(h => (!sektor || h.sektor === sektor) && katUygun(h.hisse) && h.hisse.includes(ar));
+  const gecerliMi = h => h[S.alan] != null && S.ok(h[S.alan]);
+  const gecerli = taban.filter(gecerliMi).sort((a, b) => S.yon * (a[S.alan] - b[S.alan]));
+  const digeri = taban.filter(h => !gecerliMi(h)).sort((a, b) => (b.piyasa_degeri_milyar || 0) - (a.piyasa_degeri_milyar || 0));
+  const LIM = (katSecili || sektor || ar) ? 500 : 100;
+  let html = "<div class='sm' style='margin:8px 2px'>" + gecerli.length + " geçerli" + (digeri.length ? " · " + digeri.length + " değeri yok" : "") + " · " + S.ad + " · veri: " + temel.guncelleme + "</div>";
+  html += gecerli.slice(0, LIM).map(h => tkart(h)).join("");
+  if (gecerli.length > LIM) html += "<div class='sm' style='margin-top:10px'>İlk " + LIM + " hisse gösteriliyor. Kategori veya sektör seçerek daralt.</div>";
+  if (digeri.length){
+    html += "<div class='sm' style='margin:18px 2px 0'>Bu ölçütte değeri olmayanlar (" + digeri.length + "): zarar, uç değer ya da veri yok</div>";
+    html += digeri.slice(0, LIM).map(h => tkart(h, nedenMetni(h, S))).join("");
+    if (digeri.length > LIM) html += "<div class='sm' style='margin-top:10px'>İlk " + LIM + " hisse gösteriliyor.</div>";
+  }
+  if (!gecerli.length && !digeri.length) html += "<div class='sm' style='margin-top:14px'>Bu süzgece uyan hisse yok.</div>";
   html += eksikNot(temel.hisseler.map(h => h.hisse), "Temel veride bulunamayan (kodu kontrol et)");
   L.innerHTML = html;
 }
