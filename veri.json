@@ -1,5 +1,5 @@
 {
- "guncelleme": "14.12.2026 18:34",
+ "guncelleme": "14.12.2026 20:14",
  "olcek": "logaritmik",
  "hisseler": [
   {
@@ -2130,19 +2130,7 @@
      "kesik": false
     }
    ],
-   "kirilimlar": [
-    {
-     "ayar": "esnek",
-     "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 1.64,
-     "seviye": 1.62,
-     "cizgi_bas": "2026-07-06",
-     "cizgi_bit": "2026-11-30",
-     "ilk_gorulme": "11.12.2026 18:43",
-     "geri_dondu": true
-    }
-   ],
+   "kirilimlar": [],
    "bekleyen": []
   },
   {
@@ -6642,19 +6630,7 @@
      "kesik": false
     }
    ],
-   "kirilimlar": [
-    {
-     "ayar": "ikisi",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 1.79,
-     "seviye": 1.8,
-     "cizgi_bas": "2026-11-02",
-     "cizgi_bit": "2026-11-27",
-     "ilk_gorulme": "11.12.2026 18:43",
-     "geri_dondu": true
-    }
-   ],
+   "kirilimlar": [],
    "bekleyen": []
   },
   {
