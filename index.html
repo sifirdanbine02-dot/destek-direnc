@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Destek Direnç</title>
 <style>
-:root{--bg:#f6f5f1;--cd:#fff;--tx:#1d1d1b;--mu:#6b6a66;--rd:#b3261e;--gr:#0f6e56;--ac:#0f6e56;--bd:#d9d7cf;--rz:#fff3cd;padding-top:env(safe-area-inset-top,0px)}
-@media (prefers-color-scheme:dark){:root{--bg:#171716;--cd:#232321;--tx:#f0efe9;--mu:#a3a29b;--rd:#f09595;--gr:#5dcaa5;--ac:#5dcaa5;--bd:#3a3a37;--rz:#4a3f12;color-scheme:dark}}
+:root{--bg:#f6f5f1;--cd:#fff;--tx:#1d1d1b;--mu:#6b6a66;--rd:#b3261e;--gr:#0f6e56;--ac:#0f6e56;--bd:#d9d7cf;--rz:#fff3cd;--okbg:#d9f2e6;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#171716;--cd:#232321;--tx:#f0efe9;--mu:#a3a29b;--rd:#f09595;--gr:#5dcaa5;--ac:#5dcaa5;--bd:#3a3a37;--rz:#4a3f12;--okbg:#1c4a3a;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,Roboto,sans-serif;max-width:560px;margin:0 auto;padding:14px 14px 60px}
 h1{font-size:21px;margin:4px 0 2px}
@@ -26,6 +26,7 @@ summary::-webkit-details-marker{display:none}
 .gr{color:var(--gr)}.rd{color:var(--rd)}
 .dt{margin-top:10px;border-top:1px solid var(--bd);padding-top:8px;font-size:13px}
 .dt div{padding:4px 0}
+.rz.ok{background:var(--okbg)}
 .rz{display:inline-block;margin-top:8px;margin-right:6px;padding:3px 8px;border-radius:8px;background:var(--rz);font-size:12px}
 </style>
 </head>
@@ -41,7 +42,14 @@ summary::-webkit-details-marker{display:none}
 </div>
 <input type="text" id="ara" placeholder="Hisse ara (örn. ASELS)">
 <select id="katSec" style="display:none"></select>
-<label class="chk" id="bugunSatir"><input type="checkbox" id="bugunSec"> Sadece bugünkü kırılımlar</label>
+<div id="bugunSatir">
+  <select id="durumSec">
+    <option value="">Tüm kırılımlar</option>
+    <option value="bekliyor">Sadece onay bekleyenler</option>
+    <option value="onayli">Sadece onaylı kırılımlar</option>
+  </select>
+  <label class="chk"><input type="checkbox" id="bugunSec"> Sadece bugünkü kırılımlar</label>
+</div>
 <div id="temelKontrol" style="display:none">
   <select id="sektorSec"></select>
   <select id="siraSec"></select>
@@ -50,7 +58,7 @@ summary::-webkit-details-marker{display:none}
 
 <script>
 let veri = null, temel = null, temelDurum = "yok", mod = "kirilim", ara = "", sadeceBugun = false, bugunISO = "";
-let sektor = "", siraKey = "fk";
+let sektor = "", siraKey = "fk", durumSuz = "";
 let kat = {}, katOf = {}, katSecili = "", katIst = null;
 
 const SIRA = {
@@ -74,14 +82,22 @@ function ayarEt(a){ return a === "ikisi" ? "Sıkı + Esnek" : a === "siki" ? "S�
 
 function satir(c){
   const a = ayarEt(c.ayar);
-  return "<div>" + c.bas + " → " + c.bit + " · " + f(c.bas_fiyat) + " → " + f(c.bit_fiyat) + " · bugün <b>" + f(c.bugun) + "</b>" + (a ? " · <i>" + a + "</i>" : "") + "</div>";
+  return "<div>" + c.bas + " → " + c.bit + " · " + f(c.bas_fiyat) + " → " + f(c.bit_fiyat) + " · bugün <b>" + f(c.bugun) + "</b>" + (a ? " · <i>" + a + "</i>" : "") + (c.kesik ? " · <b>kesik: kırıldı, onay bekliyor</b>" : "") + "</div>";
 }
 
 function etiket(h){
-  const gecerli = (h.kirilimlar || []).filter(k => !k.geri_dondu && k.tarih >= bugunISO);
-  if (!gecerli.length) return "";
-  const k = gecerli[gecerli.length - 1];
-  return k.tur === "direnc" ? " <span class='gr'>▲ kırılım</span>" : " <span class='rd'>▼ kırılım</span>";
+  const onayli = (h.kirilimlar || []).filter(k => !k.geri_dondu && k.tarih >= bugunISO);
+  const bek = h.bekleyen || [];
+  let s = "";
+  if (onayli.length){
+    const k = onayli[onayli.length - 1];
+    s += k.tur === "direnc" ? " <span class='gr'>▲ onaylı kırılım</span>" : " <span class='rd'>▼ onaylı kırılım</span>";
+  }
+  if (bek.length){
+    const k = bek[bek.length - 1];
+    s += k.tur === "direnc" ? " <span class='gr'>▲ kırıldı, onay bekliyor</span>" : " <span class='rd'>▼ kırıldı, onay bekliyor</span>";
+  }
+  return s;
 }
 
 function kart(h){
@@ -93,16 +109,26 @@ function kart(h){
     "<span class='gr'>Destek " + f(h.destek) + p(h.destek_yuzde) + "</span></div></summary>" + detay + "</details>";
 }
 
+function bekMetni(k){
+  if (k.canli) return k.onay >= k.gerekli
+    ? "Gün içi: bugün çizginin ötesinde kapanırsa kırılım onaylanır."
+    : "Gün içi: bugünkü mum çizginin ötesinde. Kapanışta 1. kapanış sayılır.";
+  return "Çizginin ötesinde " + k.onay + " kapanış var. Bir sonraki mum da ötesinde kapanırsa kırılım onaylanır, içeride kapanırsa çizgi geçerli kalır.";
+}
+
 function kkart(x){
-  const k = x.k, yk = k.tur === "direnc";
+  const k = x.k, yk = k.tur === "direnc", bek = x.durum === "bekliyor";
   const a = ayarEt(k.ayar);
-  let rozet = "";
+  const baslik = bek ? (yk ? "▲ Yukarı kırıldı · onay bekliyor" : "▼ Aşağı kırıldı · onay bekliyor")
+                     : (yk ? "▲ Onaylı yukarı kırılım" : "▼ Onaylı aşağı kırılım");
+  let rozet = bek ? "<span class='rz'>Onay bekliyor (" + k.onay + "/" + k.gerekli + ")</span>" : "<span class='rz ok'>Onaylı kırılım</span>";
   if (k.tarih === bugunISO) rozet += "<span class='rz'>BUGÜN</span>";
   if (k.geri_dondu) rozet += "<span class='rz'>Geri döndü: fiyat çizginin içine döndü</span>";
-  return "<div class='cd'><div class='kh'><b>" + x.h + "</b><span class='" + (yk ? "gr" : "rd") + "'>" + (yk ? "▲ Yukarı kırılım" : "▼ Aşağı kırılım") + "</span></div>" +
+  return "<div class='cd'><div class='kh'><b>" + x.h + "</b><span class='" + (yk ? "gr" : "rd") + "'>" + baslik + "</span></div>" +
     "<div class='sm'>" + (yk ? "Direnç" : "Destek") + " çizgisi: " + k.cizgi_bas + " → " + k.cizgi_bit + (a ? " · " + a : "") + "</div>" +
     "<div class='ln'><span>Çizgi seviyesi <b>" + f(k.seviye) + "</b></span><span>Fiyat <b>" + f(k.kapanis) + "</b></span></div>" +
-    "<div class='sm' style='margin-top:6px'>Kırılım günü: " + k.tarih + " · ilk görülme: " + k.ilk_gorulme + "</div>" + rozet + "</div>";
+    (bek ? "<div class='sm' style='margin-top:6px'>" + bekMetni(k) + "</div>" : "") +
+    "<div class='sm' style='margin-top:6px'>" + (bek ? "Son mum: " : "Kırılım günü: ") + k.tarih + (k.ilk_gorulme ? " · ilk görülme: " + k.ilk_gorulme : "") + "</div>" + rozet + "</div>";
 }
 
 
@@ -238,7 +264,7 @@ function temelYukle(){
 
 function render(){
   if (!veri) return;
-  document.getElementById("bugunSatir").style.display = mod === "kirilim" ? "flex" : "none";
+  document.getElementById("bugunSatir").style.display = mod === "kirilim" ? "block" : "none";
   document.getElementById("temelKontrol").style.display = mod === "temel" ? "block" : "none";
   if (mod === "temel"){ renderTemel(); return; }
   let html = "";
@@ -246,9 +272,14 @@ function render(){
 
   if (mod === "kirilim"){
     let l = [];
-    veri.hisseler.forEach(h => (h.kirilimlar || []).forEach(k => { if (h.hisse.includes(ar) && katUygun(h.hisse)) l.push({h: h.hisse, k: k}); }));
+    veri.hisseler.forEach(h => {
+      if (!(h.hisse.includes(ar) && katUygun(h.hisse))) return;
+      (h.kirilimlar || []).forEach(k => l.push({h: h.hisse, k: k, durum: "onayli"}));
+      (h.bekleyen || []).forEach(k => l.push({h: h.hisse, k: k, durum: "bekliyor"}));
+    });
+    if (durumSuz) l = l.filter(x => x.durum === durumSuz);
     if (sadeceBugun) l = l.filter(x => x.k.tarih === bugunISO);
-    l.sort((a, b) => b.k.tarih.localeCompare(a.k.tarih) || sirala(b.k.ilk_gorulme).localeCompare(sirala(a.k.ilk_gorulme)));
+    l.sort((a, b) => b.k.tarih.localeCompare(a.k.tarih) || (a.durum === b.durum ? 0 : (a.durum === "bekliyor" ? -1 : 1)) || sirala(b.k.ilk_gorulme).localeCompare(sirala(a.k.ilk_gorulme)));
     html = l.map(kkart).join("");
     if (!l.length) html = "<div class='sm' style='margin-top:14px'>" + (sadeceBugun ? "Bugün kırılım yok." : "Son günlerde kırılım yok.") + "</div>";
   } else {
@@ -274,6 +305,7 @@ document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
 });
 document.getElementById("ara").oninput = e => { ara = e.target.value.trim(); render(); };
 document.getElementById("bugunSec").onchange = e => { sadeceBugun = e.target.checked; render(); };
+document.getElementById("durumSec").onchange = e => { durumSuz = e.target.value; render(); };
 document.getElementById("sektorSec").onchange = e => { sektor = e.target.value; render(); };
 document.getElementById("katSec").onchange = e => { katSecili = e.target.value; render(); };
 document.getElementById("siraSec").onchange = e => { siraKey = e.target.value; render(); };
