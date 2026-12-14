@@ -1,4 +1,5 @@
 import json
+import math
 import time
 from datetime import datetime, timedelta, time as dtime
 from zoneinfo import ZoneInfo
@@ -17,22 +18,24 @@ EPS = 1e-9
 MAX_CIZGI = 5
 ONAY = 2          # kırılım için art arda kaç kapanış çizginin ötesinde olmalı
 KISA_CIZGI = True # her yeni pivot için en uzun çizginin yanında en yakın geçerli çizgiyi de çiz
+LOG_HESAP = True  # True: logaritmik (yüzde bazlı) çizgi, False: doğrusal. TradingView'deki "Logaritmik hesap" ayarıyla aynı olsun
 
 KIRILIM_GUN = 5   # son kaç işlem gününün kırılımları gösterilsin
 HAFIZA_GUN = 3    # kaybolan kırılımlar kaç gün hatırlansın
 
-HISSELER = ["ASELS", "GARAN", "AEFES", "ENKAI", "TUPRS", "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK", "AHGAZ", "AGHOL", "AKCNS", "AKFYE", "AKSA", "AKSEN", "ALARK", "ALBRK", "ALTNY", "ANHYT",
-           "ANSGR", "ARCLK", "ASTOR", "AYGAZ", "BERA", "BINHO", "BRSAN", "BRYAT", "BTCIM", "CANTE", "CCOLA", "CIMSA", "CVKMD", "CWENE", "DOAS", "DOHOL", "ECILC", "ECZYT", "EGEEN", "EGGUB",
-           "EKGYO", "ENERY", "ENJSA", "ENTRA", "EUREN", "FENER", "GLRMK", "GRSEL", "GUBRF", "GWIND", "HALKB", "HEKTS", "ISCTR", "ISDMR", "ISMEN", "KARSN", "KATMR", "KCAER", "KCHOL", "KORDS",
-           "KRDMD", "LMKDC", "MAVI", "MGROS", "MPARK", "OBAMS", "ODAS", "OTKAR", "OYAKC", "PAHOL", "PETKM", "PGSUS", "RGYAS", "RYSAS", "SAHOL", "SASA", "SISE", "SNGYO", "SOKM", "TABGD",
-           "TAVHL", "TCELL", "TCKRC", "TKFEN", "TOASO", "TRALT", "TRENJ", "TRGYO", "TRMET", "TSKB", "TTKOM", "TTRAK", "TUKAS", "TURSG", "ULKER", "VAKBN", "VESTL", "YKBNK", "ZOREN","A1CAP",
-           "A1YEN", "AAGYO", "ACSEL", "ADEL", "ADESE", "ADGYO", "AFYON", "AGESA", "AGROT", "AGYO", "AHSGY", "AKENR", "AKFGY", "AKFIS", "AKGRT", "AKHAN", "AKMGY", "AKSGY", "AKSUE", "AKYHO",
-           "ALBTN", "ALCAR", "ALCTL", "ALFAS", "ALGYO", "ALKA", "ALKIM", "ALKLC", "ALTNY", "ALVES", "ANELE", "ANGEN", "ANHYT", "ANSGR", "ARASE", "ARCLK", "ARDYZ", "ARENA"]
-
+HISSELER = ["ASELS", "GARAN", "AEFES", "ENKAI", "TUPRS",
+            "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK"]
 
 TZ = ZoneInfo("Europe/Istanbul")
 SIMDI = datetime.now(TZ)
 SIMDI_STR = SIMDI.strftime("%d.%m.%Y %H:%M")
+
+
+def cizgi_fiyat(x1, y1, x2, y2, j):
+    """x1-y1 ve x2-y2 noktalarından geçen çizginin j. mumdaki fiyatı (doğrusal ya da logaritmik)."""
+    if LOG_HESAP and y1 > 0 and y2 > 0:
+        return np.exp(np.log(y1) + (np.log(y2) - np.log(y1)) / (x2 - x1) * (j - x1))
+    return y1 + (y2 - y1) / (x2 - x1) * (j - x1)
 
 
 def hesapla(df, tol, canli_son, sol=SOL, sag=SAG, pivot_sayisi=PIVOT_SAYISI,
@@ -44,13 +47,12 @@ def hesapla(df, tol, canli_son, sol=SOL, sag=SAG, pivot_sayisi=PIVOT_SAYISI,
     olaylar = []   # kesinleşen kırılımlar: (bar, tur, cizgi, cizginin o barda değeri)
 
     def fiyat(c, j):
-        return c["y1"] + (c["y2"] - c["y1"]) / (c["x2"] - c["x1"]) * (j - c["x1"])
+        return cizgi_fiyat(c["x1"], c["y1"], c["x2"], c["y2"], j)
 
     def gecerli(x1, y1, x2, y2, direnc, t):
-        e = (y2 - y1) / (x2 - x1)
         bas = max(x1, t - 1900)
         j = np.arange(bas, t + 1)
-        seviye = y1 + e * (j - x1)
+        seviye = cizgi_fiyat(x1, y1, x2, y2, j)
         if direnc:
             return not np.any(H[bas:t + 1] > seviye * (1 + tol) * (1 + EPS))
         return not np.any(L[bas:t + 1] < seviye * (1 - tol) * (1 - EPS))
@@ -139,7 +141,7 @@ def hesapla(df, tol, canli_son, sol=SOL, sag=SAG, pivot_sayisi=PIVOT_SAYISI,
 
 
 def bugunku(df, c):
-    return c["y1"] + (c["y2"] - c["y1"]) / (c["x2"] - c["x1"]) * ((len(df) - 1) - c["x1"])
+    return float(cizgi_fiyat(c["x1"], c["y1"], c["x2"], c["y2"], len(df) - 1))
 
 
 def ayar_adi(adlar):
@@ -295,7 +297,7 @@ for sembol in HISSELER:
         sonuc.append({"hisse": sembol, "hata": str(e), "kirilimlar": eski_k})
     time.sleep(0.5)
 
-cikti = {"guncelleme": SIMDI_STR, "hisseler": sonuc}
+cikti = {"guncelleme": SIMDI_STR, "olcek": "logaritmik" if LOG_HESAP else "dogrusal", "hisseler": sonuc}
 with open("veri.json", "w", encoding="utf-8") as f:
     json.dump(cikti, f, ensure_ascii=False, indent=1)
 print(len(sonuc), "hisse yazıldı")
