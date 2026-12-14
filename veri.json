@@ -1,14 +1,14 @@
 {
- "guncelleme": "14.12.2026 09:10",
+ "guncelleme": "14.12.2026 12:41",
  "hisseler": [
   {
    "hisse": "ASELS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 349.0,
-   "direnc": 374.5,
-   "direnc_yuzde": 7.3,
-   "destek": 318.63,
-   "destek_yuzde": -8.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 358.25,
+   "direnc": 374.0,
+   "direnc_yuzde": 4.4,
+   "destek": 319.17,
+   "destek_yuzde": -10.9,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -16,7 +16,7 @@
      "bas_fiyat": 450.0,
      "bit": "2026-09-10",
      "bit_fiyat": 407.0,
-     "bugun": 374.5,
+     "bugun": 374.0,
      "kesik": false
     }
    ],
@@ -27,7 +27,7 @@
      "bas_fiyat": 80.65,
      "bit": "2025-11-14",
      "bit_fiyat": 171.5,
-     "bugun": 308.54,
+     "bugun": 309.04,
      "kesik": false
     },
     {
@@ -36,7 +36,7 @@
      "bas_fiyat": 167.0,
      "bit": "2025-11-14",
      "bit_fiyat": 171.5,
-     "bugun": 190.79,
+     "bugun": 190.86,
      "kesik": false
     },
     {
@@ -45,7 +45,7 @@
      "bas_fiyat": 171.5,
      "bit": "2026-11-23",
      "bit_fiyat": 311.0,
-     "bugun": 318.63,
+     "bugun": 319.17,
      "kesik": false
     },
     {
@@ -54,7 +54,7 @@
      "bas_fiyat": 303.75,
      "bit": "2026-11-23",
      "bit_fiyat": 311.0,
-     "bugun": 311.55,
+     "bugun": 311.59,
      "kesik": false
     }
    ],
@@ -97,12 +97,12 @@
   },
   {
    "hisse": "GARAN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 138.8,
-   "direnc": 137.4,
-   "direnc_yuzde": -1.0,
-   "destek": 134.95,
-   "destek_yuzde": -2.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 140.1,
+   "direnc": 136.46,
+   "direnc_yuzde": -2.6,
+   "destek": 135.36,
+   "destek_yuzde": -3.4,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -110,7 +110,7 @@
      "bas_fiyat": 169.7,
      "bit": "2026-11-12",
      "bit_fiyat": 157.2,
-     "bugun": 155.83,
+     "bugun": 155.77,
      "kesik": false
     },
     {
@@ -119,7 +119,7 @@
      "bas_fiyat": 164.7,
      "bit": "2026-11-12",
      "bit_fiyat": 157.2,
-     "bugun": 156.3,
+     "bugun": 156.26,
      "kesik": false
     },
     {
@@ -128,7 +128,7 @@
      "bas_fiyat": 157.2,
      "bit": "2026-12-02",
      "bit_fiyat": 144.0,
-     "bugun": 137.4,
+     "bugun": 136.46,
      "kesik": true
     }
    ],
@@ -139,7 +139,7 @@
      "bas_fiyat": 116.9,
      "bit": "2026-07-31",
      "bit_fiyat": 120.0,
-     "bugun": 126.33,
+     "bugun": 126.4,
      "kesik": false
     },
     {
@@ -148,7 +148,7 @@
      "bas_fiyat": 117.8,
      "bit": "2026-10-23",
      "bit_fiyat": 120.8,
-     "bugun": 124.58,
+     "bugun": 124.69,
      "kesik": false
     },
     {
@@ -157,7 +157,7 @@
      "bas_fiyat": 120.8,
      "bit": "2026-12-08",
      "bit_fiyat": 133.7,
-     "bugun": 134.95,
+     "bugun": 135.36,
      "kesik": false
     },
     {
@@ -166,7 +166,7 @@
      "bas_fiyat": 124.1,
      "bit": "2026-12-08",
      "bit_fiyat": 133.7,
-     "bugun": 134.81,
+     "bugun": 135.18,
      "kesik": false
     }
    ],
@@ -209,23 +209,23 @@
     {
      "ayar": "esnek",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 138.8,
-     "seviye": 137.4,
+     "tarih": "2026-12-14",
+     "kapanis": 140.1,
+     "seviye": 136.46,
      "cizgi_bas": "2026-11-12",
      "cizgi_bit": "2026-12-02",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "AEFES",
-   "son_tarih": "2026-12-11",
-   "kapanis": 15.22,
-   "direnc": 15.4,
-   "direnc_yuzde": 1.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 15.27,
+   "direnc": 15.32,
+   "direnc_yuzde": 0.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -235,7 +235,7 @@
      "bas_fiyat": 24.18,
      "bit": "2026-02-13",
      "bit_fiyat": 23.28,
-     "bugun": 22.63,
+     "bugun": 22.62,
      "kesik": false
     },
     {
@@ -253,7 +253,7 @@
      "bas_fiyat": 22.3,
      "bit": "2026-10-09",
      "bit_fiyat": 18.85,
-     "bugun": 15.4,
+     "bugun": 15.32,
      "kesik": false
     },
     {
@@ -262,7 +262,7 @@
      "bas_fiyat": 19.96,
      "bit": "2026-10-09",
      "bit_fiyat": 18.85,
-     "bugun": 16.41,
+     "bugun": 16.35,
      "kesik": false
     }
    ],
@@ -295,12 +295,12 @@
   },
   {
    "hisse": "ENKAI",
-   "son_tarih": "2026-12-11",
-   "kapanis": 74.75,
-   "direnc": 80.33,
-   "direnc_yuzde": 7.5,
-   "destek": 77.46,
-   "destek_yuzde": 3.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 75.2,
+   "direnc": 80.1,
+   "direnc_yuzde": 6.5,
+   "destek": 77.65,
+   "destek_yuzde": 3.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -308,7 +308,7 @@
      "bas_fiyat": 95.35,
      "bit": "2026-09-11",
      "bit_fiyat": 91.65,
-     "bugun": 86.82,
+     "bugun": 86.74,
      "kesik": false
     },
     {
@@ -317,7 +317,7 @@
      "bas_fiyat": 89.35,
      "bit": "2026-11-13",
      "bit_fiyat": 84.1,
-     "bugun": 81.18,
+     "bugun": 81.04,
      "kesik": false
     },
     {
@@ -326,7 +326,7 @@
      "bas_fiyat": 86.05,
      "bit": "2026-11-13",
      "bit_fiyat": 84.1,
-     "bugun": 82.71,
+     "bugun": 82.64,
      "kesik": false
     },
     {
@@ -335,7 +335,7 @@
      "bas_fiyat": 91.65,
      "bit": "2026-12-01",
      "bit_fiyat": 82.15,
-     "bugun": 80.79,
+     "bugun": 80.62,
      "kesik": false
     },
     {
@@ -344,7 +344,7 @@
      "bas_fiyat": 92.2,
      "bit": "2026-08-28",
      "bit_fiyat": 90.35,
-     "bugun": 85.79,
+     "bugun": 85.72,
      "kesik": false
     },
     {
@@ -353,7 +353,7 @@
      "bas_fiyat": 114.3,
      "bit": "2026-12-01",
      "bit_fiyat": 82.15,
-     "bugun": 80.33,
+     "bugun": 80.1,
      "kesik": false
     },
     {
@@ -362,7 +362,7 @@
      "bas_fiyat": 84.1,
      "bit": "2026-12-01",
      "bit_fiyat": 82.15,
-     "bugun": 80.85,
+     "bugun": 80.69,
      "kesik": false
     }
    ],
@@ -373,7 +373,7 @@
      "bas_fiyat": 65.55,
      "bit": "2026-10-23",
      "bit_fiyat": 71.05,
-     "bugun": 71.71,
+     "bugun": 71.73,
      "kesik": false
     },
     {
@@ -382,7 +382,7 @@
      "bas_fiyat": 67.75,
      "bit": "2026-10-23",
      "bit_fiyat": 71.05,
-     "bugun": 71.48,
+     "bugun": 71.49,
      "kesik": false
     },
     {
@@ -391,7 +391,7 @@
      "bas_fiyat": 71.05,
      "bit": "2026-11-25",
      "bit_fiyat": 75.2,
-     "bugun": 77.46,
+     "bugun": 77.65,
      "kesik": true
     }
    ],
@@ -412,25 +412,25 @@
     {
      "ayar": "ikisi",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 74.75,
-     "seviye": 77.46,
+     "tarih": "2026-12-14",
+     "kapanis": 75.2,
+     "seviye": 77.65,
      "cizgi_bas": "2026-10-23",
      "cizgi_bit": "2026-11-25",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "TUPRS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 317.5,
-   "direnc": 346.63,
-   "direnc_yuzde": 9.2,
-   "destek": 324.26,
-   "destek_yuzde": 2.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 322.75,
+   "direnc": 345.29,
+   "direnc_yuzde": 7.0,
+   "destek": 325.17,
+   "destek_yuzde": 0.7,
    "direncler": [
     {
      "ayar": "siki",
@@ -438,7 +438,7 @@
      "bas_fiyat": 396.0,
      "bit": "2026-12-02",
      "bit_fiyat": 356.0,
-     "bugun": 347.76,
+     "bugun": 346.59,
      "kesik": false
     },
     {
@@ -447,7 +447,7 @@
      "bas_fiyat": 364.5,
      "bit": "2026-12-02",
      "bit_fiyat": 356.0,
-     "bugun": 351.42,
+     "bugun": 350.77,
      "kesik": false
     },
     {
@@ -456,7 +456,7 @@
      "bas_fiyat": 424.25,
      "bit": "2026-12-02",
      "bit_fiyat": 356.0,
-     "bugun": 346.63,
+     "bugun": 345.29,
      "kesik": false
     }
    ],
@@ -467,7 +467,7 @@
      "bas_fiyat": 170.8,
      "bit": "2025-12-22",
      "bit_fiyat": 182.4,
-     "bugun": 245.3,
+     "bugun": 245.56,
      "kesik": false
     },
     {
@@ -476,7 +476,7 @@
      "bas_fiyat": 133.1,
      "bit": "2026-06-25",
      "bit_fiyat": 215.1,
-     "bugun": 254.29,
+     "bugun": 254.62,
      "kesik": false
     },
     {
@@ -485,7 +485,7 @@
      "bas_fiyat": 140.4,
      "bit": "2026-06-25",
      "bit_fiyat": 215.1,
-     "bugun": 251.99,
+     "bugun": 252.3,
      "kesik": false
     },
     {
@@ -494,7 +494,7 @@
      "bas_fiyat": 215.1,
      "bit": "2026-11-25",
      "bit_fiyat": 313.25,
-     "bugun": 324.26,
+     "bugun": 325.17,
      "kesik": true
     },
     {
@@ -503,7 +503,7 @@
      "bas_fiyat": 283.0,
      "bit": "2026-11-25",
      "bit_fiyat": 313.25,
-     "bugun": 317.79,
+     "bugun": 318.17,
      "kesik": true
     },
     {
@@ -512,7 +512,7 @@
      "bas_fiyat": 170.8,
      "bit": "2025-12-29",
      "bit_fiyat": 183.1,
-     "bugun": 241.89,
+     "bugun": 242.14,
      "kesik": false
     },
     {
@@ -521,56 +521,32 @@
      "bas_fiyat": 183.1,
      "bit": "2026-06-25",
      "bit_fiyat": 215.1,
-     "bugun": 246.83,
+     "bugun": 247.1,
      "kesik": false
     }
    ],
-   "kirilimlar": [
-    {
-     "ayar": "ikisi",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 317.5,
-     "seviye": 324.26,
-     "cizgi_bas": "2026-06-25",
-     "cizgi_bit": "2026-11-25",
-     "ilk_gorulme": "11.12.2026 11:59",
-     "geri_dondu": true
-    }
-   ],
+   "kirilimlar": [],
    "bekleyen": [
     {
      "ayar": "ikisi",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 317.5,
-     "seviye": 324.26,
+     "tarih": "2026-12-14",
+     "kapanis": 322.75,
+     "seviye": 325.17,
      "cizgi_bas": "2026-06-25",
      "cizgi_bit": "2026-11-25",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
-    },
-    {
-     "ayar": "ikisi",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 317.5,
-     "seviye": 317.79,
-     "cizgi_bas": "2026-08-04",
-     "cizgi_bit": "2026-11-25",
-     "onay": 1,
-     "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "FROTO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 60.65,
-   "direnc": 68.21,
-   "direnc_yuzde": 12.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 60.9,
+   "direnc": 67.84,
+   "direnc_yuzde": 11.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -580,7 +556,7 @@
      "bas_fiyat": 113.8,
      "bit": "2026-04-17",
      "bit_fiyat": 109.3,
-     "bugun": 80.14,
+     "bugun": 79.96,
      "kesik": false
     },
     {
@@ -589,7 +565,7 @@
      "bas_fiyat": 92.3,
      "bit": "2026-09-09",
      "bit_fiyat": 84.85,
-     "bugun": 76.65,
+     "bugun": 76.53,
      "kesik": false
     },
     {
@@ -598,7 +574,7 @@
      "bas_fiyat": 135.4,
      "bit": "2026-11-10",
      "bit_fiyat": 76.8,
-     "bugun": 69.39,
+     "bugun": 69.07,
      "kesik": false
     },
     {
@@ -607,7 +583,7 @@
      "bas_fiyat": 80.95,
      "bit": "2026-11-10",
      "bit_fiyat": 76.8,
-     "bugun": 73.99,
+     "bugun": 73.87,
      "kesik": false
     },
     {
@@ -616,7 +592,7 @@
      "bas_fiyat": 76.8,
      "bit": "2026-12-01",
      "bit_fiyat": 71.2,
-     "bugun": 68.21,
+     "bugun": 67.84,
      "kesik": false
     }
    ],
@@ -638,12 +614,12 @@
   },
   {
    "hisse": "BIMAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 375.75,
-   "direnc": 384.38,
-   "direnc_yuzde": 2.3,
-   "destek": 364.85,
-   "destek_yuzde": -2.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 380.75,
+   "direnc": 383.34,
+   "direnc_yuzde": 0.7,
+   "destek": 365.43,
+   "destek_yuzde": -4.0,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -651,7 +627,7 @@
      "bas_fiyat": 443.25,
      "bit": "2026-11-16",
      "bit_fiyat": 404.0,
-     "bugun": 384.38,
+     "bugun": 383.34,
      "kesik": false
     },
     {
@@ -660,7 +636,7 @@
      "bas_fiyat": 414.5,
      "bit": "2026-11-16",
      "bit_fiyat": 404.0,
-     "bugun": 394.93,
+     "bugun": 394.45,
      "kesik": false
     }
    ],
@@ -671,7 +647,7 @@
      "bas_fiyat": 256.0,
      "bit": "2026-10-30",
      "bit_fiyat": 347.25,
-     "bugun": 359.42,
+     "bugun": 359.82,
      "kesik": false
     },
     {
@@ -680,7 +656,7 @@
      "bas_fiyat": 331.25,
      "bit": "2026-10-30",
      "bit_fiyat": 347.25,
-     "bugun": 350.54,
+     "bugun": 350.65,
      "kesik": false
     },
     {
@@ -689,7 +665,7 @@
      "bas_fiyat": 347.25,
      "bit": "2026-12-07",
      "bit_fiyat": 362.5,
-     "bugun": 364.85,
+     "bugun": 365.43,
      "kesik": false
     }
    ],
@@ -710,10 +686,10 @@
   },
   {
    "hisse": "THYAO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 334.0,
-   "direnc": 330.32,
-   "direnc_yuzde": -1.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 334.5,
+   "direnc": 330.1,
+   "direnc_yuzde": -1.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -723,7 +699,7 @@
      "bas_fiyat": 355.5,
      "bit": "2026-11-23",
      "bit_fiyat": 333.5,
-     "bugun": 330.32,
+     "bugun": 330.1,
      "kesik": true
     }
    ],
@@ -745,25 +721,25 @@
     {
      "ayar": "ikisi",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 334.0,
-     "seviye": 330.32,
+     "tarih": "2026-12-14",
+     "kapanis": 334.5,
+     "seviye": 330.1,
      "cizgi_bas": "2026-07-07",
      "cizgi_bit": "2026-11-23",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "EREGL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 30.22,
-   "direnc": 32.47,
-   "direnc_yuzde": 7.4,
-   "destek": 28.89,
-   "destek_yuzde": -4.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 30.36,
+   "direnc": 32.34,
+   "direnc_yuzde": 6.5,
+   "destek": 29.74,
+   "destek_yuzde": -2.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -771,7 +747,7 @@
      "bas_fiyat": 45.1,
      "bit": "2026-10-12",
      "bit_fiyat": 38.14,
-     "bugun": 32.89,
+     "bugun": 32.77,
      "kesik": false
     },
     {
@@ -780,7 +756,7 @@
      "bas_fiyat": 39.3,
      "bit": "2026-10-12",
      "bit_fiyat": 38.14,
-     "bugun": 34.3,
+     "bugun": 34.21,
      "kesik": false
     },
     {
@@ -789,7 +765,7 @@
      "bas_fiyat": 38.14,
      "bit": "2026-11-30",
      "bit_fiyat": 33.66,
-     "bugun": 32.47,
+     "bugun": 32.34,
      "kesik": false
     },
     {
@@ -798,7 +774,7 @@
      "bas_fiyat": 40.36,
      "bit": "2026-10-05",
      "bit_fiyat": 38.22,
-     "bugun": 32.81,
+     "bugun": 32.7,
      "kesik": false
     },
     {
@@ -807,7 +783,7 @@
      "bas_fiyat": 45.1,
      "bit": "2026-11-30",
      "bit_fiyat": 33.66,
-     "bugun": 32.53,
+     "bugun": 32.4,
      "kesik": false
     }
    ],
@@ -818,7 +794,7 @@
      "bas_fiyat": 22.92,
      "bit": "2025-12-30",
      "bit_fiyat": 23.46,
-     "bugun": 24.33,
+     "bugun": 24.34,
      "kesik": false
     },
     {
@@ -827,7 +803,7 @@
      "bas_fiyat": 23.46,
      "bit": "2026-11-25",
      "bit_fiyat": 28.62,
-     "bugun": 28.89,
+     "bugun": 28.92,
      "kesik": false
     },
     {
@@ -836,7 +812,16 @@
      "bas_fiyat": 26.78,
      "bit": "2026-11-25",
      "bit_fiyat": 28.62,
-     "bugun": 28.75,
+     "bugun": 28.76,
+     "kesik": false
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-11-25",
+     "bas_fiyat": 28.62,
+     "bit": "2026-12-09",
+     "bit_fiyat": 29.48,
+     "bugun": 29.74,
      "kesik": false
     }
    ],
@@ -845,10 +830,10 @@
   },
   {
    "hisse": "AKBNK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 56.65,
-   "direnc": 69.25,
-   "direnc_yuzde": 22.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 57.45,
+   "direnc": 69.13,
+   "direnc_yuzde": 20.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -858,7 +843,7 @@
      "bas_fiyat": 78.85,
      "bit": "2026-09-09",
      "bit_fiyat": 76.3,
-     "bugun": 72.79,
+     "bugun": 72.74,
      "kesik": false
     },
     {
@@ -867,7 +852,7 @@
      "bas_fiyat": 93.5,
      "bit": "2026-11-12",
      "bit_fiyat": 71.85,
-     "bugun": 69.25,
+     "bugun": 69.13,
      "kesik": false
     },
     {
@@ -876,7 +861,7 @@
      "bas_fiyat": 74.25,
      "bit": "2026-11-12",
      "bit_fiyat": 71.85,
-     "bugun": 70.45,
+     "bugun": 70.38,
      "kesik": false
     }
    ],
@@ -898,12 +883,12 @@
   },
   {
    "hisse": "AHGAZ",
-   "son_tarih": "2026-12-11",
-   "kapanis": 47.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 47.68,
    "direnc": null,
    "direnc_yuzde": null,
-   "destek": 42.9,
-   "destek_yuzde": -8.7,
+   "destek": 43.04,
+   "destek_yuzde": -9.7,
    "direncler": [],
    "destekler": [
     {
@@ -921,7 +906,7 @@
      "bas_fiyat": 26.54,
      "bit": "2026-08-19",
      "bit_fiyat": 31.98,
-     "bugun": 37.86,
+     "bugun": 37.93,
      "kesik": false
     },
     {
@@ -930,7 +915,7 @@
      "bas_fiyat": 31.98,
      "bit": "2026-11-26",
      "bit_fiyat": 41.42,
-     "bugun": 42.9,
+     "bugun": 43.04,
      "kesik": false
     },
     {
@@ -939,7 +924,7 @@
      "bas_fiyat": 36.56,
      "bit": "2026-11-26",
      "bit_fiyat": 41.42,
-     "bugun": 42.51,
+     "bugun": 42.61,
      "kesik": false
     },
     {
@@ -948,7 +933,7 @@
      "bas_fiyat": 30.02,
      "bit": "2026-08-19",
      "bit_fiyat": 31.98,
-     "bugun": 35.22,
+     "bugun": 35.26,
      "kesik": false
     }
    ],
@@ -980,10 +965,10 @@
   },
   {
    "hisse": "AGHOL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 23.36,
-   "direnc": 30.02,
-   "direnc_yuzde": 28.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 23.54,
+   "direnc": 29.93,
+   "direnc_yuzde": 27.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -993,7 +978,7 @@
      "bas_fiyat": 37.78,
      "bit": "2026-09-09",
      "bit_fiyat": 35.7,
-     "bugun": 33.96,
+     "bugun": 33.94,
      "kesik": false
     },
     {
@@ -1002,7 +987,7 @@
      "bas_fiyat": 35.34,
      "bit": "2026-10-12",
      "bit_fiyat": 34.18,
-     "bugun": 30.02,
+     "bugun": 29.93,
      "kesik": false
     },
     {
@@ -1011,7 +996,7 @@
      "bas_fiyat": 37.78,
      "bit": "2026-09-24",
      "bit_fiyat": 35.34,
-     "bugun": 33.85,
+     "bugun": 33.82,
      "kesik": false
     },
     {
@@ -1020,7 +1005,7 @@
      "bas_fiyat": 36.12,
      "bit": "2026-09-24",
      "bit_fiyat": 35.34,
-     "bugun": 34.21,
+     "bugun": 34.19,
      "kesik": false
     }
    ],
@@ -1030,10 +1015,10 @@
   },
   {
    "hisse": "AKCNS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 157.1,
-   "direnc": 187.72,
-   "direnc_yuzde": 19.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 158.5,
+   "direnc": 186.74,
+   "direnc_yuzde": 17.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1043,7 +1028,7 @@
      "bas_fiyat": 253.5,
      "bit": "2026-10-08",
      "bit_fiyat": 231.9,
-     "bugun": 187.72,
+     "bugun": 186.74,
      "kesik": false
     }
    ],
@@ -1058,15 +1043,15 @@
      "cizgi_bas": "2026-01-21",
      "cizgi_bit": "2026-11-27",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "AKFYE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 2.64,
    "direnc": null,
    "direnc_yuzde": null,
    "destek": null,
@@ -1078,12 +1063,12 @@
   },
   {
    "hisse": "AKSA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 10.02,
-   "direnc": 11.54,
-   "direnc_yuzde": 15.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 10.09,
+   "direnc": 11.52,
+   "direnc_yuzde": 14.2,
    "destek": 10.02,
-   "destek_yuzde": 0.0,
+   "destek_yuzde": -0.7,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1091,7 +1076,7 @@
      "bas_fiyat": 13.28,
      "bit": "2026-11-27",
      "bit_fiyat": 11.73,
-     "bugun": 11.54,
+     "bugun": 11.52,
      "kesik": false
     }
    ],
@@ -1125,29 +1110,16 @@
     }
    ],
    "kirilimlar": [],
-   "bekleyen": [
-    {
-     "ayar": "siki",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 10.02,
-     "seviye": 10.02,
-     "cizgi_bas": "2025-06-23",
-     "cizgi_bit": "2026-03-02",
-     "onay": 1,
-     "gerekli": 2,
-     "canli": false
-    }
-   ]
+   "bekleyen": []
   },
   {
    "hisse": "AKSEN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 63.1,
-   "direnc": 62.77,
-   "direnc_yuzde": -0.5,
-   "destek": 59.93,
-   "destek_yuzde": -5.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 62.25,
+   "direnc": 62.23,
+   "direnc_yuzde": -0.0,
+   "destek": 60.01,
+   "destek_yuzde": -3.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1155,7 +1127,7 @@
      "bas_fiyat": 87.7,
      "bit": "2026-09-09",
      "bit_fiyat": 83.3,
-     "bugun": 66.22,
+     "bugun": 65.96,
      "kesik": false
     },
     {
@@ -1164,7 +1136,7 @@
      "bas_fiyat": 75.85,
      "bit": "2026-11-13",
      "bit_fiyat": 73.5,
-     "bugun": 71.88,
+     "bugun": 71.8,
      "kesik": false
     },
     {
@@ -1173,7 +1145,7 @@
      "bas_fiyat": 117.5,
      "bit": "2026-11-30",
      "bit_fiyat": 67.65,
-     "bugun": 62.77,
+     "bugun": 62.23,
      "kesik": true
     },
     {
@@ -1182,7 +1154,7 @@
      "bas_fiyat": 73.5,
      "bit": "2026-11-30",
      "bit_fiyat": 67.65,
-     "bugun": 62.86,
+     "bugun": 62.33,
      "kesik": true
     }
    ],
@@ -1193,7 +1165,7 @@
      "bas_fiyat": 35.36,
      "bit": "2025-09-30",
      "bit_fiyat": 36.18,
-     "bugun": 51.66,
+     "bugun": 51.71,
      "kesik": false
     },
     {
@@ -1202,7 +1174,7 @@
      "bas_fiyat": 36.18,
      "bit": "2026-11-02",
      "bit_fiyat": 57.65,
-     "bugun": 59.93,
+     "bugun": 60.01,
      "kesik": false
     },
     {
@@ -1211,7 +1183,7 @@
      "bas_fiyat": 49.66,
      "bit": "2026-11-27",
      "bit_fiyat": 57.8,
-     "bugun": 58.11,
+     "bugun": 58.14,
      "kesik": false
     },
     {
@@ -1220,7 +1192,7 @@
      "bas_fiyat": 50.65,
      "bit": "2026-11-27",
      "bit_fiyat": 57.8,
-     "bugun": 58.08,
+     "bugun": 58.11,
      "kesik": false
     },
     {
@@ -1229,7 +1201,7 @@
      "bas_fiyat": 36.96,
      "bit": "2026-11-27",
      "bit_fiyat": 57.8,
-     "bugun": 58.52,
+     "bugun": 58.6,
      "kesik": false
     }
    ],
@@ -1238,37 +1210,25 @@
     {
      "ayar": "ikisi",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 63.1,
-     "seviye": 62.77,
+     "tarih": "2026-12-14",
+     "kapanis": 62.25,
+     "seviye": 62.23,
      "cizgi_bas": "2026-07-22",
      "cizgi_bit": "2026-11-30",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
-    },
-    {
-     "ayar": "ikisi",
-     "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 63.1,
-     "seviye": 62.86,
-     "cizgi_bas": "2026-11-13",
-     "cizgi_bit": "2026-11-30",
-     "onay": 1,
-     "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "ALARK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 100.5,
-   "direnc": 110.5,
-   "direnc_yuzde": 10.0,
-   "destek": 94.62,
-   "destek_yuzde": -5.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 101.4,
+   "direnc": 110.36,
+   "direnc_yuzde": 8.8,
+   "destek": 94.67,
+   "destek_yuzde": -6.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1276,7 +1236,7 @@
      "bas_fiyat": 119.9,
      "bit": "2026-12-02",
      "bit_fiyat": 111.5,
-     "bugun": 110.5,
+     "bugun": 110.36,
      "kesik": false
     }
    ],
@@ -1287,7 +1247,7 @@
      "bas_fiyat": 86.25,
      "bit": "2026-05-22",
      "bit_fiyat": 88.0,
-     "bugun": 94.62,
+     "bugun": 94.67,
      "kesik": false
     },
     {
@@ -1296,7 +1256,7 @@
      "bas_fiyat": 86.05,
      "bit": "2026-11-02",
      "bit_fiyat": 89.1,
-     "bugun": 89.68,
+     "bugun": 89.7,
      "kesik": false
     },
     {
@@ -1305,7 +1265,7 @@
      "bas_fiyat": 87.2,
      "bit": "2026-11-02",
      "bit_fiyat": 89.1,
-     "bugun": 89.49,
+     "bugun": 89.5,
      "kesik": false
     }
    ],
@@ -1326,10 +1286,10 @@
   },
   {
    "hisse": "ALBRK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 7.0,
-   "direnc": 8.44,
-   "direnc_yuzde": 20.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 7.12,
+   "direnc": 8.43,
+   "direnc_yuzde": 18.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1339,7 +1299,7 @@
      "bas_fiyat": 10.54,
      "bit": "2026-08-24",
      "bit_fiyat": 9.43,
-     "bugun": 8.75,
+     "bugun": 8.74,
      "kesik": false
     },
     {
@@ -1348,7 +1308,7 @@
      "bas_fiyat": 9.0,
      "bit": "2026-11-12",
      "bit_fiyat": 8.81,
-     "bugun": 8.63,
+     "bugun": 8.62,
      "kesik": false
     },
     {
@@ -1357,7 +1317,7 @@
      "bas_fiyat": 10.54,
      "bit": "2026-09-09",
      "bit_fiyat": 9.3,
-     "bugun": 8.71,
+     "bugun": 8.7,
      "kesik": false
     },
     {
@@ -1366,7 +1326,7 @@
      "bas_fiyat": 9.3,
      "bit": "2026-10-12",
      "bit_fiyat": 9.0,
-     "bugun": 8.44,
+     "bugun": 8.43,
      "kesik": false
     },
     {
@@ -1375,7 +1335,7 @@
      "bas_fiyat": 9.43,
      "bit": "2026-11-12",
      "bit_fiyat": 8.81,
-     "bugun": 8.58,
+     "bugun": 8.57,
      "kesik": false
     }
    ],
@@ -1385,10 +1345,10 @@
   },
   {
    "hisse": "ALTNY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 10.23,
-   "direnc": 10.54,
-   "direnc_yuzde": 3.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 10.66,
+   "direnc": 10.47,
+   "direnc_yuzde": -1.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1398,7 +1358,7 @@
      "bas_fiyat": 24.02,
      "bit": "2026-05-11",
      "bit_fiyat": 20.96,
-     "bugun": 18.68,
+     "bugun": 18.67,
      "kesik": false
     },
     {
@@ -1407,7 +1367,7 @@
      "bas_fiyat": 20.96,
      "bit": "2026-08-24",
      "bit_fiyat": 19.73,
-     "bugun": 18.36,
+     "bugun": 18.34,
      "kesik": false
     },
     {
@@ -1416,7 +1376,7 @@
      "bas_fiyat": 19.73,
      "bit": "2026-09-10",
      "bit_fiyat": 18.71,
-     "bugun": 13.61,
+     "bugun": 13.53,
      "kesik": false
     },
     {
@@ -1425,7 +1385,7 @@
      "bas_fiyat": 13.82,
      "bit": "2026-11-16",
      "bit_fiyat": 11.85,
-     "bugun": 10.64,
+     "bugun": 10.58,
      "kesik": false
     },
     {
@@ -1434,7 +1394,7 @@
      "bas_fiyat": 11.85,
      "bit": "2026-12-02",
      "bit_fiyat": 11.02,
-     "bugun": 10.54,
+     "bugun": 10.47,
      "kesik": false
     },
     {
@@ -1443,20 +1403,57 @@
      "bas_fiyat": 13.82,
      "bit": "2026-12-02",
      "bit_fiyat": 11.02,
-     "bugun": 10.56,
+     "bugun": 10.5,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "siki",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 10.66,
+     "seviye": 10.58,
+     "cizgi_bas": "2026-10-01",
+     "cizgi_bit": "2026-11-16",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 10.66,
+     "seviye": 10.47,
+     "cizgi_bas": "2026-11-16",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 10.66,
+     "seviye": 10.5,
+     "cizgi_bas": "2026-10-01",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ANHYT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 76.0,
-   "direnc": 88.89,
-   "direnc_yuzde": 17.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 76.45,
+   "direnc": 88.46,
+   "direnc_yuzde": 15.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1466,7 +1463,7 @@
      "bas_fiyat": 125.7,
      "bit": "2026-08-05",
      "bit_fiyat": 122.5,
-     "bugun": 119.3,
+     "bugun": 119.26,
      "kesik": false
     },
     {
@@ -1475,7 +1472,7 @@
      "bas_fiyat": 122.5,
      "bit": "2026-10-14",
      "bit_fiyat": 106.5,
-     "bugun": 93.38,
+     "bugun": 93.06,
      "kesik": false
     },
     {
@@ -1484,7 +1481,7 @@
      "bas_fiyat": 110.0,
      "bit": "2026-10-14",
      "bit_fiyat": 106.5,
-     "bugun": 99.98,
+     "bugun": 99.82,
      "kesik": false
     },
     {
@@ -1493,7 +1490,7 @@
      "bas_fiyat": 106.5,
      "bit": "2026-11-16",
      "bit_fiyat": 97.05,
-     "bugun": 88.89,
+     "bugun": 88.46,
      "kesik": false
     },
     {
@@ -1502,7 +1499,7 @@
      "bas_fiyat": 125.7,
      "bit": "2026-08-05",
      "bit_fiyat": 122.5,
-     "bugun": 119.95,
+     "bugun": 119.92,
      "kesik": false
     }
    ],
@@ -1512,10 +1509,10 @@
   },
   {
    "hisse": "ANSGR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 20.08,
-   "direnc": 20.97,
-   "direnc_yuzde": 4.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 20.1,
+   "direnc": 20.88,
+   "direnc_yuzde": 3.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1525,7 +1522,7 @@
      "bas_fiyat": 31.52,
      "bit": "2026-08-11",
      "bit_fiyat": 29.68,
-     "bugun": 27.33,
+     "bugun": 27.3,
      "kesik": false
     },
     {
@@ -1534,7 +1531,7 @@
      "bas_fiyat": 31.24,
      "bit": "2026-08-11",
      "bit_fiyat": 29.68,
-     "bugun": 27.34,
+     "bugun": 27.31,
      "kesik": false
     },
     {
@@ -1543,7 +1540,7 @@
      "bas_fiyat": 28.88,
      "bit": "2026-09-15",
      "bit_fiyat": 27.22,
-     "bugun": 21.5,
+     "bugun": 21.41,
      "kesik": false
     },
     {
@@ -1552,7 +1549,7 @@
      "bas_fiyat": 24.76,
      "bit": "2026-11-05",
      "bit_fiyat": 23.26,
-     "bugun": 20.97,
+     "bugun": 20.88,
      "kesik": false
     }
    ],
@@ -1562,10 +1559,10 @@
   },
   {
    "hisse": "ARCLK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 59.0,
-   "direnc": 61.01,
-   "direnc_yuzde": 3.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 59.55,
+   "direnc": 60.54,
+   "direnc_yuzde": 1.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1575,7 +1572,7 @@
      "bas_fiyat": 104.8,
      "bit": "2026-08-06",
      "bit_fiyat": 100.8,
-     "bugun": 87.94,
+     "bugun": 87.8,
      "kesik": false
     },
     {
@@ -1584,7 +1581,7 @@
      "bas_fiyat": 136.0,
      "bit": "2026-09-09",
      "bit_fiyat": 97.7,
-     "bugun": 79.38,
+     "bugun": 79.11,
      "kesik": false
     },
     {
@@ -1593,7 +1590,7 @@
      "bas_fiyat": 100.8,
      "bit": "2026-09-09",
      "bit_fiyat": 97.7,
-     "bugun": 89.18,
+     "bugun": 89.05,
      "kesik": false
     },
     {
@@ -1602,7 +1599,7 @@
      "bas_fiyat": 81.65,
      "bit": "2026-12-02",
      "bit_fiyat": 65.8,
-     "bugun": 62.72,
+     "bugun": 62.28,
      "kesik": false
     },
     {
@@ -1611,7 +1608,7 @@
      "bas_fiyat": 71.8,
      "bit": "2026-12-02",
      "bit_fiyat": 65.8,
-     "bugun": 63.17,
+     "bugun": 62.8,
      "kesik": false
     },
     {
@@ -1620,7 +1617,7 @@
      "bas_fiyat": 77.9,
      "bit": "2026-11-10",
      "bit_fiyat": 71.8,
-     "bugun": 61.01,
+     "bugun": 60.54,
      "kesik": false
     },
     {
@@ -1629,7 +1626,7 @@
      "bas_fiyat": 97.7,
      "bit": "2026-12-02",
      "bit_fiyat": 65.8,
-     "bugun": 62.02,
+     "bugun": 61.47,
      "kesik": false
     }
    ],
@@ -1639,12 +1636,12 @@
   },
   {
    "hisse": "ASTOR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 155.3,
-   "direnc": 161.42,
-   "direnc_yuzde": 3.9,
-   "destek": 137.66,
-   "destek_yuzde": -11.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 156.5,
+   "direnc": 160.51,
+   "direnc_yuzde": 2.6,
+   "destek": 137.76,
+   "destek_yuzde": -12.0,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1652,7 +1649,7 @@
      "bas_fiyat": 385.75,
      "bit": "2026-08-27",
      "bit_fiyat": 357.75,
-     "bugun": 322.75,
+     "bugun": 322.28,
      "kesik": false
     },
     {
@@ -1661,7 +1658,7 @@
      "bas_fiyat": 189.6,
      "bit": "2026-11-13",
      "bit_fiyat": 179.6,
-     "bugun": 161.42,
+     "bugun": 160.51,
      "kesik": false
     },
     {
@@ -1670,7 +1667,7 @@
      "bas_fiyat": 189.6,
      "bit": "2026-11-30",
      "bit_fiyat": 171.4,
-     "bugun": 163.95,
+     "bugun": 163.13,
      "kesik": false
     },
     {
@@ -1679,7 +1676,7 @@
      "bas_fiyat": 179.6,
      "bit": "2026-11-30",
      "bit_fiyat": 171.4,
-     "bugun": 164.69,
+     "bugun": 163.95,
      "kesik": false
     }
    ],
@@ -1690,7 +1687,7 @@
      "bas_fiyat": 115.1,
      "bit": "2026-11-23",
      "bit_fiyat": 136.3,
-     "bugun": 137.66,
+     "bugun": 137.76,
      "kesik": false
     }
    ],
@@ -1699,12 +1696,12 @@
   },
   {
    "hisse": "AYGAZ",
-   "son_tarih": "2026-12-11",
-   "kapanis": 222.4,
-   "direnc": 250.75,
-   "direnc_yuzde": 12.7,
-   "destek": 214.0,
-   "destek_yuzde": -3.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 226.7,
+   "direnc": 249.0,
+   "direnc_yuzde": 9.8,
+   "destek": 214.07,
+   "destek_yuzde": -5.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1712,7 +1709,7 @@
      "bas_fiyat": 341.25,
      "bit": "2026-11-13",
      "bit_fiyat": 285.75,
-     "bugun": 261.08,
+     "bugun": 259.85,
      "kesik": false
     },
     {
@@ -1721,7 +1718,7 @@
      "bas_fiyat": 302.25,
      "bit": "2026-11-13",
      "bit_fiyat": 285.75,
-     "bugun": 273.96,
+     "bugun": 273.38,
      "kesik": false
     },
     {
@@ -1730,7 +1727,7 @@
      "bas_fiyat": 285.75,
      "bit": "2026-12-02",
      "bit_fiyat": 263.0,
-     "bugun": 250.75,
+     "bugun": 249.0,
      "kesik": false
     }
    ],
@@ -1741,7 +1738,7 @@
      "bas_fiyat": 148.9,
      "bit": "2025-09-08",
      "bit_fiyat": 153.1,
-     "bugun": 196.18,
+     "bugun": 196.32,
      "kesik": false
     },
     {
@@ -1750,7 +1747,7 @@
      "bas_fiyat": 197.0,
      "bit": "2026-06-26",
      "bit_fiyat": 205.5,
-     "bugun": 214.0,
+     "bugun": 214.07,
      "kesik": false
     }
    ],
@@ -1782,12 +1779,12 @@
   },
   {
    "hisse": "BERA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 9.24,
-   "direnc": 9.29,
-   "direnc_yuzde": 0.5,
-   "destek": 9.04,
-   "destek_yuzde": -2.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 9.41,
+   "direnc": 9.22,
+   "direnc_yuzde": -2.0,
+   "destek": 9.05,
+   "destek_yuzde": -3.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -1795,7 +1792,7 @@
      "bas_fiyat": 15.18,
      "bit": "2026-08-24",
      "bit_fiyat": 14.53,
-     "bugun": 12.65,
+     "bugun": 12.63,
      "kesik": false
     },
     {
@@ -1804,7 +1801,7 @@
      "bas_fiyat": 15.18,
      "bit": "2026-09-09",
      "bit_fiyat": 14.24,
-     "bugun": 12.65,
+     "bugun": 12.63,
      "kesik": false
     },
     {
@@ -1813,7 +1810,7 @@
      "bas_fiyat": 18.54,
      "bit": "2026-10-05",
      "bit_fiyat": 13.3,
-     "bugun": 10.12,
+     "bugun": 10.05,
      "kesik": false
     },
     {
@@ -1822,7 +1819,7 @@
      "bas_fiyat": 14.24,
      "bit": "2026-10-05",
      "bit_fiyat": 13.3,
-     "bugun": 10.79,
+     "bugun": 10.74,
      "kesik": false
     },
     {
@@ -1831,7 +1828,7 @@
      "bas_fiyat": 10.66,
      "bit": "2026-12-01",
      "bit_fiyat": 9.9,
-     "bugun": 9.29,
+     "bugun": 9.22,
      "kesik": false
     }
    ],
@@ -1842,7 +1839,7 @@
      "bas_fiyat": 8.75,
      "bit": "2026-12-08",
      "bit_fiyat": 9.01,
-     "bugun": 9.04,
+     "bugun": 9.05,
      "kesik": false
     }
    ],
@@ -1870,14 +1867,27 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 9.41,
+     "seviye": 9.22,
+     "cizgi_bas": "2026-11-17",
+     "cizgi_bit": "2026-12-01",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "BINHO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.94,
-   "direnc": 3.31,
-   "direnc_yuzde": 12.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 3.18,
+   "direnc": 3.19,
+   "direnc_yuzde": 0.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1887,7 +1897,7 @@
      "bas_fiyat": 14.01,
      "bit": "2026-08-28",
      "bit_fiyat": 11.92,
-     "bugun": 11.29,
+     "bugun": 11.28,
      "kesik": false
     },
     {
@@ -1905,7 +1915,7 @@
      "bas_fiyat": 7.52,
      "bit": "2026-12-01",
      "bit_fiyat": 4.24,
-     "bugun": 3.68,
+     "bugun": 3.61,
      "kesik": false
     },
     {
@@ -1914,7 +1924,7 @@
      "bas_fiyat": 6.49,
      "bit": "2026-12-01",
      "bit_fiyat": 4.24,
-     "bugun": 3.73,
+     "bugun": 3.66,
      "kesik": false
     },
     {
@@ -1923,7 +1933,7 @@
      "bas_fiyat": 11.92,
      "bit": "2026-12-01",
      "bit_fiyat": 4.24,
-     "bugun": 3.31,
+     "bugun": 3.19,
      "kesik": false
     }
    ],
@@ -1933,12 +1943,12 @@
   },
   {
    "hisse": "BRSAN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 652.0,
-   "direnc": 701.27,
-   "direnc_yuzde": 7.6,
-   "destek": 633.38,
-   "destek_yuzde": -2.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 667.0,
+   "direnc": 700.53,
+   "direnc_yuzde": 5.0,
+   "destek": 635.5,
+   "destek_yuzde": -4.7,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1946,7 +1956,7 @@
      "bas_fiyat": 789.0,
      "bit": "2026-08-24",
      "bit_fiyat": 759.5,
-     "bugun": 741.94,
+     "bugun": 741.71,
      "kesik": false
     },
     {
@@ -1955,7 +1965,7 @@
      "bas_fiyat": 759.5,
      "bit": "2026-12-02",
      "bit_fiyat": 706.5,
-     "bugun": 701.27,
+     "bugun": 700.53,
      "kesik": false
     },
     {
@@ -1964,7 +1974,7 @@
      "bas_fiyat": 731.0,
      "bit": "2026-12-02",
      "bit_fiyat": 706.5,
-     "bugun": 703.64,
+     "bugun": 703.23,
      "kesik": false
     }
    ],
@@ -1975,7 +1985,7 @@
      "bas_fiyat": 322.0,
      "bit": "2026-05-22",
      "bit_fiyat": 427.0,
-     "bugun": 496.34,
+     "bugun": 496.83,
      "kesik": false
     },
     {
@@ -1984,7 +1994,7 @@
      "bas_fiyat": 383.5,
      "bit": "2026-05-22",
      "bit_fiyat": 427.0,
-     "bugun": 467.87,
+     "bugun": 468.16,
      "kesik": false
     },
     {
@@ -1993,7 +2003,7 @@
      "bas_fiyat": 427.0,
      "bit": "2026-11-20",
      "bit_fiyat": 601.5,
-     "bugun": 622.44,
+     "bugun": 623.84,
      "kesik": false
     },
     {
@@ -2002,7 +2012,7 @@
      "bas_fiyat": 504.5,
      "bit": "2026-11-20",
      "bit_fiyat": 601.5,
-     "bugun": 619.92,
+     "bugun": 621.15,
      "kesik": false
     },
     {
@@ -2011,7 +2021,7 @@
      "bas_fiyat": 601.5,
      "bit": "2026-12-08",
      "bit_fiyat": 627.0,
-     "bugun": 633.38,
+     "bugun": 635.5,
      "kesik": false
     }
    ],
@@ -2020,10 +2030,10 @@
   },
   {
    "hisse": "BRYAT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1155.0,
-   "direnc": 1214.36,
-   "direnc_yuzde": 5.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1189.0,
+   "direnc": 1207.45,
+   "direnc_yuzde": 1.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2033,7 +2043,7 @@
      "bas_fiyat": 1930.0,
      "bit": "2026-09-11",
      "bit_fiyat": 1752.0,
-     "bugun": 1277.33,
+     "bugun": 1269.92,
      "kesik": false
     },
     {
@@ -2042,7 +2052,7 @@
      "bas_fiyat": 1836.0,
      "bit": "2026-09-11",
      "bit_fiyat": 1752.0,
-     "bugun": 1368.0,
+     "bugun": 1362.0,
      "kesik": false
     },
     {
@@ -2051,7 +2061,7 @@
      "bas_fiyat": 1546.0,
      "bit": "2026-11-05",
      "bit_fiyat": 1394.0,
-     "bugun": 1214.36,
+     "bugun": 1207.45,
      "kesik": false
     }
    ],
@@ -2084,12 +2094,12 @@
   },
   {
    "hisse": "BTCIM",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.64,
-   "direnc": 1.62,
-   "direnc_yuzde": -1.2,
-   "destek": 1.59,
-   "destek_yuzde": -3.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.72,
+   "direnc": 1.58,
+   "direnc_yuzde": -8.1,
+   "destek": 1.6,
+   "destek_yuzde": -7.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -2097,7 +2107,7 @@
      "bas_fiyat": 7.0,
      "bit": "2026-06-23",
      "bit_fiyat": 6.39,
-     "bugun": 4.71,
+     "bugun": 4.7,
      "kesik": false
     },
     {
@@ -2106,7 +2116,7 @@
      "bas_fiyat": 2.16,
      "bit": "2026-11-11",
      "bit_fiyat": 2.06,
-     "bugun": 1.96,
+     "bugun": 1.95,
      "kesik": false
     },
     {
@@ -2124,7 +2134,7 @@
      "bas_fiyat": 5.74,
      "bit": "2026-08-06",
      "bit_fiyat": 5.18,
-     "bugun": 2.03,
+     "bugun": 1.99,
      "kesik": false
     },
     {
@@ -2133,7 +2143,7 @@
      "bas_fiyat": 2.18,
      "bit": "2026-11-11",
      "bit_fiyat": 2.06,
-     "bugun": 1.96,
+     "bugun": 1.95,
      "kesik": false
     },
     {
@@ -2142,7 +2152,7 @@
      "bas_fiyat": 6.17,
      "bit": "2026-11-30",
      "bit_fiyat": 1.99,
-     "bugun": 1.62,
+     "bugun": 1.58,
      "kesik": true
     }
    ],
@@ -2153,7 +2163,7 @@
      "bas_fiyat": 1.36,
      "bit": "2026-12-08",
      "bit_fiyat": 1.57,
-     "bugun": 1.59,
+     "bugun": 1.6,
      "kesik": false
     }
    ],
@@ -2174,23 +2184,23 @@
     {
      "ayar": "esnek",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 1.64,
-     "seviye": 1.62,
+     "tarih": "2026-12-14",
+     "kapanis": 1.72,
+     "seviye": 1.58,
      "cizgi_bas": "2026-07-06",
      "cizgi_bit": "2026-11-30",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "CANTE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 0.81,
-   "direnc": 0.87,
-   "direnc_yuzde": 7.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 0.84,
+   "direnc": 0.86,
+   "direnc_yuzde": 2.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2200,7 +2210,7 @@
      "bas_fiyat": 1.96,
      "bit": "2026-09-16",
      "bit_fiyat": 1.39,
-     "bugun": 0.99,
+     "bugun": 0.98,
      "kesik": false
     },
     {
@@ -2209,7 +2219,7 @@
      "bas_fiyat": 1.43,
      "bit": "2026-09-16",
      "bit_fiyat": 1.39,
-     "bugun": 1.19,
+     "bugun": 1.18,
      "kesik": false
     },
     {
@@ -2227,7 +2237,7 @@
      "bas_fiyat": 1.39,
      "bit": "2026-11-16",
      "bit_fiyat": 1.03,
-     "bugun": 0.87,
+     "bugun": 0.86,
      "kesik": false
     },
     {
@@ -2246,12 +2256,12 @@
   },
   {
    "hisse": "CCOLA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 77.1,
-   "direnc": 83.11,
-   "direnc_yuzde": 7.8,
-   "destek": 78.24,
-   "destek_yuzde": 1.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 78.05,
+   "direnc": 83.0,
+   "direnc_yuzde": 6.3,
+   "destek": 78.65,
+   "destek_yuzde": 0.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -2259,7 +2269,7 @@
      "bas_fiyat": 93.4,
      "bit": "2026-12-03",
      "bit_fiyat": 83.75,
-     "bugun": 83.11,
+     "bugun": 83.0,
      "kesik": false
     },
     {
@@ -2268,7 +2278,7 @@
      "bas_fiyat": 91.2,
      "bit": "2026-12-03",
      "bit_fiyat": 83.75,
-     "bugun": 83.2,
+     "bugun": 83.11,
      "kesik": false
     },
     {
@@ -2277,7 +2287,7 @@
      "bas_fiyat": 93.5,
      "bit": "2026-12-03",
      "bit_fiyat": 83.75,
-     "bugun": 83.13,
+     "bugun": 83.03,
      "kesik": false
     }
    ],
@@ -2288,7 +2298,7 @@
      "bas_fiyat": 45.44,
      "bit": "2026-11-06",
      "bit_fiyat": 67.95,
-     "bugun": 70.06,
+     "bugun": 70.14,
      "kesik": false
     },
     {
@@ -2297,41 +2307,59 @@
      "bas_fiyat": 65.65,
      "bit": "2026-11-06",
      "bit_fiyat": 67.95,
-     "bugun": 68.33,
+     "bugun": 68.35,
      "kesik": false
     },
     {
-     "ayar": "ikisi",
+     "ayar": "siki",
      "bas": "2026-11-06",
      "bas_fiyat": 67.95,
      "bit": "2026-11-25",
      "bit_fiyat": 73.3,
-     "bugun": 78.24,
+     "bugun": 78.65,
      "kesik": true
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-11-25",
+     "bas_fiyat": 73.3,
+     "bit": "2026-12-09",
+     "bit_fiyat": 75.8,
+     "bugun": 76.55,
+     "kesik": false
+    },
+    {
+     "ayar": "esnek",
+     "bas": "2026-11-06",
+     "bas_fiyat": 67.95,
+     "bit": "2026-12-09",
+     "bit_fiyat": 75.8,
+     "bugun": 76.82,
+     "kesik": false
     }
    ],
    "kirilimlar": [],
    "bekleyen": [
     {
-     "ayar": "ikisi",
+     "ayar": "siki",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 77.1,
-     "seviye": 78.24,
+     "tarih": "2026-12-14",
+     "kapanis": 78.05,
+     "seviye": 78.65,
      "cizgi_bas": "2026-11-06",
      "cizgi_bit": "2026-11-25",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "CIMSA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 39.38,
-   "direnc": 39.85,
-   "direnc_yuzde": 1.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 39.9,
+   "direnc": 39.71,
+   "direnc_yuzde": -0.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2341,7 +2369,7 @@
      "bas_fiyat": 52.5,
      "bit": "2026-07-22",
      "bit_fiyat": 51.2,
-     "bugun": 46.15,
+     "bugun": 46.1,
      "kesik": false
     },
     {
@@ -2350,7 +2378,7 @@
      "bas_fiyat": 51.2,
      "bit": "2026-11-05",
      "bit_fiyat": 43.34,
-     "bugun": 40.62,
+     "bugun": 40.51,
      "kesik": false
     },
     {
@@ -2359,7 +2387,7 @@
      "bas_fiyat": 46.76,
      "bit": "2026-11-05",
      "bit_fiyat": 43.34,
-     "bugun": 41.12,
+     "bugun": 41.03,
      "kesik": false
     },
     {
@@ -2368,22 +2396,35 @@
      "bas_fiyat": 60.0,
      "bit": "2026-11-05",
      "bit_fiyat": 43.34,
-     "bugun": 39.85,
+     "bugun": 39.71,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 39.9,
+     "seviye": 39.71,
+     "cizgi_bas": "2026-05-07",
+     "cizgi_bit": "2026-11-05",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "CVKMD",
-   "son_tarih": "2026-12-11",
-   "kapanis": 11.68,
-   "direnc": 13.93,
-   "direnc_yuzde": 19.3,
-   "destek": 10.97,
-   "destek_yuzde": -6.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 11.57,
+   "direnc": 13.89,
+   "direnc_yuzde": 20.1,
+   "destek": 10.99,
+   "destek_yuzde": -5.0,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -2391,7 +2432,7 @@
      "bas_fiyat": 18.14,
      "bit": "2026-08-17",
      "bit_fiyat": 17.56,
-     "bugun": 16.45,
+     "bugun": 16.43,
      "kesik": false
     },
     {
@@ -2400,7 +2441,7 @@
      "bas_fiyat": 17.56,
      "bit": "2026-11-09",
      "bit_fiyat": 14.98,
-     "bugun": 13.93,
+     "bugun": 13.89,
      "kesik": false
     },
     {
@@ -2409,7 +2450,7 @@
      "bas_fiyat": 16.9,
      "bit": "2026-11-09",
      "bit_fiyat": 14.98,
-     "bugun": 14.02,
+     "bugun": 13.98,
      "kesik": false
     }
    ],
@@ -2420,7 +2461,7 @@
      "bas_fiyat": 3.26,
      "bit": "2025-07-23",
      "bit_fiyat": 4.39,
-     "bugun": 9.4,
+     "bugun": 9.42,
      "kesik": false
     },
     {
@@ -2429,7 +2470,7 @@
      "bas_fiyat": 4.25,
      "bit": "2025-07-23",
      "bit_fiyat": 4.39,
-     "bugun": 6.45,
+     "bugun": 6.46,
      "kesik": false
     },
     {
@@ -2447,7 +2488,7 @@
      "bas_fiyat": 6.37,
      "bit": "2026-11-25",
      "bit_fiyat": 10.76,
-     "bugun": 10.97,
+     "bugun": 10.99,
      "kesik": false
     },
     {
@@ -2456,7 +2497,7 @@
      "bas_fiyat": 10.5,
      "bit": "2026-11-25",
      "bit_fiyat": 10.76,
-     "bugun": 10.94,
+     "bugun": 10.96,
      "kesik": false
     },
     {
@@ -2465,7 +2506,7 @@
      "bas_fiyat": 4.39,
      "bit": "2025-09-12",
      "bit_fiyat": 4.93,
-     "bugun": 9.56,
+     "bugun": 9.57,
      "kesik": false
     }
    ],
@@ -2474,10 +2515,10 @@
   },
   {
    "hisse": "CWENE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 16.92,
-   "direnc": 18.7,
-   "direnc_yuzde": 10.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 17.17,
+   "direnc": 18.37,
+   "direnc_yuzde": 7.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2487,7 +2528,7 @@
      "bas_fiyat": 40.44,
      "bit": "2026-12-02",
      "bit_fiyat": 21.0,
-     "bugun": 18.94,
+     "bugun": 18.64,
      "kesik": false
     },
     {
@@ -2496,7 +2537,7 @@
      "bas_fiyat": 26.48,
      "bit": "2026-12-02",
      "bit_fiyat": 21.0,
-     "bugun": 20.22,
+     "bugun": 20.11,
      "kesik": false
     },
     {
@@ -2505,7 +2546,7 @@
      "bas_fiyat": 48.3,
      "bit": "2026-12-02",
      "bit_fiyat": 21.0,
-     "bugun": 18.7,
+     "bugun": 18.37,
      "kesik": false
     }
    ],
@@ -2520,17 +2561,17 @@
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-11-20",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "DOAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 105.1,
-   "direnc": 108.04,
-   "direnc_yuzde": 2.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 107.5,
+   "direnc": 106.75,
+   "direnc_yuzde": -0.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2540,7 +2581,7 @@
      "bas_fiyat": 247.0,
      "bit": "2026-08-10",
      "bit_fiyat": 198.2,
-     "bugun": 161.18,
+     "bugun": 160.76,
      "kesik": false
     },
     {
@@ -2549,7 +2590,7 @@
      "bas_fiyat": 209.1,
      "bit": "2026-08-10",
      "bit_fiyat": 198.2,
-     "bugun": 174.8,
+     "bugun": 174.54,
      "kesik": false
     },
     {
@@ -2558,7 +2599,7 @@
      "bas_fiyat": 178.5,
      "bit": "2026-09-09",
      "bit_fiyat": 167.7,
-     "bugun": 116.79,
+     "bugun": 116.01,
      "kesik": false
     },
     {
@@ -2567,7 +2608,7 @@
      "bas_fiyat": 167.7,
      "bit": "2026-09-23",
      "bit_fiyat": 160.5,
-     "bugun": 120.18,
+     "bugun": 119.46,
      "kesik": false
     },
     {
@@ -2576,7 +2617,7 @@
      "bas_fiyat": 198.2,
      "bit": "2026-10-30",
      "bit_fiyat": 149.2,
-     "bugun": 123.86,
+     "bugun": 123.01,
      "kesik": false
     },
     {
@@ -2585,7 +2626,7 @@
      "bas_fiyat": 160.5,
      "bit": "2026-10-30",
      "bit_fiyat": 149.2,
-     "bugun": 136.16,
+     "bugun": 135.73,
      "kesik": false
     },
     {
@@ -2594,20 +2635,33 @@
      "bas_fiyat": 139.1,
      "bit": "2026-12-02",
      "bit_fiyat": 117.1,
-     "bugun": 108.04,
+     "bugun": 106.75,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 107.5,
+     "seviye": 106.75,
+     "cizgi_bas": "2026-11-09",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "DOHOL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 14.63,
-   "direnc": 14.84,
-   "direnc_yuzde": 1.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 15.05,
+   "direnc": 14.69,
+   "direnc_yuzde": -2.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2617,7 +2671,7 @@
      "bas_fiyat": 25.24,
      "bit": "2026-08-28",
      "bit_fiyat": 22.86,
-     "bugun": 20.41,
+     "bugun": 20.38,
      "kesik": false
     },
     {
@@ -2626,7 +2680,7 @@
      "bas_fiyat": 23.36,
      "bit": "2026-08-28",
      "bit_fiyat": 22.86,
-     "bugun": 22.16,
+     "bugun": 22.15,
      "kesik": false
     },
     {
@@ -2635,7 +2689,7 @@
      "bas_fiyat": 22.86,
      "bit": "2026-09-14",
      "bit_fiyat": 22.08,
-     "bugun": 17.61,
+     "bugun": 17.54,
      "kesik": false
     },
     {
@@ -2644,7 +2698,7 @@
      "bas_fiyat": 22.08,
      "bit": "2026-11-10",
      "bit_fiyat": 18.36,
-     "bugun": 16.22,
+     "bugun": 16.13,
      "kesik": false
     },
     {
@@ -2653,7 +2707,7 @@
      "bas_fiyat": 18.36,
      "bit": "2026-12-03",
      "bit_fiyat": 15.76,
-     "bugun": 14.84,
+     "bugun": 14.69,
      "kesik": false
     }
    ],
@@ -2671,16 +2725,29 @@
      "geri_dondu": true
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 15.05,
+     "seviye": 14.69,
+     "cizgi_bas": "2026-11-10",
+     "cizgi_bit": "2026-12-03",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ECILC",
-   "son_tarih": "2026-12-11",
-   "kapanis": 46.02,
-   "direnc": 50.69,
-   "direnc_yuzde": 10.1,
-   "destek": 44.49,
-   "destek_yuzde": -3.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 46.96,
+   "direnc": 50.27,
+   "direnc_yuzde": 7.0,
+   "destek": 44.62,
+   "destek_yuzde": -5.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -2688,7 +2755,7 @@
      "bas_fiyat": 132.2,
      "bit": "2026-03-18",
      "bit_fiyat": 126.3,
-     "bugun": 74.89,
+     "bugun": 74.6,
      "kesik": false
     },
     {
@@ -2697,7 +2764,7 @@
      "bas_fiyat": 89.95,
      "bit": "2026-06-22",
      "bit_fiyat": 87.2,
-     "bugun": 64.83,
+     "bugun": 64.65,
      "kesik": false
     },
     {
@@ -2706,7 +2773,7 @@
      "bas_fiyat": 126.3,
      "bit": "2026-08-31",
      "bit_fiyat": 80.85,
-     "bugun": 50.69,
+     "bugun": 50.27,
      "kesik": false
     },
     {
@@ -2715,7 +2782,7 @@
      "bas_fiyat": 87.2,
      "bit": "2026-08-31",
      "bit_fiyat": 80.85,
-     "bugun": 71.39,
+     "bugun": 71.26,
      "kesik": false
     },
     {
@@ -2724,7 +2791,7 @@
      "bas_fiyat": 111.6,
      "bit": "2026-08-24",
      "bit_fiyat": 79.55,
-     "bugun": 52.08,
+     "bugun": 51.73,
      "kesik": false
     }
    ],
@@ -2735,7 +2802,7 @@
      "bas_fiyat": 40.7,
      "bit": "2026-12-08",
      "bit_fiyat": 44.1,
-     "bugun": 44.49,
+     "bugun": 44.62,
      "kesik": false
     }
    ],
@@ -2756,10 +2823,10 @@
   },
   {
    "hisse": "ECZYT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 142.4,
-   "direnc": 203.95,
-   "direnc_yuzde": 43.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 145.8,
+   "direnc": 202.25,
+   "direnc_yuzde": 38.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2769,7 +2836,7 @@
      "bas_fiyat": 426.75,
      "bit": "2026-07-22",
      "bit_fiyat": 375.5,
-     "bugun": 267.66,
+     "bugun": 266.59,
      "kesik": false
     },
     {
@@ -2778,7 +2845,7 @@
      "bas_fiyat": 375.5,
      "bit": "2026-09-08",
      "bit_fiyat": 317.75,
-     "bugun": 203.95,
+     "bugun": 202.25,
      "kesik": false
     }
    ],
@@ -2788,12 +2855,12 @@
   },
   {
    "hisse": "EGEEN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 4042.5,
-   "direnc": 4061.5,
-   "direnc_yuzde": 0.5,
-   "destek": null,
-   "destek_yuzde": null,
+   "son_tarih": "2026-12-14",
+   "kapanis": 4070.0,
+   "direnc": 4016.0,
+   "direnc_yuzde": -1.3,
+   "destek": 3918.06,
+   "destek_yuzde": -3.7,
    "direncler": [
     {
      "ayar": "siki",
@@ -2801,7 +2868,7 @@
      "bas_fiyat": 7967.5,
      "bit": "2026-04-21",
      "bit_fiyat": 7395.0,
-     "bugun": 6047.94,
+     "bugun": 6039.52,
      "kesik": false
     },
     {
@@ -2810,7 +2877,7 @@
      "bas_fiyat": 8877.5,
      "bit": "2026-09-15",
      "bit_fiyat": 6882.5,
-     "bugun": 6379.7,
+     "bugun": 6371.59,
      "kesik": false
     },
     {
@@ -2819,7 +2886,7 @@
      "bas_fiyat": 7395.0,
      "bit": "2026-09-15",
      "bit_fiyat": 6882.5,
-     "bugun": 6558.27,
+     "bugun": 6553.04,
      "kesik": false
     },
     {
@@ -2828,7 +2895,7 @@
      "bas_fiyat": 6882.5,
      "bit": "2026-11-11",
      "bit_fiyat": 5062.5,
-     "bugun": 4061.5,
+     "bugun": 4016.0,
      "kesik": false
     },
     {
@@ -2837,7 +2904,7 @@
      "bas_fiyat": 5227.5,
      "bit": "2026-11-11",
      "bit_fiyat": 5062.5,
-     "bugun": 4897.5,
+     "bugun": 4890.0,
      "kesik": false
     },
     {
@@ -2846,20 +2913,43 @@
      "bas_fiyat": 5062.5,
      "bit": "2026-12-01",
      "bit_fiyat": 4510.0,
-     "bugun": 4194.29,
+     "bugun": 4154.82,
      "kesik": false
     }
    ],
-   "destekler": [],
+   "destekler": [
+    {
+     "ayar": "ikisi",
+     "bas": "2026-11-02",
+     "bas_fiyat": 3512.5,
+     "bit": "2026-12-09",
+     "bit_fiyat": 3877.5,
+     "bugun": 3918.06,
+     "kesik": false
+    }
+   ],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 4070.0,
+     "seviye": 4016.0,
+     "cizgi_bas": "2026-09-15",
+     "cizgi_bit": "2026-11-11",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "EGGUB",
-   "son_tarih": "2026-12-11",
-   "kapanis": 75.0,
-   "direnc": 87.55,
-   "direnc_yuzde": 16.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 77.1,
+   "direnc": 87.14,
+   "direnc_yuzde": 13.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2869,7 +2959,7 @@
      "bas_fiyat": 119.7,
      "bit": "2026-08-28",
      "bit_fiyat": 114.9,
-     "bugun": 108.67,
+     "bugun": 108.58,
      "kesik": false
     },
     {
@@ -2878,7 +2968,7 @@
      "bas_fiyat": 106.3,
      "bit": "2026-11-18",
      "bit_fiyat": 94.5,
-     "bugun": 89.36,
+     "bugun": 89.05,
      "kesik": false
     },
     {
@@ -2887,7 +2977,7 @@
      "bas_fiyat": 142.3,
      "bit": "2026-11-24",
      "bit_fiyat": 99.45,
-     "bugun": 95.32,
+     "bugun": 95.01,
      "kesik": false
     },
     {
@@ -2896,7 +2986,7 @@
      "bas_fiyat": 103.8,
      "bit": "2026-11-24",
      "bit_fiyat": 99.45,
-     "bugun": 97.83,
+     "bugun": 97.71,
      "kesik": false
     },
     {
@@ -2905,7 +2995,7 @@
      "bas_fiyat": 119.7,
      "bit": "2026-09-14",
      "bit_fiyat": 113.3,
-     "bugun": 107.37,
+     "bugun": 107.28,
      "kesik": false
     },
     {
@@ -2914,7 +3004,7 @@
      "bas_fiyat": 113.3,
      "bit": "2026-11-18",
      "bit_fiyat": 94.5,
-     "bugun": 87.55,
+     "bugun": 87.14,
      "kesik": false
     }
    ],
@@ -2936,10 +3026,10 @@
   },
   {
    "hisse": "EKGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 15.2,
-   "direnc": 17.36,
-   "direnc_yuzde": 14.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 15.4,
+   "direnc": 17.28,
+   "direnc_yuzde": 12.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2949,7 +3039,7 @@
      "bas_fiyat": 27.12,
      "bit": "2026-09-09",
      "bit_fiyat": 22.48,
-     "bugun": 20.28,
+     "bugun": 20.24,
      "kesik": false
     },
     {
@@ -2958,7 +3048,7 @@
      "bas_fiyat": 22.48,
      "bit": "2026-11-12",
      "bit_fiyat": 18.99,
-     "bugun": 17.36,
+     "bugun": 17.28,
      "kesik": false
     },
     {
@@ -2967,7 +3057,7 @@
      "bas_fiyat": 20.12,
      "bit": "2026-11-12",
      "bit_fiyat": 18.99,
-     "bugun": 17.96,
+     "bugun": 17.91,
      "kesik": false
     }
    ],
@@ -2977,12 +3067,12 @@
   },
   {
    "hisse": "ENERY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 15.75,
+   "son_tarih": "2026-12-14",
+   "kapanis": 15.87,
    "direnc": null,
    "direnc_yuzde": null,
-   "destek": 14.86,
-   "destek_yuzde": -5.7,
+   "destek": 14.95,
+   "destek_yuzde": -5.8,
    "direncler": [],
    "destekler": [
     {
@@ -3009,7 +3099,7 @@
      "bas_fiyat": 6.48,
      "bit": "2026-08-06",
      "bit_fiyat": 8.28,
-     "bugun": 8.86,
+     "bugun": 8.87,
      "kesik": false
     },
     {
@@ -3027,7 +3117,7 @@
      "bas_fiyat": 10.89,
      "bit": "2026-10-23",
      "bit_fiyat": 11.72,
-     "bugun": 12.81,
+     "bugun": 12.84,
      "kesik": false
     },
     {
@@ -3045,7 +3135,7 @@
      "bas_fiyat": 8.06,
      "bit": "2026-08-12",
      "bit_fiyat": 8.32,
-     "bugun": 8.73,
+     "bugun": 8.74,
      "kesik": false
     },
     {
@@ -3054,7 +3144,7 @@
      "bas_fiyat": 11.72,
      "bit": "2026-11-25",
      "bit_fiyat": 13.75,
-     "bugun": 14.86,
+     "bugun": 14.95,
      "kesik": false
     }
    ],
@@ -3063,12 +3153,12 @@
   },
   {
    "hisse": "ENJSA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 100.5,
-   "direnc": 123.03,
-   "direnc_yuzde": 22.4,
-   "destek": 101.96,
-   "destek_yuzde": 1.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 100.6,
+   "direnc": 123.0,
+   "direnc_yuzde": 22.3,
+   "destek": 101.99,
+   "destek_yuzde": 1.4,
    "direncler": [
     {
      "ayar": "siki",
@@ -3076,7 +3166,7 @@
      "bas_fiyat": 127.9,
      "bit": "2026-11-09",
      "bit_fiyat": 124.0,
-     "bugun": 123.33,
+     "bugun": 123.3,
      "kesik": false
     },
     {
@@ -3085,7 +3175,7 @@
      "bas_fiyat": 127.5,
      "bit": "2026-11-09",
      "bit_fiyat": 124.0,
-     "bugun": 123.36,
+     "bugun": 123.34,
      "kesik": false
     },
     {
@@ -3094,7 +3184,7 @@
      "bas_fiyat": 127.9,
      "bit": "2026-11-16",
      "bit_fiyat": 123.6,
-     "bugun": 123.03,
+     "bugun": 123.0,
      "kesik": false
     },
     {
@@ -3103,7 +3193,7 @@
      "bas_fiyat": 127.5,
      "bit": "2026-11-16",
      "bit_fiyat": 123.6,
-     "bugun": 123.06,
+     "bugun": 123.03,
      "kesik": false
     }
    ],
@@ -3114,7 +3204,7 @@
      "bas_fiyat": 68.05,
      "bit": "2025-11-11",
      "bit_fiyat": 72.45,
-     "bugun": 101.75,
+     "bugun": 101.85,
      "kesik": true
     },
     {
@@ -3123,7 +3213,7 @@
      "bas_fiyat": 96.7,
      "bit": "2026-07-14",
      "bit_fiyat": 99.1,
-     "bugun": 101.96,
+     "bugun": 101.99,
      "kesik": true
     }
    ],
@@ -3155,36 +3245,36 @@
     {
      "ayar": "siki",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 100.5,
-     "seviye": 101.75,
+     "tarih": "2026-12-14",
+     "kapanis": 100.6,
+     "seviye": 101.85,
      "cizgi_bas": "2025-09-12",
      "cizgi_bit": "2025-11-11",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     },
     {
      "ayar": "ikisi",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 100.5,
-     "seviye": 101.96,
+     "tarih": "2026-12-14",
+     "kapanis": 100.6,
+     "seviye": 101.99,
      "cizgi_bas": "2026-03-02",
      "cizgi_bit": "2026-07-14",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "ENTRA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 4.54,
-   "direnc": 4.92,
-   "direnc_yuzde": 8.4,
-   "destek": 4.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 4.55,
+   "direnc": 4.91,
+   "direnc_yuzde": 7.9,
+   "destek": 4.41,
    "destek_yuzde": -3.1,
    "direncler": [
     {
@@ -3211,7 +3301,7 @@
      "bas_fiyat": 5.71,
      "bit": "2026-07-31",
      "bit_fiyat": 5.51,
-     "bugun": 5.23,
+     "bugun": 5.22,
      "kesik": false
     },
     {
@@ -3220,7 +3310,7 @@
      "bas_fiyat": 5.51,
      "bit": "2026-11-05",
      "bit_fiyat": 5.08,
-     "bugun": 4.92,
+     "bugun": 4.91,
      "kesik": false
     }
    ],
@@ -3231,7 +3321,7 @@
      "bas_fiyat": 3.72,
      "bit": "2026-12-04",
      "bit_fiyat": 4.34,
-     "bugun": 4.4,
+     "bugun": 4.41,
      "kesik": false
     },
     {
@@ -3240,7 +3330,7 @@
      "bas_fiyat": 4.09,
      "bit": "2026-12-04",
      "bit_fiyat": 4.34,
-     "bugun": 4.39,
+     "bugun": 4.4,
      "kesik": false
     }
    ],
@@ -3272,10 +3362,10 @@
   },
   {
    "hisse": "EUREN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.09,
-   "direnc": 2.33,
-   "direnc_yuzde": 11.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 2.14,
+   "direnc": 2.32,
+   "direnc_yuzde": 8.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3285,7 +3375,7 @@
      "bas_fiyat": 5.26,
      "bit": "2026-06-03",
      "bit_fiyat": 5.13,
-     "bugun": 3.53,
+     "bugun": 3.52,
      "kesik": false
     },
     {
@@ -3294,7 +3384,7 @@
      "bas_fiyat": 4.51,
      "bit": "2026-08-31",
      "bit_fiyat": 4.21,
-     "bugun": 3.65,
+     "bugun": 3.64,
      "kesik": false
     },
     {
@@ -3303,7 +3393,7 @@
      "bas_fiyat": 2.98,
      "bit": "2026-11-16",
      "bit_fiyat": 2.59,
-     "bugun": 2.33,
+     "bugun": 2.32,
      "kesik": false
     }
    ],
@@ -3313,10 +3403,10 @@
   },
   {
    "hisse": "FENER",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.71,
-   "direnc": 1.86,
-   "direnc_yuzde": 8.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.74,
+   "direnc": 1.85,
+   "direnc_yuzde": 6.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3335,7 +3425,7 @@
      "bas_fiyat": 3.42,
      "bit": "2026-08-18",
      "bit_fiyat": 3.3,
-     "bugun": 3.07,
+     "bugun": 3.06,
      "kesik": false
     },
     {
@@ -3344,7 +3434,7 @@
      "bas_fiyat": 4.39,
      "bit": "2026-08-27",
      "bit_fiyat": 3.52,
-     "bugun": 2.43,
+     "bugun": 2.42,
      "kesik": false
     },
     {
@@ -3353,7 +3443,7 @@
      "bas_fiyat": 2.47,
      "bit": "2026-11-09",
      "bit_fiyat": 2.21,
-     "bugun": 1.86,
+     "bugun": 1.85,
      "kesik": false
     }
    ],
@@ -3363,12 +3453,12 @@
   },
   {
    "hisse": "GLRMK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 109.2,
-   "direnc": 109.45,
-   "direnc_yuzde": 0.2,
-   "destek": 106.54,
-   "destek_yuzde": -2.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 110.8,
+   "direnc": 108.09,
+   "direnc_yuzde": -2.4,
+   "destek": 106.85,
+   "destek_yuzde": -3.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -3376,7 +3466,7 @@
      "bas_fiyat": 261.0,
      "bit": "2026-09-11",
      "bit_fiyat": 180.4,
-     "bugun": 130.32,
+     "bugun": 129.54,
      "kesik": false
     },
     {
@@ -3385,7 +3475,7 @@
      "bas_fiyat": 185.7,
      "bit": "2026-09-11",
      "bit_fiyat": 180.4,
-     "bugun": 152.13,
+     "bugun": 151.69,
      "kesik": false
     },
     {
@@ -3394,7 +3484,7 @@
      "bas_fiyat": 180.4,
      "bit": "2026-11-17",
      "bit_fiyat": 134.0,
-     "bugun": 115.84,
+     "bugun": 114.83,
      "kesik": false
     },
     {
@@ -3403,7 +3493,7 @@
      "bas_fiyat": 147.2,
      "bit": "2026-11-17",
      "bit_fiyat": 134.0,
-     "bugun": 126.08,
+     "bugun": 125.64,
      "kesik": false
     },
     {
@@ -3412,7 +3502,7 @@
      "bas_fiyat": 134.0,
      "bit": "2026-12-02",
      "bit_fiyat": 119.0,
-     "bugun": 109.45,
+     "bugun": 108.09,
      "kesik": false
     }
    ],
@@ -3423,7 +3513,7 @@
      "bas_fiyat": 97.45,
      "bit": "2026-12-08",
      "bit_fiyat": 105.6,
-     "bugun": 106.54,
+     "bugun": 106.85,
      "kesik": false
     },
     {
@@ -3432,19 +3522,32 @@
      "bas_fiyat": 101.7,
      "bit": "2026-12-08",
      "bit_fiyat": 105.6,
-     "bugun": 106.22,
+     "bugun": 106.42,
      "kesik": false
     }
    ],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 110.8,
+     "seviye": 108.09,
+     "cizgi_bas": "2026-11-17",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "GRSEL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 212.7,
-   "direnc": 216.72,
-   "direnc_yuzde": 1.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 215.0,
+   "direnc": 213.36,
+   "direnc_yuzde": -0.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3454,7 +3557,7 @@
      "bas_fiyat": 384.0,
      "bit": "2026-07-29",
      "bit_fiyat": 368.25,
-     "bugun": 352.82,
+     "bugun": 352.66,
      "kesik": false
     },
     {
@@ -3463,7 +3566,7 @@
      "bas_fiyat": 368.25,
      "bit": "2026-08-14",
      "bit_fiyat": 358.5,
-     "bugun": 290.25,
+     "bugun": 289.44,
      "kesik": false
     },
     {
@@ -3472,7 +3575,7 @@
      "bas_fiyat": 358.5,
      "bit": "2026-11-10",
      "bit_fiyat": 294.0,
-     "bugun": 269.68,
+     "bugun": 268.62,
      "kesik": false
     },
     {
@@ -3481,7 +3584,7 @@
      "bas_fiyat": 307.0,
      "bit": "2026-11-10",
      "bit_fiyat": 294.0,
-     "bugun": 286.33,
+     "bugun": 286.0,
      "kesik": false
     },
     {
@@ -3490,22 +3593,35 @@
      "bas_fiyat": 294.0,
      "bit": "2026-12-01",
      "bit_fiyat": 243.6,
-     "bugun": 216.72,
+     "bugun": 213.36,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 215.0,
+     "seviye": 213.36,
+     "cizgi_bas": "2026-11-10",
+     "cizgi_bit": "2026-12-01",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "GUBRF",
-   "son_tarih": "2026-12-11",
-   "kapanis": 277.5,
-   "direnc": 289.84,
-   "direnc_yuzde": 4.4,
-   "destek": 280.45,
-   "destek_yuzde": 1.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 275.0,
+   "direnc": 289.03,
+   "direnc_yuzde": 5.1,
+   "destek": 281.69,
+   "destek_yuzde": 2.4,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -3513,7 +3629,7 @@
      "bas_fiyat": 625.5,
      "bit": "2026-09-10",
      "bit_fiyat": 525.5,
-     "bugun": 447.19,
+     "bugun": 445.98,
      "kesik": false
     },
     {
@@ -3522,7 +3638,7 @@
      "bas_fiyat": 309.25,
      "bit": "2026-12-02",
      "bit_fiyat": 295.5,
-     "bugun": 289.84,
+     "bugun": 289.03,
      "kesik": false
     }
    ],
@@ -3533,7 +3649,7 @@
      "bas_fiyat": 244.3,
      "bit": "2026-11-20",
      "bit_fiyat": 261.75,
-     "bugun": 280.45,
+     "bugun": 281.69,
      "kesik": true
     }
    ],
@@ -3542,25 +3658,25 @@
     {
      "ayar": "esnek",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 277.5,
-     "seviye": 280.45,
+     "tarih": "2026-12-14",
+     "kapanis": 275.0,
+     "seviye": 281.69,
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-11-20",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "GWIND",
-   "son_tarih": "2026-12-11",
-   "kapanis": 16.91,
-   "direnc": 18.24,
-   "direnc_yuzde": 7.9,
-   "destek": 16.89,
-   "destek_yuzde": -0.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 17.11,
+   "direnc": 18.14,
+   "direnc_yuzde": 6.0,
+   "destek": 16.93,
+   "destek_yuzde": -1.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -3568,7 +3684,7 @@
      "bas_fiyat": 28.3,
      "bit": "2026-07-27",
      "bit_fiyat": 27.3,
-     "bugun": 24.33,
+     "bugun": 24.3,
      "kesik": false
     },
     {
@@ -3577,7 +3693,7 @@
      "bas_fiyat": 23.9,
      "bit": "2026-09-10",
      "bit_fiyat": 23.4,
-     "bugun": 20.9,
+     "bugun": 20.86,
      "kesik": false
     },
     {
@@ -3586,7 +3702,7 @@
      "bas_fiyat": 33.62,
      "bit": "2026-11-16",
      "bit_fiyat": 20.14,
-     "bugun": 18.24,
+     "bugun": 18.14,
      "kesik": false
     },
     {
@@ -3595,7 +3711,7 @@
      "bas_fiyat": 20.78,
      "bit": "2026-11-16",
      "bit_fiyat": 20.14,
-     "bugun": 19.72,
+     "bugun": 19.7,
      "kesik": false
     },
     {
@@ -3604,7 +3720,7 @@
      "bas_fiyat": 24.6,
      "bit": "2026-08-24",
      "bit_fiyat": 23.9,
-     "bugun": 19.7,
+     "bugun": 19.65,
      "kesik": false
     }
    ],
@@ -3615,7 +3731,7 @@
      "bas_fiyat": 15.8,
      "bit": "2026-12-08",
      "bit_fiyat": 16.78,
-     "bugun": 16.89,
+     "bugun": 16.93,
      "kesik": false
     }
    ],
@@ -3636,12 +3752,12 @@
   },
   {
    "hisse": "HALKB",
-   "son_tarih": "2026-12-11",
-   "kapanis": 36.98,
-   "direnc": 40.02,
-   "direnc_yuzde": 8.2,
-   "destek": 35.13,
-   "destek_yuzde": -5.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 37.58,
+   "direnc": 39.81,
+   "direnc_yuzde": 5.9,
+   "destek": 35.17,
+   "destek_yuzde": -6.4,
    "direncler": [
     {
      "ayar": "siki",
@@ -3649,7 +3765,7 @@
      "bas_fiyat": 49.92,
      "bit": "2026-11-12",
      "bit_fiyat": 44.38,
-     "bugun": 41.4,
+     "bugun": 41.25,
      "kesik": false
     },
     {
@@ -3658,7 +3774,7 @@
      "bas_fiyat": 46.06,
      "bit": "2026-11-12",
      "bit_fiyat": 44.38,
-     "bugun": 43.02,
+     "bugun": 42.96,
      "kesik": false
     },
     {
@@ -3667,7 +3783,7 @@
      "bas_fiyat": 54.35,
      "bit": "2026-11-12",
      "bit_fiyat": 44.38,
-     "bugun": 40.02,
+     "bugun": 39.81,
      "kesik": false
     }
    ],
@@ -3678,7 +3794,7 @@
      "bas_fiyat": 25.74,
      "bit": "2026-08-11",
      "bit_fiyat": 32.14,
-     "bugun": 35.13,
+     "bugun": 35.17,
      "kesik": false
     }
    ],
@@ -3743,10 +3859,10 @@
   },
   {
    "hisse": "HEKTS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.42,
-   "direnc": 1.47,
-   "direnc_yuzde": 3.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.45,
+   "direnc": 1.45,
+   "direnc_yuzde": 0.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3765,7 +3881,7 @@
      "bas_fiyat": 3.16,
      "bit": "2026-09-09",
      "bit_fiyat": 3.07,
-     "bugun": 2.9,
+     "bugun": 2.89,
      "kesik": false
     },
     {
@@ -3774,7 +3890,7 @@
      "bas_fiyat": 5.13,
      "bit": "2026-12-02",
      "bit_fiyat": 1.65,
-     "bugun": 1.47,
+     "bugun": 1.45,
      "kesik": false
     },
     {
@@ -3783,7 +3899,7 @@
      "bas_fiyat": 1.92,
      "bit": "2026-12-02",
      "bit_fiyat": 1.65,
-     "bugun": 1.55,
+     "bugun": 1.54,
      "kesik": false
     }
    ],
@@ -3801,14 +3917,27 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 1.45,
+     "seviye": 1.45,
+     "cizgi_bas": "2026-05-13",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ISCTR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 11.23,
-   "direnc": 13.12,
-   "direnc_yuzde": 16.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 11.36,
+   "direnc": 13.09,
+   "direnc_yuzde": 15.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3818,7 +3947,7 @@
      "bas_fiyat": 18.21,
      "bit": "2026-09-09",
      "bit_fiyat": 14.75,
-     "bugun": 13.12,
+     "bugun": 13.09,
      "kesik": false
     },
     {
@@ -3827,7 +3956,7 @@
      "bas_fiyat": 15.11,
      "bit": "2026-09-09",
      "bit_fiyat": 14.75,
-     "bugun": 14.26,
+     "bugun": 14.25,
      "kesik": false
     },
     {
@@ -3836,7 +3965,7 @@
      "bas_fiyat": 18.21,
      "bit": "2026-11-10",
      "bit_fiyat": 13.84,
-     "bugun": 13.29,
+     "bugun": 13.27,
      "kesik": false
     },
     {
@@ -3845,7 +3974,7 @@
      "bas_fiyat": 14.75,
      "bit": "2026-11-10",
      "bit_fiyat": 13.84,
-     "bugun": 13.35,
+     "bugun": 13.33,
      "kesik": false
     }
    ],
@@ -3855,12 +3984,12 @@
   },
   {
    "hisse": "ISDMR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 51.45,
-   "direnc": 65.51,
-   "direnc_yuzde": 27.3,
-   "destek": 45.59,
-   "destek_yuzde": -11.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 51.3,
+   "direnc": 65.49,
+   "direnc_yuzde": 27.7,
+   "destek": 46.52,
+   "destek_yuzde": -9.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -3868,7 +3997,7 @@
      "bas_fiyat": 67.95,
      "bit": "2026-10-09",
      "bit_fiyat": 66.3,
-     "bugun": 65.51,
+     "bugun": 65.49,
      "kesik": false
     }
    ],
@@ -3879,7 +4008,7 @@
      "bas_fiyat": 34.72,
      "bit": "2026-11-25",
      "bit_fiyat": 45.04,
-     "bugun": 45.59,
+     "bugun": 45.63,
      "kesik": false
     },
     {
@@ -3889,6 +4018,15 @@
      "bit": "2026-11-25",
      "bit_fiyat": 45.04,
      "bugun": 45.14,
+     "kesik": false
+    },
+    {
+     "ayar": "esnek",
+     "bas": "2026-11-25",
+     "bas_fiyat": 45.04,
+     "bit": "2026-12-09",
+     "bit_fiyat": 46.18,
+     "bugun": 46.52,
      "kesik": false
     }
    ],
@@ -3920,10 +4058,10 @@
   },
   {
    "hisse": "ISMEN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 24.86,
-   "direnc": 27.55,
-   "direnc_yuzde": 10.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 25.64,
+   "direnc": 27.49,
+   "direnc_yuzde": 7.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3933,7 +4071,7 @@
      "bas_fiyat": 45.84,
      "bit": "2026-09-09",
      "bit_fiyat": 37.38,
-     "bugun": 31.56,
+     "bugun": 31.48,
      "kesik": false
     },
     {
@@ -3942,7 +4080,7 @@
      "bas_fiyat": 38.68,
      "bit": "2026-09-09",
      "bit_fiyat": 37.38,
-     "bugun": 36.17,
+     "bugun": 36.15,
      "kesik": false
     },
     {
@@ -3951,7 +4089,7 @@
      "bas_fiyat": 30.22,
      "bit": "2026-11-10",
      "bit_fiyat": 28.98,
-     "bugun": 27.55,
+     "bugun": 27.49,
      "kesik": false
     },
     {
@@ -3960,7 +4098,7 @@
      "bas_fiyat": 54.0,
      "bit": "2026-09-09",
      "bit_fiyat": 37.38,
-     "bugun": 29.43,
+     "bugun": 29.31,
      "kesik": false
     }
    ],
@@ -3982,10 +4120,10 @@
   },
   {
    "hisse": "KARSN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 6.51,
-   "direnc": 6.74,
-   "direnc_yuzde": 3.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 6.61,
+   "direnc": 6.66,
+   "direnc_yuzde": 0.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3995,7 +4133,7 @@
      "bas_fiyat": 10.41,
      "bit": "2026-11-17",
      "bit_fiyat": 8.08,
-     "bugun": 6.98,
+     "bugun": 6.92,
      "kesik": false
     },
     {
@@ -4004,7 +4142,7 @@
      "bas_fiyat": 8.08,
      "bit": "2026-12-02",
      "bit_fiyat": 7.26,
-     "bugun": 6.74,
+     "bugun": 6.66,
      "kesik": false
     },
     {
@@ -4013,7 +4151,7 @@
      "bas_fiyat": 9.46,
      "bit": "2026-11-17",
      "bit_fiyat": 8.08,
-     "bugun": 7.25,
+     "bugun": 7.21,
      "kesik": false
     }
    ],
@@ -4035,10 +4173,10 @@
   },
   {
    "hisse": "KATMR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.13,
-   "direnc": 1.29,
-   "direnc_yuzde": 14.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.18,
+   "direnc": 1.27,
+   "direnc_yuzde": 7.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4057,7 +4195,7 @@
      "bas_fiyat": 2.47,
      "bit": "2026-08-17",
      "bit_fiyat": 2.32,
-     "bugun": 1.59,
+     "bugun": 1.58,
      "kesik": false
     },
     {
@@ -4066,7 +4204,7 @@
      "bas_fiyat": 3.39,
      "bit": "2026-11-27",
      "bit_fiyat": 1.43,
-     "bugun": 1.29,
+     "bugun": 1.27,
      "kesik": false
     },
     {
@@ -4085,10 +4223,10 @@
   },
   {
    "hisse": "KCAER",
-   "son_tarih": "2026-12-11",
-   "kapanis": 9.42,
-   "direnc": 9.98,
-   "direnc_yuzde": 5.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 9.6,
+   "direnc": 9.91,
+   "direnc_yuzde": 3.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4098,7 +4236,7 @@
      "bas_fiyat": 14.6,
      "bit": "2026-11-26",
      "bit_fiyat": 10.75,
-     "bugun": 9.98,
+     "bugun": 9.91,
      "kesik": false
     },
     {
@@ -4107,7 +4245,7 @@
      "bas_fiyat": 11.1,
      "bit": "2026-11-26",
      "bit_fiyat": 10.75,
-     "bugun": 10.63,
+     "bugun": 10.62,
      "kesik": false
     }
    ],
@@ -4117,10 +4255,10 @@
   },
   {
    "hisse": "KCHOL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 178.6,
-   "direnc": 184.09,
-   "direnc_yuzde": 3.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 179.3,
+   "direnc": 182.78,
+   "direnc_yuzde": 1.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4130,7 +4268,7 @@
      "bas_fiyat": 232.5,
      "bit": "2026-11-10",
      "bit_fiyat": 214.3,
-     "bugun": 204.57,
+     "bugun": 204.14,
      "kesik": false
     },
     {
@@ -4139,7 +4277,7 @@
      "bas_fiyat": 224.3,
      "bit": "2026-11-10",
      "bit_fiyat": 214.3,
-     "bugun": 207.54,
+     "bugun": 207.24,
      "kesik": false
     },
     {
@@ -4148,7 +4286,7 @@
      "bas_fiyat": 214.3,
      "bit": "2026-12-01",
      "bit_fiyat": 194.6,
-     "bugun": 184.09,
+     "bugun": 182.78,
      "kesik": false
     }
    ],
@@ -4181,10 +4319,10 @@
   },
   {
    "hisse": "KORDS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.17,
-   "direnc": 2.3,
-   "direnc_yuzde": 6.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 2.22,
+   "direnc": 2.28,
+   "direnc_yuzde": 2.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4194,7 +4332,7 @@
      "bas_fiyat": 2.87,
      "bit": "2026-11-09",
      "bit_fiyat": 2.68,
-     "bugun": 2.3,
+     "bugun": 2.28,
      "kesik": false
     }
    ],
@@ -4204,12 +4342,12 @@
   },
   {
    "hisse": "KRDMD",
-   "son_tarih": "2026-12-11",
-   "kapanis": 35.16,
-   "direnc": 35.95,
-   "direnc_yuzde": 2.2,
-   "destek": 34.77,
-   "destek_yuzde": -1.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 36.18,
+   "direnc": 35.73,
+   "direnc_yuzde": -1.2,
+   "destek": 34.81,
+   "destek_yuzde": -3.8,
    "direncler": [
     {
      "ayar": "esnek",
@@ -4217,7 +4355,7 @@
      "bas_fiyat": 44.72,
      "bit": "2026-12-01",
      "bit_fiyat": 37.66,
-     "bugun": 35.95,
+     "bugun": 35.73,
      "kesik": false
     },
     {
@@ -4226,7 +4364,7 @@
      "bas_fiyat": 39.34,
      "bit": "2026-12-01",
      "bit_fiyat": 37.66,
-     "bugun": 36.63,
+     "bugun": 36.5,
      "kesik": false
     }
    ],
@@ -4237,7 +4375,7 @@
      "bas_fiyat": 27.7,
      "bit": "2026-03-23",
      "bit_fiyat": 28.26,
-     "bugun": 31.24,
+     "bugun": 31.26,
      "kesik": false
     },
     {
@@ -4246,7 +4384,7 @@
      "bas_fiyat": 25.12,
      "bit": "2026-11-25",
      "bit_fiyat": 34.28,
-     "bugun": 34.77,
+     "bugun": 34.81,
      "kesik": false
     },
     {
@@ -4255,7 +4393,7 @@
      "bas_fiyat": 28.44,
      "bit": "2026-11-25",
      "bit_fiyat": 34.28,
-     "bugun": 34.7,
+     "bugun": 34.74,
      "kesik": false
     },
     {
@@ -4264,7 +4402,7 @@
      "bas_fiyat": 27.7,
      "bit": "2026-03-27",
      "bit_fiyat": 28.44,
-     "bugun": 31.89,
+     "bugun": 31.91,
      "kesik": false
     },
     {
@@ -4273,7 +4411,7 @@
      "bas_fiyat": 23.5,
      "bit": "2026-12-08",
      "bit_fiyat": 33.88,
-     "bugun": 34.0,
+     "bugun": 34.03,
      "kesik": false
     },
     {
@@ -4282,21 +4420,34 @@
      "bas_fiyat": 28.44,
      "bit": "2026-12-08",
      "bit_fiyat": 33.88,
-     "bugun": 33.97,
+     "bugun": 34.01,
      "kesik": false
     }
    ],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 36.18,
+     "seviye": 35.73,
+     "cizgi_bas": "2026-10-14",
+     "cizgi_bit": "2026-12-01",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "LMKDC",
-   "son_tarih": "2026-12-11",
-   "kapanis": 19.37,
-   "direnc": 20.07,
-   "direnc_yuzde": 3.6,
-   "destek": 19.11,
-   "destek_yuzde": -1.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 19.63,
+   "direnc": 19.9,
+   "direnc_yuzde": 1.4,
+   "destek": 19.15,
+   "destek_yuzde": -2.4,
    "direncler": [
     {
      "ayar": "siki",
@@ -4304,7 +4455,7 @@
      "bas_fiyat": 27.02,
      "bit": "2026-08-19",
      "bit_fiyat": 25.84,
-     "bugun": 22.76,
+     "bugun": 22.72,
      "kesik": false
     },
     {
@@ -4313,7 +4464,7 @@
      "bas_fiyat": 25.84,
      "bit": "2026-10-05",
      "bit_fiyat": 24.82,
-     "bugun": 23.34,
+     "bugun": 23.31,
      "kesik": false
     },
     {
@@ -4322,7 +4473,7 @@
      "bas_fiyat": 39.06,
      "bit": "2026-11-16",
      "bit_fiyat": 23.26,
-     "bugun": 20.95,
+     "bugun": 20.83,
      "kesik": false
     },
     {
@@ -4331,7 +4482,7 @@
      "bas_fiyat": 24.42,
      "bit": "2026-11-16",
      "bit_fiyat": 23.26,
-     "bugun": 22.34,
+     "bugun": 22.29,
      "kesik": false
     },
     {
@@ -4340,7 +4491,7 @@
      "bas_fiyat": 29.54,
      "bit": "2026-10-12",
      "bit_fiyat": 24.42,
-     "bugun": 21.74,
+     "bugun": 21.67,
      "kesik": false
     },
     {
@@ -4349,7 +4500,7 @@
      "bas_fiyat": 23.26,
      "bit": "2026-11-30",
      "bit_fiyat": 21.58,
-     "bugun": 20.07,
+     "bugun": 19.9,
      "kesik": false
     }
    ],
@@ -4360,7 +4511,7 @@
      "bas_fiyat": 17.94,
      "bit": "2026-12-07",
      "bit_fiyat": 18.95,
-     "bugun": 19.11,
+     "bugun": 19.15,
      "kesik": false
     }
    ],
@@ -4374,17 +4525,17 @@
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-11-27",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "MAVI",
-   "son_tarih": "2026-12-11",
-   "kapanis": 27.02,
-   "direnc": 29.35,
-   "direnc_yuzde": 8.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 27.22,
+   "direnc": 28.94,
+   "direnc_yuzde": 6.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4394,7 +4545,7 @@
      "bas_fiyat": 50.75,
      "bit": "2026-09-24",
      "bit_fiyat": 39.5,
-     "bugun": 35.35,
+     "bugun": 35.27,
      "kesik": false
     },
     {
@@ -4403,7 +4554,7 @@
      "bas_fiyat": 41.58,
      "bit": "2026-09-24",
      "bit_fiyat": 39.5,
-     "bugun": 36.96,
+     "bugun": 36.91,
      "kesik": false
     },
     {
@@ -4412,7 +4563,7 @@
      "bas_fiyat": 39.5,
      "bit": "2026-11-18",
      "bit_fiyat": 36.46,
-     "bugun": 35.1,
+     "bugun": 35.02,
      "kesik": false
     },
     {
@@ -4421,7 +4572,7 @@
      "bas_fiyat": 38.16,
      "bit": "2026-11-18",
      "bit_fiyat": 36.46,
-     "bugun": 35.3,
+     "bugun": 35.24,
      "kesik": false
     },
     {
@@ -4430,7 +4581,7 @@
      "bas_fiyat": 36.46,
      "bit": "2026-12-02",
      "bit_fiyat": 32.28,
-     "bugun": 29.35,
+     "bugun": 28.94,
      "kesik": false
     },
     {
@@ -4439,7 +4590,7 @@
      "bas_fiyat": 50.75,
      "bit": "2026-11-18",
      "bit_fiyat": 36.46,
-     "bugun": 35.16,
+     "bugun": 35.08,
      "kesik": false
     }
    ],
@@ -4449,10 +4600,10 @@
   },
   {
    "hisse": "MGROS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 402.75,
-   "direnc": 429.34,
-   "direnc_yuzde": 6.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 411.0,
+   "direnc": 426.59,
+   "direnc_yuzde": 3.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4462,7 +4613,7 @@
      "bas_fiyat": 727.0,
      "bit": "2026-06-17",
      "bit_fiyat": 706.5,
-     "bugun": 578.38,
+     "bugun": 577.35,
      "kesik": false
     },
     {
@@ -4471,7 +4622,7 @@
      "bas_fiyat": 712.5,
      "bit": "2026-08-10",
      "bit_fiyat": 671.0,
-     "bugun": 553.19,
+     "bugun": 551.85,
      "kesik": false
     },
     {
@@ -4480,7 +4631,7 @@
      "bas_fiyat": 568.0,
      "bit": "2026-09-22",
      "bit_fiyat": 549.5,
-     "bugun": 487.47,
+     "bugun": 486.38,
      "kesik": false
     },
     {
@@ -4489,7 +4640,7 @@
      "bas_fiyat": 671.0,
      "bit": "2026-11-10",
      "bit_fiyat": 492.5,
-     "bugun": 429.34,
+     "bugun": 426.59,
      "kesik": false
     },
     {
@@ -4498,7 +4649,7 @@
      "bas_fiyat": 549.5,
      "bit": "2026-11-10",
      "bit_fiyat": 492.5,
-     "bugun": 453.94,
+     "bugun": 452.26,
      "kesik": false
     }
    ],
@@ -4508,12 +4659,12 @@
   },
   {
    "hisse": "MPARK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 439.75,
-   "direnc": 468.88,
-   "direnc_yuzde": 6.6,
-   "destek": 418.39,
-   "destek_yuzde": -4.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 448.5,
+   "direnc": 468.57,
+   "direnc_yuzde": 4.5,
+   "destek": 420.3,
+   "destek_yuzde": -6.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -4521,7 +4672,7 @@
      "bas_fiyat": 514.0,
      "bit": "2026-11-16",
      "bit_fiyat": 474.75,
-     "bugun": 468.88,
+     "bugun": 468.57,
      "kesik": false
     }
    ],
@@ -4532,7 +4683,7 @@
      "bas_fiyat": 295.75,
      "bit": "2025-11-18",
      "bit_fiyat": 304.0,
-     "bugun": 318.36,
+     "bugun": 318.41,
      "kesik": false
     },
     {
@@ -4541,7 +4692,7 @@
      "bas_fiyat": 304.0,
      "bit": "2026-10-26",
      "bit_fiyat": 360.75,
-     "bugun": 368.72,
+     "bugun": 368.96,
      "kesik": false
     },
     {
@@ -4550,7 +4701,7 @@
      "bas_fiyat": 317.75,
      "bit": "2026-10-26",
      "bit_fiyat": 360.75,
-     "bugun": 367.08,
+     "bugun": 367.28,
      "kesik": false
     },
     {
@@ -4559,7 +4710,7 @@
      "bas_fiyat": 304.0,
      "bit": "2026-11-02",
      "bit_fiyat": 363.0,
-     "bugun": 370.16,
+     "bugun": 370.41,
      "kesik": false
     },
     {
@@ -4568,7 +4719,7 @@
      "bas_fiyat": 317.75,
      "bit": "2026-11-02",
      "bit_fiyat": 363.0,
-     "bugun": 368.76,
+     "bugun": 368.95,
      "kesik": false
     },
     {
@@ -4577,7 +4728,7 @@
      "bas_fiyat": 363.0,
      "bit": "2026-12-07",
      "bit_fiyat": 410.75,
-     "bugun": 418.39,
+     "bugun": 420.3,
      "kesik": false
     }
    ],
@@ -4586,10 +4737,10 @@
   },
   {
    "hisse": "OBAMS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.94,
-   "direnc": 3.03,
-   "direnc_yuzde": 3.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 3.01,
+   "direnc": 2.99,
+   "direnc_yuzde": -0.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4599,7 +4750,7 @@
      "bas_fiyat": 9.53,
      "bit": "2026-05-20",
      "bit_fiyat": 8.85,
-     "bugun": 7.29,
+     "bugun": 7.28,
      "kesik": false
     },
     {
@@ -4608,7 +4759,7 @@
      "bas_fiyat": 7.47,
      "bit": "2026-08-31",
      "bit_fiyat": 5.92,
-     "bugun": 3.79,
+     "bugun": 3.76,
      "kesik": false
     },
     {
@@ -4617,7 +4768,7 @@
      "bas_fiyat": 5.92,
      "bit": "2026-09-14",
      "bit_fiyat": 5.54,
-     "bugun": 3.15,
+     "bugun": 3.11,
      "kesik": false
     },
     {
@@ -4626,7 +4777,7 @@
      "bas_fiyat": 5.54,
      "bit": "2026-11-17",
      "bit_fiyat": 3.81,
-     "bugun": 3.12,
+     "bugun": 3.08,
      "kesik": false
     },
     {
@@ -4635,7 +4786,7 @@
      "bas_fiyat": 4.11,
      "bit": "2026-11-17",
      "bit_fiyat": 3.81,
-     "bugun": 3.36,
+     "bugun": 3.33,
      "kesik": false
     },
     {
@@ -4644,7 +4795,7 @@
      "bas_fiyat": 4.77,
      "bit": "2026-11-09",
      "bit_fiyat": 3.88,
-     "bugun": 3.03,
+     "bugun": 2.99,
      "kesik": false
     },
     {
@@ -4653,20 +4804,33 @@
      "bas_fiyat": 8.85,
      "bit": "2026-11-17",
      "bit_fiyat": 3.81,
-     "bugun": 3.08,
+     "bugun": 3.04,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 3.01,
+     "seviye": 2.99,
+     "cizgi_bas": "2026-10-02",
+     "cizgi_bit": "2026-11-09",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ODAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 3.54,
-   "direnc": 3.65,
-   "direnc_yuzde": 3.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 3.63,
+   "direnc": 3.58,
+   "direnc_yuzde": -1.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4676,7 +4840,7 @@
      "bas_fiyat": 9.71,
      "bit": "2026-07-24",
      "bit_fiyat": 9.26,
-     "bugun": 7.32,
+     "bugun": 7.3,
      "kesik": false
     },
     {
@@ -4685,7 +4849,7 @@
      "bas_fiyat": 9.26,
      "bit": "2026-09-09",
      "bit_fiyat": 8.03,
-     "bugun": 5.57,
+     "bugun": 5.53,
      "kesik": false
     },
     {
@@ -4694,7 +4858,7 @@
      "bas_fiyat": 8.03,
      "bit": "2026-11-16",
      "bit_fiyat": 4.91,
-     "bugun": 3.65,
+     "bugun": 3.58,
      "kesik": false
     },
     {
@@ -4703,22 +4867,47 @@
      "bas_fiyat": 7.17,
      "bit": "2026-11-16",
      "bit_fiyat": 4.91,
-     "bugun": 3.68,
+     "bugun": 3.62,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 3.63,
+     "seviye": 3.58,
+     "cizgi_bas": "2026-09-09",
+     "cizgi_bit": "2026-11-16",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 3.63,
+     "seviye": 3.62,
+     "cizgi_bas": "2026-09-25",
+     "cizgi_bit": "2026-11-16",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "OTKAR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 292.0,
-   "direnc": 334.92,
-   "direnc_yuzde": 14.7,
-   "destek": 291.28,
-   "destek_yuzde": -0.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 296.0,
+   "direnc": 334.05,
+   "direnc_yuzde": 12.9,
+   "destek": 291.6,
+   "destek_yuzde": -1.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -4726,7 +4915,7 @@
      "bas_fiyat": 409.0,
      "bit": "2026-07-06",
      "bit_fiyat": 395.25,
-     "bugun": 353.63,
+     "bugun": 353.26,
      "kesik": false
     },
     {
@@ -4735,7 +4924,7 @@
      "bas_fiyat": 533.0,
      "bit": "2026-11-16",
      "bit_fiyat": 351.5,
-     "bugun": 334.92,
+     "bugun": 334.05,
      "kesik": false
     },
     {
@@ -4744,7 +4933,7 @@
      "bas_fiyat": 395.25,
      "bit": "2026-11-16",
      "bit_fiyat": 351.5,
-     "bugun": 342.56,
+     "bugun": 342.09,
      "kesik": false
     }
    ],
@@ -4755,7 +4944,7 @@
      "bas_fiyat": 275.0,
      "bit": "2026-12-07",
      "bit_fiyat": 290.0,
-     "bugun": 291.28,
+     "bugun": 291.6,
      "kesik": false
     }
    ],
@@ -4770,27 +4959,16 @@
      "cizgi_bit": "2026-11-25",
      "ilk_gorulme": "08.12.2026 12:02",
      "geri_dondu": false
-    },
-    {
-     "ayar": "esnek",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 291.0,
-     "seviye": 291.28,
-     "cizgi_bas": "2026-09-30",
-     "cizgi_bit": "2026-12-07",
-     "ilk_gorulme": "11.12.2026 11:04",
-     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "OYAKC",
-   "son_tarih": "2026-12-11",
-   "kapanis": 16.72,
-   "direnc": 18.33,
-   "direnc_yuzde": 9.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 16.96,
+   "direnc": 18.25,
+   "direnc_yuzde": 7.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4800,7 +4978,7 @@
      "bas_fiyat": 29.9,
      "bit": "2026-02-16",
      "bit_fiyat": 28.56,
-     "bugun": 27.27,
+     "bugun": 27.26,
      "kesik": false
     },
     {
@@ -4809,7 +4987,7 @@
      "bas_fiyat": 26.36,
      "bit": "2026-08-27",
      "bit_fiyat": 23.28,
-     "bugun": 20.66,
+     "bugun": 20.62,
      "kesik": false
     },
     {
@@ -4818,7 +4996,7 @@
      "bas_fiyat": 25.12,
      "bit": "2026-08-27",
      "bit_fiyat": 23.28,
-     "bugun": 21.44,
+     "bugun": 21.42,
      "kesik": false
     },
     {
@@ -4827,7 +5005,7 @@
      "bas_fiyat": 22.76,
      "bit": "2026-11-12",
      "bit_fiyat": 20.04,
-     "bugun": 18.77,
+     "bugun": 18.71,
      "kesik": false
     },
     {
@@ -4836,7 +5014,7 @@
      "bas_fiyat": 21.32,
      "bit": "2026-11-12",
      "bit_fiyat": 20.04,
-     "bugun": 19.04,
+     "bugun": 19.0,
      "kesik": false
     },
     {
@@ -4845,7 +5023,7 @@
      "bas_fiyat": 28.56,
      "bit": "2026-08-27",
      "bit_fiyat": 23.28,
-     "bugun": 20.23,
+     "bugun": 20.19,
      "kesik": false
     },
     {
@@ -4854,7 +5032,7 @@
      "bas_fiyat": 23.28,
      "bit": "2026-11-12",
      "bit_fiyat": 20.04,
-     "bugun": 18.78,
+     "bugun": 18.72,
      "kesik": false
     },
     {
@@ -4863,7 +5041,7 @@
      "bas_fiyat": 20.04,
      "bit": "2026-12-01",
      "bit_fiyat": 18.98,
-     "bugun": 18.33,
+     "bugun": 18.25,
      "kesik": false
     }
    ],
@@ -4873,12 +5051,12 @@
   },
   {
    "hisse": "PAHOL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 0.66,
-   "direnc": 0.99,
-   "direnc_yuzde": 50.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 0.7,
+   "direnc": 0.98,
+   "direnc_yuzde": 40.0,
    "destek": 0.66,
-   "destek_yuzde": 0.0,
+   "destek_yuzde": -5.7,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -4886,7 +5064,7 @@
      "bas_fiyat": 1.84,
      "bit": "2026-08-27",
      "bit_fiyat": 1.42,
-     "bugun": 0.99,
+     "bugun": 0.98,
      "kesik": false
     },
     {
@@ -4920,17 +5098,17 @@
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-11-27",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "PETKM",
-   "son_tarih": "2026-12-11",
-   "kapanis": 14.27,
-   "direnc": 14.56,
-   "direnc_yuzde": 2.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 14.44,
+   "direnc": 14.37,
+   "direnc_yuzde": -0.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4940,7 +5118,7 @@
      "bas_fiyat": 28.06,
      "bit": "2026-09-10",
      "bit_fiyat": 26.8,
-     "bugun": 25.8,
+     "bugun": 25.79,
      "kesik": false
     },
     {
@@ -4949,7 +5127,7 @@
      "bas_fiyat": 26.8,
      "bit": "2026-12-02",
      "bit_fiyat": 15.88,
-     "bugun": 14.56,
+     "bugun": 14.37,
      "kesik": false
     },
     {
@@ -4958,7 +5136,7 @@
      "bas_fiyat": 18.09,
      "bit": "2026-12-02",
      "bit_fiyat": 15.88,
-     "bugun": 15.11,
+     "bugun": 15.0,
      "kesik": false
     },
     {
@@ -4967,22 +5145,35 @@
      "bas_fiyat": 17.07,
      "bit": "2026-12-02",
      "bit_fiyat": 15.88,
-     "bugun": 15.32,
+     "bugun": 15.25,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 14.44,
+     "seviye": 14.37,
+     "cizgi_bas": "2026-09-10",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "PGSUS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 158.9,
-   "direnc": 151.5,
-   "direnc_yuzde": -4.7,
-   "destek": 147.39,
-   "destek_yuzde": -7.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 158.8,
+   "direnc": 151.13,
+   "direnc_yuzde": -4.8,
+   "destek": 148.52,
+   "destek_yuzde": -6.5,
    "direncler": [
     {
      "ayar": "siki",
@@ -4990,7 +5181,7 @@
      "bas_fiyat": 274.5,
      "bit": "2026-02-16",
      "bit_fiyat": 226.1,
-     "bugun": 151.5,
+     "bugun": 151.13,
      "kesik": true
     },
     {
@@ -4999,7 +5190,7 @@
      "bas_fiyat": 238.6,
      "bit": "2026-02-16",
      "bit_fiyat": 226.1,
-     "bugun": 201.22,
+     "bugun": 201.1,
      "kesik": false
     },
     {
@@ -5008,7 +5199,7 @@
      "bas_fiyat": 226.1,
      "bit": "2026-11-17",
      "bit_fiyat": 165.2,
-     "bugun": 159.34,
+     "bugun": 159.01,
      "kesik": false
     },
     {
@@ -5017,7 +5208,7 @@
      "bas_fiyat": 187.2,
      "bit": "2026-11-17",
      "bit_fiyat": 165.2,
-     "bugun": 161.53,
+     "bugun": 161.33,
      "kesik": false
     }
    ],
@@ -5028,7 +5219,7 @@
      "bas_fiyat": 114.6,
      "bit": "2026-12-08",
      "bit_fiyat": 144.0,
-     "bugun": 147.39,
+     "bugun": 148.52,
      "kesik": false
     }
    ],
@@ -5049,25 +5240,25 @@
     {
      "ayar": "siki",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 158.9,
-     "seviye": 151.5,
+     "tarih": "2026-12-14",
+     "kapanis": 158.8,
+     "seviye": 151.13,
      "cizgi_bas": "2025-08-11",
      "cizgi_bit": "2026-02-16",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "RGYAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 148.3,
-   "direnc": 152.07,
-   "direnc_yuzde": 2.5,
-   "destek": 145.75,
-   "destek_yuzde": -1.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 149.3,
+   "direnc": 149.16,
+   "direnc_yuzde": -0.1,
+   "destek": 145.8,
+   "destek_yuzde": -2.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -5075,7 +5266,7 @@
      "bas_fiyat": 216.1,
      "bit": "2026-10-15",
      "bit_fiyat": 196.8,
-     "bugun": 173.41,
+     "bugun": 172.82,
      "kesik": false
     },
     {
@@ -5084,16 +5275,25 @@
      "bas_fiyat": 202.0,
      "bit": "2026-10-15",
      "bit_fiyat": 196.8,
-     "bugun": 183.8,
+     "bugun": 183.48,
      "kesik": false
     },
     {
      "ayar": "esnek",
      "bas": "2026-10-15",
      "bas_fiyat": 196.8,
-     "bit": "2026-11-17",
-     "bit_fiyat": 172.2,
-     "bugun": 152.07,
+     "bit": "2026-12-09",
+     "bit_fiyat": 152.8,
+     "bugun": 149.33,
+     "kesik": false
+    },
+    {
+     "ayar": "esnek",
+     "bas": "2026-11-17",
+     "bas_fiyat": 172.2,
+     "bit": "2026-12-09",
+     "bit_fiyat": 152.8,
+     "bugun": 149.16,
      "kesik": false
     }
    ],
@@ -5104,7 +5304,7 @@
      "bas_fiyat": 133.8,
      "bit": "2026-12-08",
      "bit_fiyat": 145.6,
-     "bugun": 145.75,
+     "bugun": 145.8,
      "kesik": false
     }
    ],
@@ -5121,16 +5321,29 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 149.3,
+     "seviye": 149.16,
+     "cizgi_bas": "2026-11-17",
+     "cizgi_bit": "2026-12-09",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "RYSAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 22.72,
-   "direnc": 22.06,
-   "direnc_yuzde": -2.9,
-   "destek": 21.52,
-   "destek_yuzde": -5.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 23.74,
+   "direnc": 21.77,
+   "direnc_yuzde": -8.3,
+   "destek": 21.55,
+   "destek_yuzde": -9.2,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -5138,7 +5351,7 @@
      "bas_fiyat": 30.54,
      "bit": "2026-11-05",
      "bit_fiyat": 29.66,
-     "bugun": 29.14,
+     "bugun": 29.12,
      "kesik": false
     },
     {
@@ -5147,7 +5360,7 @@
      "bas_fiyat": 29.66,
      "bit": "2026-11-24",
      "bit_fiyat": 25.86,
-     "bugun": 22.06,
+     "bugun": 21.77,
      "kesik": true
     }
    ],
@@ -5158,7 +5371,7 @@
      "bas_fiyat": 13.44,
      "bit": "2026-12-07",
      "bit_fiyat": 21.38,
-     "bugun": 21.52,
+     "bugun": 21.55,
      "kesik": false
     },
     {
@@ -5167,7 +5380,7 @@
      "bas_fiyat": 19.54,
      "bit": "2026-12-07",
      "bit_fiyat": 21.38,
-     "bugun": 21.46,
+     "bugun": 21.48,
      "kesik": false
     }
    ],
@@ -5176,23 +5389,23 @@
     {
      "ayar": "ikisi",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 22.72,
-     "seviye": 22.06,
+     "tarih": "2026-12-14",
+     "kapanis": 23.74,
+     "seviye": 21.77,
      "cizgi_bas": "2026-11-05",
      "cizgi_bit": "2026-11-24",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "SAHOL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 73.35,
-   "direnc": 75.23,
-   "direnc_yuzde": 2.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 73.9,
+   "direnc": 74.63,
+   "direnc_yuzde": 1.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5202,7 +5415,7 @@
      "bas_fiyat": 105.8,
      "bit": "2026-06-18",
      "bit_fiyat": 103.3,
-     "bugun": 95.14,
+     "bugun": 95.08,
      "kesik": false
     },
     {
@@ -5211,7 +5424,7 @@
      "bas_fiyat": 115.0,
      "bit": "2026-09-09",
      "bit_fiyat": 98.4,
-     "bugun": 90.52,
+     "bugun": 90.4,
      "kesik": false
     },
     {
@@ -5220,7 +5433,7 @@
      "bas_fiyat": 103.3,
      "bit": "2026-09-09",
      "bit_fiyat": 98.4,
-     "bugun": 92.82,
+     "bugun": 92.74,
      "kesik": false
     },
     {
@@ -5229,7 +5442,7 @@
      "bas_fiyat": 98.4,
      "bit": "2026-11-10",
      "bit_fiyat": 88.95,
-     "bugun": 83.9,
+     "bugun": 83.68,
      "kesik": false
     },
     {
@@ -5238,7 +5451,7 @@
      "bas_fiyat": 92.4,
      "bit": "2026-11-10",
      "bit_fiyat": 88.95,
-     "bugun": 86.62,
+     "bugun": 86.51,
      "kesik": false
     },
     {
@@ -5247,7 +5460,7 @@
      "bas_fiyat": 88.95,
      "bit": "2026-12-01",
      "bit_fiyat": 80.0,
-     "bugun": 75.23,
+     "bugun": 74.63,
      "kesik": false
     }
    ],
@@ -5257,10 +5470,10 @@
   },
   {
    "hisse": "SASA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.29,
-   "direnc": 1.29,
-   "direnc_yuzde": 0.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.31,
+   "direnc": 1.26,
+   "direnc_yuzde": -3.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5270,7 +5483,7 @@
      "bas_fiyat": 4.32,
      "bit": "2026-05-11",
      "bit_fiyat": 3.69,
-     "bugun": 3.11,
+     "bugun": 3.1,
      "kesik": false
     },
     {
@@ -5279,7 +5492,7 @@
      "bas_fiyat": 3.69,
      "bit": "2026-09-15",
      "bit_fiyat": 3.06,
-     "bugun": 2.61,
+     "bugun": 2.6,
      "kesik": false
     },
     {
@@ -5288,7 +5501,7 @@
      "bas_fiyat": 2.03,
      "bit": "2026-11-05",
      "bit_fiyat": 1.71,
-     "bugun": 1.33,
+     "bugun": 1.32,
      "kesik": false
     },
     {
@@ -5297,7 +5510,7 @@
      "bas_fiyat": 3.06,
      "bit": "2026-12-02",
      "bit_fiyat": 1.49,
-     "bugun": 1.29,
+     "bugun": 1.26,
      "kesik": false
     },
     {
@@ -5306,7 +5519,7 @@
      "bas_fiyat": 1.97,
      "bit": "2026-12-02",
      "bit_fiyat": 1.49,
-     "bugun": 1.4,
+     "bugun": 1.39,
      "kesik": false
     },
     {
@@ -5315,7 +5528,7 @@
      "bas_fiyat": 2.03,
      "bit": "2026-11-26",
      "bit_fiyat": 1.52,
-     "bugun": 1.37,
+     "bugun": 1.35,
      "kesik": false
     },
     {
@@ -5324,7 +5537,7 @@
      "bas_fiyat": 1.97,
      "bit": "2026-11-26",
      "bit_fiyat": 1.52,
-     "bugun": 1.37,
+     "bugun": 1.36,
      "kesik": false
     },
     {
@@ -5333,20 +5546,33 @@
      "bas_fiyat": 1.71,
      "bit": "2026-12-02",
      "bit_fiyat": 1.49,
-     "bugun": 1.41,
+     "bugun": 1.4,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 1.31,
+     "seviye": 1.26,
+     "cizgi_bas": "2026-09-15",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "SISE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 29.38,
-   "direnc": 31.33,
-   "direnc_yuzde": 6.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 30.1,
+   "direnc": 31.07,
+   "direnc_yuzde": 3.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5356,7 +5582,7 @@
      "bas_fiyat": 54.1,
      "bit": "2026-09-09",
      "bit_fiyat": 48.28,
-     "bugun": 43.6,
+     "bugun": 43.52,
      "kesik": false
     },
     {
@@ -5365,7 +5591,7 @@
      "bas_fiyat": 48.28,
      "bit": "2026-11-12",
      "bit_fiyat": 36.72,
-     "bugun": 31.33,
+     "bugun": 31.07,
      "kesik": false
     },
     {
@@ -5374,7 +5600,7 @@
      "bas_fiyat": 38.32,
      "bit": "2026-11-12",
      "bit_fiyat": 36.72,
-     "bugun": 35.19,
+     "bugun": 35.12,
      "kesik": false
     }
    ],
@@ -5384,10 +5610,10 @@
   },
   {
    "hisse": "SNGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.16,
-   "direnc": 2.59,
-   "direnc_yuzde": 19.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 2.19,
+   "direnc": 2.57,
+   "direnc_yuzde": 17.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5406,7 +5632,7 @@
      "bas_fiyat": 5.45,
      "bit": "2026-08-28",
      "bit_fiyat": 3.72,
-     "bugun": 2.82,
+     "bugun": 2.81,
      "kesik": false
     },
     {
@@ -5424,7 +5650,7 @@
      "bas_fiyat": 3.72,
      "bit": "2026-11-16",
      "bit_fiyat": 2.88,
-     "bugun": 2.59,
+     "bugun": 2.57,
      "kesik": false
     },
     {
@@ -5443,10 +5669,10 @@
   },
   {
    "hisse": "SOKM",
-   "son_tarih": "2026-12-11",
-   "kapanis": 34.98,
-   "direnc": 56.7,
-   "direnc_yuzde": 62.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 36.08,
+   "direnc": 56.61,
+   "direnc_yuzde": 56.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5456,7 +5682,7 @@
      "bas_fiyat": 70.25,
      "bit": "2026-09-14",
      "bit_fiyat": 61.9,
-     "bugun": 58.03,
+     "bugun": 57.97,
      "kesik": false
     },
     {
@@ -5465,7 +5691,7 @@
      "bas_fiyat": 61.9,
      "bit": "2026-10-15",
      "bit_fiyat": 60.0,
-     "bugun": 56.7,
+     "bugun": 56.61,
      "kesik": false
     }
    ],
@@ -5475,10 +5701,10 @@
   },
   {
    "hisse": "TABGD",
-   "son_tarih": "2026-12-11",
-   "kapanis": 166.0,
-   "direnc": 169.14,
-   "direnc_yuzde": 1.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 174.4,
+   "direnc": 167.61,
+   "direnc_yuzde": -3.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5488,7 +5714,7 @@
      "bas_fiyat": 262.25,
      "bit": "2026-10-09",
      "bit_fiyat": 229.4,
-     "bugun": 185.6,
+     "bugun": 184.6,
      "kesik": false
     },
     {
@@ -5497,7 +5723,7 @@
      "bas_fiyat": 235.7,
      "bit": "2026-10-09",
      "bit_fiyat": 229.4,
-     "bugun": 210.92,
+     "bugun": 210.5,
      "kesik": false
     },
     {
@@ -5506,7 +5732,7 @@
      "bas_fiyat": 247.1,
      "bit": "2026-10-05",
      "bit_fiyat": 229.0,
-     "bugun": 183.27,
+     "bugun": 182.32,
      "kesik": false
     },
     {
@@ -5515,7 +5741,7 @@
      "bas_fiyat": 229.4,
      "bit": "2026-11-09",
      "bit_fiyat": 205.7,
-     "bugun": 177.26,
+     "bugun": 176.07,
      "kesik": false
     },
     {
@@ -5524,22 +5750,35 @@
      "bas_fiyat": 205.7,
      "bit": "2026-12-02",
      "bit_fiyat": 179.8,
-     "bugun": 169.14,
+     "bugun": 167.61,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 174.4,
+     "seviye": 167.61,
+     "cizgi_bas": "2026-11-09",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "TAVHL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 291.25,
-   "direnc": 306.19,
-   "direnc_yuzde": 5.1,
-   "destek": 250.05,
-   "destek_yuzde": -14.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 289.5,
+   "direnc": 305.89,
+   "direnc_yuzde": 5.7,
+   "destek": 280.73,
+   "destek_yuzde": -3.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -5547,7 +5786,7 @@
      "bas_fiyat": 368.25,
      "bit": "2026-12-03",
      "bit_fiyat": 308.0,
-     "bugun": 306.19,
+     "bugun": 305.89,
      "kesik": false
     },
     {
@@ -5556,7 +5795,7 @@
      "bas_fiyat": 349.5,
      "bit": "2026-12-03",
      "bit_fiyat": 308.0,
-     "bugun": 306.45,
+     "bugun": 306.2,
      "kesik": false
     },
     {
@@ -5565,7 +5804,7 @@
      "bas_fiyat": 369.0,
      "bit": "2026-12-03",
      "bit_fiyat": 308.0,
-     "bugun": 306.21,
+     "bugun": 305.91,
      "kesik": false
     }
    ],
@@ -5576,7 +5815,7 @@
      "bas_fiyat": 212.8,
      "bit": "2025-10-17",
      "bit_fiyat": 217.6,
-     "bugun": 233.92,
+     "bugun": 233.98,
      "kesik": false
     },
     {
@@ -5585,7 +5824,7 @@
      "bas_fiyat": 217.6,
      "bit": "2026-09-16",
      "bit_fiyat": 243.2,
-     "bugun": 250.05,
+     "bugun": 250.16,
      "kesik": false
     },
     {
@@ -5594,7 +5833,16 @@
      "bas_fiyat": 240.2,
      "bit": "2026-11-02",
      "bit_fiyat": 245.9,
-     "bugun": 247.39,
+     "bugun": 247.44,
+     "kesik": false
+    },
+    {
+     "ayar": "esnek",
+     "bas": "2026-11-02",
+     "bas_fiyat": 245.9,
+     "bit": "2026-12-09",
+     "bit_fiyat": 277.25,
+     "bugun": 280.73,
      "kesik": false
     }
    ],
@@ -5615,10 +5863,10 @@
   },
   {
    "hisse": "TCELL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 77.85,
-   "direnc": 93.35,
-   "direnc_yuzde": 19.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 78.6,
+   "direnc": 93.16,
+   "direnc_yuzde": 18.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5628,7 +5876,7 @@
      "bas_fiyat": 129.6,
      "bit": "2026-05-11",
      "bit_fiyat": 123.4,
-     "bugun": 107.3,
+     "bugun": 107.19,
      "kesik": false
     },
     {
@@ -5637,7 +5885,7 @@
      "bas_fiyat": 108.4,
      "bit": "2026-09-11",
      "bit_fiyat": 105.4,
-     "bugun": 98.54,
+     "bugun": 98.44,
      "kesik": false
     },
     {
@@ -5646,7 +5894,7 @@
      "bas_fiyat": 105.4,
      "bit": "2026-10-06",
      "bit_fiyat": 102.2,
-     "bugun": 93.35,
+     "bugun": 93.16,
      "kesik": false
     },
     {
@@ -5655,7 +5903,7 @@
      "bas_fiyat": 123.4,
      "bit": "2026-11-18",
      "bit_fiyat": 98.4,
-     "bugun": 95.16,
+     "bugun": 94.96,
      "kesik": false
     },
     {
@@ -5664,7 +5912,7 @@
      "bas_fiyat": 102.2,
      "bit": "2026-11-18",
      "bit_fiyat": 98.4,
-     "bugun": 96.25,
+     "bugun": 96.12,
      "kesik": false
     },
     {
@@ -5673,7 +5921,7 @@
      "bas_fiyat": 116.3,
      "bit": "2026-07-16",
      "bit_fiyat": 112.4,
-     "bugun": 93.79,
+     "bugun": 93.61,
      "kesik": false
     }
    ],
@@ -5683,12 +5931,12 @@
   },
   {
    "hisse": "TCKRC",
-   "son_tarih": "2026-12-11",
-   "kapanis": 111.8,
-   "direnc": 116.4,
-   "direnc_yuzde": 4.1,
-   "destek": 99.76,
-   "destek_yuzde": -10.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 112.9,
+   "direnc": 115.45,
+   "direnc_yuzde": 2.3,
+   "destek": 99.96,
+   "destek_yuzde": -11.5,
    "direncler": [
     {
      "ayar": "siki",
@@ -5696,7 +5944,7 @@
      "bas_fiyat": 135.4,
      "bit": "2026-11-27",
      "bit_fiyat": 125.9,
-     "bugun": 116.4,
+     "bugun": 115.45,
      "kesik": false
     },
     {
@@ -5705,7 +5953,7 @@
      "bas_fiyat": 177.2,
      "bit": "2026-11-13",
      "bit_fiyat": 135.4,
-     "bugun": 122.13,
+     "bugun": 121.47,
      "kesik": false
     },
     {
@@ -5714,7 +5962,7 @@
      "bas_fiyat": 144.8,
      "bit": "2026-11-13",
      "bit_fiyat": 135.4,
-     "bugun": 131.31,
+     "bugun": 131.11,
      "kesik": false
     },
     {
@@ -5723,7 +5971,7 @@
      "bas_fiyat": 135.4,
      "bit": "2026-12-04",
      "bit_fiyat": 123.9,
-     "bugun": 120.07,
+     "bugun": 119.3,
      "kesik": false
     }
    ],
@@ -5734,7 +5982,7 @@
      "bas_fiyat": 41.0,
      "bit": "2025-11-17",
      "bit_fiyat": 45.0,
-     "bugun": 98.8,
+     "bugun": 99.0,
      "kesik": false
     },
     {
@@ -5743,7 +5991,7 @@
      "bas_fiyat": 45.0,
      "bit": "2025-12-25",
      "bit_fiyat": 50.7,
-     "bugun": 99.76,
+     "bugun": 99.96,
      "kesik": false
     },
     {
@@ -5752,7 +6000,7 @@
      "bas_fiyat": 48.02,
      "bit": "2025-12-25",
      "bit_fiyat": 50.7,
-     "bugun": 86.58,
+     "bugun": 86.73,
      "kesik": false
     },
     {
@@ -5761,7 +6009,7 @@
      "bas_fiyat": 41.0,
      "bit": "2025-12-25",
      "bit_fiyat": 50.7,
-     "bugun": 99.4,
+     "bugun": 99.6,
      "kesik": false
     },
     {
@@ -5770,7 +6018,7 @@
      "bas_fiyat": 82.1,
      "bit": "2026-10-20",
      "bit_fiyat": 92.35,
-     "bugun": 94.75,
+     "bugun": 94.82,
      "kesik": false
     },
     {
@@ -5779,7 +6027,7 @@
      "bas_fiyat": 83.1,
      "bit": "2026-10-20",
      "bit_fiyat": 92.35,
-     "bugun": 94.83,
+     "bugun": 94.9,
      "kesik": false
     }
    ],
@@ -5788,12 +6036,12 @@
   },
   {
    "hisse": "TKFEN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 186.6,
-   "direnc": 192.0,
-   "direnc_yuzde": 2.9,
-   "destek": 182.22,
-   "destek_yuzde": -2.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 187.9,
+   "direnc": 190.9,
+   "direnc_yuzde": 1.6,
+   "destek": 178.86,
+   "destek_yuzde": -4.8,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -5801,27 +6049,18 @@
      "bas_fiyat": 214.0,
      "bit": "2026-12-02",
      "bit_fiyat": 199.7,
-     "bugun": 192.0,
+     "bugun": 190.9,
      "kesik": false
     }
    ],
    "destekler": [
     {
      "ayar": "ikisi",
-     "bas": "2026-03-23",
-     "bas_fiyat": 78.4,
-     "bit": "2026-07-09",
-     "bit_fiyat": 119.7,
-     "bugun": 182.22,
-     "kesik": false
-    },
-    {
-     "ayar": "ikisi",
      "bas": "2026-04-17",
      "bas_fiyat": 116.4,
      "bit": "2026-07-09",
      "bit_fiyat": 119.7,
-     "bugun": 126.49,
+     "bugun": 126.55,
      "kesik": false
     },
     {
@@ -5830,7 +6069,25 @@
      "bas_fiyat": 142.2,
      "bit": "2026-10-23",
      "bit_fiyat": 165.8,
-     "bugun": 177.96,
+     "bugun": 178.32,
+     "kesik": false
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-03-23",
+     "bas_fiyat": 78.4,
+     "bit": "2026-12-09",
+     "bit_fiyat": 177.2,
+     "bugun": 178.86,
+     "kesik": false
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-10-23",
+     "bas_fiyat": 165.8,
+     "bit": "2026-12-09",
+     "bit_fiyat": 177.2,
+     "bugun": 178.27,
      "kesik": false
     }
    ],
@@ -5845,29 +6102,18 @@
      "cizgi_bit": "2026-10-23",
      "ilk_gorulme": "08.12.2026 12:02",
      "geri_dondu": false
-    },
-    {
-     "ayar": "ikisi",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 182.0,
-     "seviye": 182.22,
-     "cizgi_bas": "2026-03-23",
-     "cizgi_bit": "2026-07-09",
-     "ilk_gorulme": "11.12.2026 11:59",
-     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "TOASO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 272.25,
-   "direnc": 283.75,
+   "son_tarih": "2026-12-14",
+   "kapanis": 272.0,
+   "direnc": 283.5,
    "direnc_yuzde": 4.2,
-   "destek": 244.9,
-   "destek_yuzde": -10.0,
+   "destek": 246.12,
+   "destek_yuzde": -9.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -5875,7 +6121,7 @@
      "bas_fiyat": 309.75,
      "bit": "2026-09-11",
      "bit_fiyat": 299.75,
-     "bugun": 283.75,
+     "bugun": 283.5,
      "kesik": false
     }
    ],
@@ -5886,7 +6132,7 @@
      "bas_fiyat": 209.6,
      "bit": "2026-12-03",
      "bit_fiyat": 237.6,
-     "bugun": 244.9,
+     "bugun": 246.12,
      "kesik": false
     }
    ],
@@ -5929,12 +6175,12 @@
   },
   {
    "hisse": "TRALT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 35.82,
-   "direnc": 36.63,
-   "direnc_yuzde": 2.3,
-   "destek": 32.76,
-   "destek_yuzde": -8.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 35.36,
+   "direnc": 36.44,
+   "direnc_yuzde": 3.1,
+   "destek": 32.82,
+   "destek_yuzde": -7.2,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -5942,7 +6188,7 @@
      "bas_fiyat": 64.0,
      "bit": "2026-08-24",
      "bit_fiyat": 57.45,
-     "bugun": 53.08,
+     "bugun": 53.03,
      "kesik": false
     },
     {
@@ -5951,7 +6197,7 @@
      "bas_fiyat": 57.45,
      "bit": "2026-09-10",
      "bit_fiyat": 55.15,
-     "bugun": 43.65,
+     "bugun": 43.47,
      "kesik": false
     },
     {
@@ -5960,7 +6206,7 @@
      "bas_fiyat": 44.68,
      "bit": "2026-11-10",
      "bit_fiyat": 41.04,
-     "bugun": 36.63,
+     "bugun": 36.44,
      "kesik": false
     }
    ],
@@ -5971,7 +6217,7 @@
      "bas_fiyat": 21.66,
      "bit": "2026-11-02",
      "bit_fiyat": 30.88,
-     "bugun": 31.82,
+     "bugun": 31.85,
      "kesik": false
     },
     {
@@ -5980,7 +6226,7 @@
      "bas_fiyat": 26.5,
      "bit": "2026-11-02",
      "bit_fiyat": 30.88,
-     "bugun": 31.39,
+     "bugun": 31.41,
      "kesik": false
     },
     {
@@ -5989,7 +6235,7 @@
      "bas_fiyat": 30.88,
      "bit": "2026-11-25",
      "bit_fiyat": 31.98,
-     "bugun": 32.76,
+     "bugun": 32.82,
      "kesik": false
     }
    ],
@@ -5998,10 +6244,10 @@
   },
   {
    "hisse": "TRENJ",
-   "son_tarih": "2026-12-11",
-   "kapanis": 71.25,
-   "direnc": 112.48,
-   "direnc_yuzde": 57.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 70.9,
+   "direnc": 112.43,
+   "direnc_yuzde": 58.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6011,7 +6257,7 @@
      "bas_fiyat": 122.8,
      "bit": "2026-09-22",
      "bit_fiyat": 115.5,
-     "bugun": 112.48,
+     "bugun": 112.43,
      "kesik": false
     }
    ],
@@ -6021,12 +6267,12 @@
   },
   {
    "hisse": "TRGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 78.65,
-   "direnc": 88.75,
-   "direnc_yuzde": 12.8,
-   "destek": 77.18,
-   "destek_yuzde": -1.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 80.8,
+   "direnc": 88.58,
+   "direnc_yuzde": 9.6,
+   "destek": 77.21,
+   "destek_yuzde": -4.4,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -6034,7 +6280,7 @@
      "bas_fiyat": 107.8,
      "bit": "2026-09-17",
      "bit_fiyat": 98.8,
-     "bugun": 92.66,
+     "bugun": 92.56,
      "kesik": false
     },
     {
@@ -6043,7 +6289,7 @@
      "bas_fiyat": 103.2,
      "bit": "2026-09-17",
      "bit_fiyat": 98.8,
-     "bugun": 93.41,
+     "bugun": 93.32,
      "kesik": false
     },
     {
@@ -6052,7 +6298,7 @@
      "bas_fiyat": 98.8,
      "bit": "2026-11-10",
      "bit_fiyat": 92.6,
-     "bugun": 88.75,
+     "bugun": 88.58,
      "kesik": false
     },
     {
@@ -6061,7 +6307,7 @@
      "bas_fiyat": 94.5,
      "bit": "2026-11-10",
      "bit_fiyat": 92.6,
-     "bugun": 90.78,
+     "bugun": 90.7,
      "kesik": false
     }
    ],
@@ -6072,7 +6318,7 @@
      "bas_fiyat": 67.9,
      "bit": "2025-12-30",
      "bit_fiyat": 70.3,
-     "bugun": 77.18,
+     "bugun": 77.21,
      "kesik": false
     }
    ],
@@ -6104,12 +6350,12 @@
   },
   {
    "hisse": "TRMET",
-   "son_tarih": "2026-12-11",
-   "kapanis": 104.5,
-   "direnc": 127.71,
-   "direnc_yuzde": 22.2,
-   "destek": 99.58,
-   "destek_yuzde": -4.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 102.8,
+   "direnc": 127.42,
+   "direnc_yuzde": 23.9,
+   "destek": 99.9,
+   "destek_yuzde": -2.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -6117,7 +6363,7 @@
      "bas_fiyat": 157.5,
      "bit": "2026-08-24",
      "bit_fiyat": 150.1,
-     "bugun": 144.9,
+     "bugun": 144.83,
      "kesik": false
     },
     {
@@ -6126,7 +6372,7 @@
      "bas_fiyat": 174.2,
      "bit": "2026-08-28",
      "bit_fiyat": 149.5,
-     "bugun": 134.39,
+     "bugun": 134.19,
      "kesik": false
     },
     {
@@ -6135,7 +6381,7 @@
      "bas_fiyat": 149.5,
      "bit": "2026-09-23",
      "bit_fiyat": 144.2,
-     "bugun": 127.71,
+     "bugun": 127.42,
      "kesik": false
     },
     {
@@ -6144,7 +6390,7 @@
      "bas_fiyat": 157.5,
      "bit": "2026-08-28",
      "bit_fiyat": 149.5,
-     "bugun": 144.35,
+     "bugun": 144.28,
      "kesik": false
     },
     {
@@ -6153,7 +6399,7 @@
      "bas_fiyat": 150.1,
      "bit": "2026-09-23",
      "bit_fiyat": 144.2,
-     "bugun": 129.18,
+     "bugun": 128.91,
      "kesik": false
     }
    ],
@@ -6164,7 +6410,7 @@
      "bas_fiyat": 73.25,
      "bit": "2026-11-02",
      "bit_fiyat": 90.4,
-     "bugun": 92.13,
+     "bugun": 92.19,
      "kesik": false
     },
     {
@@ -6173,7 +6419,7 @@
      "bas_fiyat": 85.65,
      "bit": "2026-11-02",
      "bit_fiyat": 90.4,
-     "bugun": 90.96,
+     "bugun": 90.98,
      "kesik": false
     },
     {
@@ -6182,7 +6428,7 @@
      "bas_fiyat": 90.4,
      "bit": "2026-11-25",
      "bit_fiyat": 95.25,
-     "bugun": 98.67,
+     "bugun": 98.96,
      "kesik": false
     },
     {
@@ -6191,7 +6437,7 @@
      "bas_fiyat": 90.4,
      "bit": "2026-12-04",
      "bit_fiyat": 98.0,
-     "bugun": 99.58,
+     "bugun": 99.9,
      "kesik": false
     }
    ],
@@ -6212,10 +6458,10 @@
   },
   {
    "hisse": "TSKB",
-   "son_tarih": "2026-12-11",
-   "kapanis": 8.6,
-   "direnc": 10.62,
-   "direnc_yuzde": 23.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 8.78,
+   "direnc": 10.6,
+   "direnc_yuzde": 20.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6225,7 +6471,7 @@
      "bas_fiyat": 13.45,
      "bit": "2026-06-18",
      "bit_fiyat": 12.63,
-     "bugun": 11.22,
+     "bugun": 11.21,
      "kesik": false
     },
     {
@@ -6234,7 +6480,7 @@
      "bas_fiyat": 12.09,
      "bit": "2026-09-09",
      "bit_fiyat": 11.72,
-     "bugun": 11.08,
+     "bugun": 11.07,
      "kesik": false
     },
     {
@@ -6243,7 +6489,7 @@
      "bas_fiyat": 12.63,
      "bit": "2026-11-12",
      "bit_fiyat": 11.02,
-     "bugun": 10.69,
+     "bugun": 10.68,
      "kesik": false
     },
     {
@@ -6252,7 +6498,7 @@
      "bas_fiyat": 11.72,
      "bit": "2026-11-12",
      "bit_fiyat": 11.02,
-     "bugun": 10.69,
+     "bugun": 10.68,
      "kesik": false
     },
     {
@@ -6261,7 +6507,7 @@
      "bas_fiyat": 14.52,
      "bit": "2026-11-12",
      "bit_fiyat": 11.02,
-     "bugun": 10.62,
+     "bugun": 10.6,
      "kesik": false
     }
    ],
@@ -6276,17 +6522,17 @@
      "cizgi_bas": "2026-10-23",
      "cizgi_bit": "2026-11-27",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "TTKOM",
-   "son_tarih": "2026-12-11",
-   "kapanis": 40.86,
-   "direnc": 48.2,
-   "direnc_yuzde": 18.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 41.64,
+   "direnc": 48.0,
+   "direnc_yuzde": 15.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6296,7 +6542,7 @@
      "bas_fiyat": 68.9,
      "bit": "2026-06-15",
      "bit_fiyat": 66.2,
-     "bugun": 51.29,
+     "bugun": 51.17,
      "kesik": false
     },
     {
@@ -6305,7 +6551,7 @@
      "bas_fiyat": 75.65,
      "bit": "2026-09-11",
      "bit_fiyat": 60.85,
-     "bugun": 54.04,
+     "bugun": 53.93,
      "kesik": false
     },
     {
@@ -6314,7 +6560,7 @@
      "bas_fiyat": 63.2,
      "bit": "2026-09-11",
      "bit_fiyat": 60.85,
-     "bugun": 58.01,
+     "bugun": 57.97,
      "kesik": false
     },
     {
@@ -6323,7 +6569,7 @@
      "bas_fiyat": 60.85,
      "bit": "2026-11-13",
      "bit_fiyat": 52.15,
-     "bugun": 48.2,
+     "bugun": 48.0,
      "kesik": false
     },
     {
@@ -6332,7 +6578,7 @@
      "bas_fiyat": 53.95,
      "bit": "2026-11-13",
      "bit_fiyat": 52.15,
-     "bugun": 50.82,
+     "bugun": 50.75,
      "kesik": false
     }
    ],
@@ -6342,10 +6588,10 @@
   },
   {
    "hisse": "TTRAK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 300.75,
-   "direnc": 345.04,
-   "direnc_yuzde": 14.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 309.25,
+   "direnc": 343.55,
+   "direnc_yuzde": 11.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6355,7 +6601,7 @@
      "bas_fiyat": 496.5,
      "bit": "2026-05-14",
      "bit_fiyat": 486.0,
-     "bugun": 405.87,
+     "bugun": 405.32,
      "kesik": false
     },
     {
@@ -6364,7 +6610,7 @@
      "bas_fiyat": 622.5,
      "bit": "2026-09-09",
      "bit_fiyat": 443.25,
-     "bugun": 361.09,
+     "bugun": 359.85,
      "kesik": false
     },
     {
@@ -6373,7 +6619,7 @@
      "bas_fiyat": 457.0,
      "bit": "2026-09-09",
      "bit_fiyat": 443.25,
-     "bugun": 419.98,
+     "bugun": 419.63,
      "kesik": false
     },
     {
@@ -6382,7 +6628,7 @@
      "bas_fiyat": 443.25,
      "bit": "2026-11-09",
      "bit_fiyat": 380.75,
-     "bugun": 345.04,
+     "bugun": 343.55,
      "kesik": false
     },
     {
@@ -6391,7 +6637,7 @@
      "bas_fiyat": 419.0,
      "bit": "2026-11-09",
      "bit_fiyat": 380.75,
-     "bugun": 346.75,
+     "bugun": 345.33,
      "kesik": false
     }
    ],
@@ -6401,12 +6647,12 @@
   },
   {
    "hisse": "TUKAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.79,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.84,
    "direnc": 2.05,
-   "direnc_yuzde": 14.5,
-   "destek": 1.8,
-   "destek_yuzde": 0.6,
+   "direnc_yuzde": 11.4,
+   "destek": 1.81,
+   "destek_yuzde": -1.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -6432,7 +6678,7 @@
      "bas_fiyat": 2.87,
      "bit": "2026-11-11",
      "bit_fiyat": 2.3,
-     "bugun": 2.2,
+     "bugun": 2.19,
      "kesik": false
     },
     {
@@ -6452,7 +6698,7 @@
      "bas_fiyat": 1.6,
      "bit": "2026-11-27",
      "bit_fiyat": 1.73,
-     "bugun": 1.8,
+     "bugun": 1.81,
      "kesik": true
     }
    ],
@@ -6469,27 +6715,14 @@
      "geri_dondu": true
     }
    ],
-   "bekleyen": [
-    {
-     "ayar": "ikisi",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 1.79,
-     "seviye": 1.8,
-     "cizgi_bas": "2026-11-02",
-     "cizgi_bit": "2026-11-27",
-     "onay": 1,
-     "gerekli": 2,
-     "canli": false
-    }
-   ]
+   "bekleyen": []
   },
   {
    "hisse": "TURSG",
-   "son_tarih": "2026-12-11",
+   "son_tarih": "2026-12-14",
    "kapanis": 2.7,
-   "direnc": 5.07,
-   "direnc_yuzde": 87.8,
+   "direnc": 5.05,
+   "direnc_yuzde": 87.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6499,7 +6732,7 @@
      "bas_fiyat": 7.47,
      "bit": "2026-07-21",
      "bit_fiyat": 7.0,
-     "bugun": 5.99,
+     "bugun": 5.98,
      "kesik": false
     },
     {
@@ -6508,7 +6741,7 @@
      "bas_fiyat": 7.42,
      "bit": "2026-07-21",
      "bit_fiyat": 7.0,
-     "bugun": 6.02,
+     "bugun": 6.01,
      "kesik": false
     },
     {
@@ -6517,7 +6750,7 @@
      "bas_fiyat": 7.0,
      "bit": "2026-09-09",
      "bit_fiyat": 6.32,
-     "bugun": 5.07,
+     "bugun": 5.05,
      "kesik": false
     }
    ],
@@ -6527,10 +6760,10 @@
   },
   {
    "hisse": "ULKER",
-   "son_tarih": "2026-12-11",
-   "kapanis": 58.25,
-   "direnc": 71.82,
-   "direnc_yuzde": 23.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 59.15,
+   "direnc": 71.43,
+   "direnc_yuzde": 20.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6540,7 +6773,7 @@
      "bas_fiyat": 117.2,
      "bit": "2026-09-09",
      "bit_fiyat": 97.65,
-     "bugun": 75.4,
+     "bugun": 75.07,
      "kesik": false
     },
     {
@@ -6549,7 +6782,7 @@
      "bas_fiyat": 100.6,
      "bit": "2026-09-09",
      "bit_fiyat": 97.65,
-     "bugun": 84.67,
+     "bugun": 84.47,
      "kesik": false
     },
     {
@@ -6558,7 +6791,7 @@
      "bas_fiyat": 90.75,
      "bit": "2026-10-12",
      "bit_fiyat": 88.65,
-     "bugun": 81.7,
+     "bugun": 81.54,
      "kesik": false
     },
     {
@@ -6567,7 +6800,7 @@
      "bas_fiyat": 97.65,
      "bit": "2026-11-06",
      "bit_fiyat": 82.4,
-     "bugun": 73.1,
+     "bugun": 72.73,
      "kesik": false
     },
     {
@@ -6576,7 +6809,7 @@
      "bas_fiyat": 88.65,
      "bit": "2026-11-06",
      "bit_fiyat": 82.4,
-     "bugun": 73.72,
+     "bugun": 73.37,
      "kesik": false
     },
     {
@@ -6585,7 +6818,7 @@
      "bas_fiyat": 97.65,
      "bit": "2026-10-12",
      "bit_fiyat": 88.65,
-     "bugun": 71.82,
+     "bugun": 71.43,
      "kesik": false
     },
     {
@@ -6594,7 +6827,7 @@
      "bas_fiyat": 130.9,
      "bit": "2026-11-06",
      "bit_fiyat": 82.4,
-     "bugun": 72.7,
+     "bugun": 72.31,
      "kesik": false
     }
    ],
@@ -6604,12 +6837,12 @@
   },
   {
    "hisse": "VAKBN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 28.64,
-   "direnc": 32.54,
-   "direnc_yuzde": 13.6,
-   "destek": 28.71,
-   "destek_yuzde": 0.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 28.68,
+   "direnc": 32.46,
+   "direnc_yuzde": 13.2,
+   "destek": 28.72,
+   "destek_yuzde": 0.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -6617,7 +6850,7 @@
      "bas_fiyat": 43.06,
      "bit": "2026-09-11",
      "bit_fiyat": 38.08,
-     "bugun": 35.7,
+     "bugun": 35.66,
      "kesik": false
     },
     {
@@ -6626,7 +6859,7 @@
      "bas_fiyat": 38.08,
      "bit": "2026-11-12",
      "bit_fiyat": 34.36,
-     "bugun": 32.54,
+     "bugun": 32.46,
      "kesik": false
     },
     {
@@ -6635,7 +6868,7 @@
      "bas_fiyat": 38.08,
      "bit": "2026-11-19",
      "bit_fiyat": 34.0,
-     "bugun": 32.64,
+     "bugun": 32.55,
      "kesik": false
     }
    ],
@@ -6646,7 +6879,7 @@
      "bas_fiyat": 19.92,
      "bit": "2025-10-17",
      "bit_fiyat": 21.38,
-     "bugun": 24.81,
+     "bugun": 24.82,
      "kesik": false
     },
     {
@@ -6655,7 +6888,7 @@
      "bas_fiyat": 25.86,
      "bit": "2026-11-02",
      "bit_fiyat": 28.4,
-     "bugun": 28.71,
+     "bugun": 28.72,
      "kesik": true
     }
    ],
@@ -6687,23 +6920,23 @@
     {
      "ayar": "ikisi",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 28.64,
-     "seviye": 28.71,
+     "tarih": "2026-12-14",
+     "kapanis": 28.68,
+     "seviye": 28.72,
      "cizgi_bas": "2025-11-19",
      "cizgi_bit": "2026-11-02",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "VESTL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 11.88,
-   "direnc": 11.75,
-   "direnc_yuzde": -1.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 12.12,
+   "direnc": 11.48,
+   "direnc_yuzde": -5.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6713,7 +6946,7 @@
      "bas_fiyat": 32.7,
      "bit": "2026-06-30",
      "bit_fiyat": 30.44,
-     "bugun": 27.24,
+     "bugun": 27.22,
      "kesik": false
     },
     {
@@ -6722,7 +6955,7 @@
      "bas_fiyat": 46.0,
      "bit": "2026-09-15",
      "bit_fiyat": 28.26,
-     "bugun": 24.06,
+     "bugun": 23.99,
      "kesik": false
     },
     {
@@ -6731,7 +6964,7 @@
      "bas_fiyat": 30.44,
      "bit": "2026-09-15",
      "bit_fiyat": 28.26,
-     "bugun": 25.76,
+     "bugun": 25.72,
      "kesik": false
     },
     {
@@ -6740,7 +6973,7 @@
      "bas_fiyat": 28.26,
      "bit": "2026-12-04",
      "bit_fiyat": 13.08,
-     "bugun": 11.75,
+     "bugun": 11.48,
      "kesik": true
     },
     {
@@ -6749,7 +6982,7 @@
      "bas_fiyat": 16.0,
      "bit": "2026-12-04",
      "bit_fiyat": 13.08,
-     "bugun": 11.96,
+     "bugun": 11.73,
      "kesik": false
     }
    ],
@@ -6764,30 +6997,42 @@
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-11-27",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": [
     {
      "ayar": "ikisi",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 11.88,
-     "seviye": 11.75,
+     "tarih": "2026-12-14",
+     "kapanis": 12.12,
+     "seviye": 11.48,
      "cizgi_bas": "2026-09-15",
+     "cizgi_bit": "2026-12-04",
+     "onay": 2,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 12.12,
+     "seviye": 11.73,
+     "cizgi_bas": "2026-11-17",
      "cizgi_bit": "2026-12-04",
      "onay": 1,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "YKBNK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 31.4,
-   "direnc": 38.06,
-   "direnc_yuzde": 21.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 31.66,
+   "direnc": 38.01,
+   "direnc_yuzde": 20.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6797,7 +7042,7 @@
      "bas_fiyat": 44.2,
      "bit": "2026-11-12",
      "bit_fiyat": 39.12,
-     "bugun": 38.06,
+     "bugun": 38.01,
      "kesik": false
     },
     {
@@ -6806,23 +7051,12 @@
      "bas_fiyat": 41.1,
      "bit": "2026-11-12",
      "bit_fiyat": 39.12,
-     "bugun": 38.67,
+     "bugun": 38.65,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [
-    {
-     "ayar": "ikisi",
-     "tur": "destek",
-     "tarih": "2026-12-07",
-     "kapanis": 30.9,
-     "seviye": 32.24,
-     "cizgi_bas": "2025-10-17",
-     "cizgi_bit": "2026-09-16",
-     "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
-    },
     {
      "ayar": "siki",
      "tur": "destek",
@@ -6844,16 +7078,27 @@
      "cizgi_bit": "2026-11-27",
      "ilk_gorulme": "08.12.2026 12:02",
      "geri_dondu": false
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "destek",
+     "tarih": "2026-12-07",
+     "kapanis": 30.9,
+     "seviye": 32.24,
+     "cizgi_bas": "2025-10-17",
+     "cizgi_bit": "2026-09-16",
+     "ilk_gorulme": "14.12.2026 09:10",
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "ZOREN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.16,
-   "direnc": 1.29,
-   "direnc_yuzde": 11.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.19,
+   "direnc": 1.27,
+   "direnc_yuzde": 6.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6872,7 +7117,7 @@
      "bas_fiyat": 3.48,
      "bit": "2026-09-16",
      "bit_fiyat": 2.67,
-     "bugun": 2.1,
+     "bugun": 2.09,
      "kesik": false
     },
     {
@@ -6881,7 +7126,7 @@
      "bas_fiyat": 2.78,
      "bit": "2026-09-16",
      "bit_fiyat": 2.67,
-     "bugun": 2.53,
+     "bugun": 2.52,
      "kesik": false
     },
     {
@@ -6890,7 +7135,7 @@
      "bas_fiyat": 2.67,
      "bit": "2026-11-17",
      "bit_fiyat": 1.7,
-     "bugun": 1.29,
+     "bugun": 1.27,
      "kesik": false
     },
     {
@@ -6899,7 +7144,7 @@
      "bas_fiyat": 1.98,
      "bit": "2026-11-17",
      "bit_fiyat": 1.7,
-     "bugun": 1.53,
+     "bugun": 1.52,
      "kesik": false
     }
    ],
@@ -6909,10 +7154,10 @@
   },
   {
    "hisse": "A1CAP",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.34,
-   "direnc": 2.43,
-   "direnc_yuzde": 3.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 2.57,
+   "direnc": 2.34,
+   "direnc_yuzde": -8.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6922,7 +7167,7 @@
      "bas_fiyat": 9.32,
      "bit": "2026-08-31",
      "bit_fiyat": 8.67,
-     "bugun": 5.7,
+     "bugun": 5.66,
      "kesik": false
     },
     {
@@ -6931,7 +7176,7 @@
      "bas_fiyat": 4.85,
      "bit": "2026-11-17",
      "bit_fiyat": 3.5,
-     "bugun": 2.57,
+     "bugun": 2.51,
      "kesik": false
     },
     {
@@ -6940,7 +7185,7 @@
      "bas_fiyat": 18.97,
      "bit": "2026-12-01",
      "bit_fiyat": 3.12,
-     "bugun": 2.43,
+     "bugun": 2.34,
      "kesik": false
     },
     {
@@ -6949,7 +7194,7 @@
      "bas_fiyat": 3.5,
      "bit": "2026-12-01",
      "bit_fiyat": 3.12,
-     "bugun": 2.82,
+     "bugun": 2.78,
      "kesik": false
     },
     {
@@ -6958,20 +7203,45 @@
      "bas_fiyat": 15.3,
      "bit": "2026-06-25",
      "bit_fiyat": 12.3,
-     "bugun": 4.0,
+     "bugun": 3.93,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 2.57,
+     "seviye": 2.51,
+     "cizgi_bas": "2026-10-09",
+     "cizgi_bit": "2026-11-17",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 2.57,
+     "seviye": 2.34,
+     "cizgi_bas": "2026-03-05",
+     "cizgi_bit": "2026-12-01",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "A1YEN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.19,
-   "direnc": 1.27,
-   "direnc_yuzde": 6.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.26,
+   "direnc": 1.25,
+   "direnc_yuzde": -0.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6990,7 +7260,7 @@
      "bas_fiyat": 4.26,
      "bit": "2026-09-10",
      "bit_fiyat": 2.77,
-     "bugun": 1.57,
+     "bugun": 1.56,
      "kesik": false
     },
     {
@@ -6999,7 +7269,7 @@
      "bas_fiyat": 2.95,
      "bit": "2026-09-10",
      "bit_fiyat": 2.77,
-     "bugun": 1.79,
+     "bugun": 1.78,
      "kesik": false
     },
     {
@@ -7008,7 +7278,7 @@
      "bas_fiyat": 1.81,
      "bit": "2026-11-11",
      "bit_fiyat": 1.64,
-     "bugun": 1.46,
+     "bugun": 1.45,
      "kesik": false
     },
     {
@@ -7017,7 +7287,7 @@
      "bas_fiyat": 2.77,
      "bit": "2026-11-30",
      "bit_fiyat": 1.48,
-     "bugun": 1.27,
+     "bugun": 1.25,
      "kesik": false
     },
     {
@@ -7026,7 +7296,7 @@
      "bas_fiyat": 1.96,
      "bit": "2026-11-11",
      "bit_fiyat": 1.64,
-     "bugun": 1.37,
+     "bugun": 1.36,
      "kesik": false
     },
     {
@@ -7035,20 +7305,33 @@
      "bas_fiyat": 1.64,
      "bit": "2026-11-30",
      "bit_fiyat": 1.48,
-     "bugun": 1.37,
+     "bugun": 1.36,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 1.26,
+     "seviye": 1.25,
+     "cizgi_bas": "2026-09-10",
+     "cizgi_bit": "2026-11-30",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "AAGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 6.82,
-   "direnc": 7.95,
-   "direnc_yuzde": 16.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 6.95,
+   "direnc": 7.92,
+   "direnc_yuzde": 14.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7058,7 +7341,7 @@
      "bas_fiyat": 9.1,
      "bit": "2026-11-17",
      "bit_fiyat": 8.43,
-     "bugun": 7.95,
+     "bugun": 7.92,
      "kesik": false
     }
    ],
@@ -7080,12 +7363,12 @@
   },
   {
    "hisse": "ACSEL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 85.5,
-   "direnc": 81.93,
-   "direnc_yuzde": -4.2,
-   "destek": 75.41,
-   "destek_yuzde": -11.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 86.95,
+   "direnc": 81.38,
+   "direnc_yuzde": -6.4,
+   "destek": 75.65,
+   "destek_yuzde": -13.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -7093,7 +7376,7 @@
      "bas_fiyat": 138.4,
      "bit": "2026-11-16",
      "bit_fiyat": 92.45,
-     "bugun": 81.93,
+     "bugun": 81.38,
      "kesik": true
     },
     {
@@ -7102,7 +7385,7 @@
      "bas_fiyat": 185.0,
      "bit": "2026-12-07",
      "bit_fiyat": 88.5,
-     "bugun": 85.58,
+     "bugun": 84.84,
      "kesik": false
     },
     {
@@ -7111,7 +7394,7 @@
      "bas_fiyat": 92.45,
      "bit": "2026-12-07",
      "bit_fiyat": 88.5,
-     "bugun": 87.45,
+     "bugun": 87.18,
      "kesik": false
     },
     {
@@ -7120,7 +7403,7 @@
      "bas_fiyat": 129.9,
      "bit": "2026-08-25",
      "bit_fiyat": 124.0,
-     "bugun": 82.7,
+     "bugun": 82.16,
      "kesik": true
     },
     {
@@ -7129,7 +7412,7 @@
      "bas_fiyat": 117.9,
      "bit": "2026-11-16",
      "bit_fiyat": 92.45,
-     "bugun": 82.78,
+     "bugun": 82.27,
      "kesik": true
     }
    ],
@@ -7140,7 +7423,7 @@
      "bas_fiyat": 67.5,
      "bit": "2026-12-04",
      "bit_fiyat": 74.25,
-     "bugun": 75.41,
+     "bugun": 75.65,
      "kesik": false
     }
    ],
@@ -7154,7 +7437,7 @@
      "cizgi_bas": "2026-06-02",
      "cizgi_bit": "2026-11-16",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     },
     {
      "ayar": "esnek",
@@ -7165,17 +7448,6 @@
      "cizgi_bas": "2026-07-03",
      "cizgi_bit": "2026-07-21",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
-    },
-    {
-     "ayar": "ikisi",
-     "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 86.25,
-     "seviye": 85.58,
-     "cizgi_bas": "2026-06-02",
-     "cizgi_bit": "2026-12-07",
-     "ilk_gorulme": "11.12.2026 11:04",
      "geri_dondu": true
     }
    ],
@@ -7183,47 +7455,59 @@
     {
      "ayar": "siki",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 85.5,
-     "seviye": 81.93,
+     "tarih": "2026-12-14",
+     "kapanis": 86.95,
+     "seviye": 81.38,
      "cizgi_bas": "2026-07-21",
      "cizgi_bit": "2026-11-16",
+     "onay": 2,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 86.95,
+     "seviye": 84.84,
+     "cizgi_bas": "2026-06-02",
+     "cizgi_bit": "2026-12-07",
      "onay": 1,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     },
     {
      "ayar": "esnek",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 85.5,
-     "seviye": 82.7,
+     "tarih": "2026-12-14",
+     "kapanis": 86.95,
+     "seviye": 82.16,
      "cizgi_bas": "2026-08-10",
      "cizgi_bit": "2026-08-25",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     },
     {
      "ayar": "esnek",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 85.5,
-     "seviye": 82.78,
+     "tarih": "2026-12-14",
+     "kapanis": 86.95,
+     "seviye": 82.27,
      "cizgi_bas": "2026-09-04",
      "cizgi_bit": "2026-11-16",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "ADEL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 17.03,
-   "direnc": 19.25,
-   "direnc_yuzde": 13.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 17.58,
+   "direnc": 19.07,
+   "direnc_yuzde": 8.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7233,7 +7517,7 @@
      "bas_fiyat": 27.24,
      "bit": "2026-11-13",
      "bit_fiyat": 22.8,
-     "bugun": 19.25,
+     "bugun": 19.07,
      "kesik": false
     }
    ],
@@ -7255,10 +7539,10 @@
   },
   {
    "hisse": "ADESE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 0.43,
-   "direnc": 0.44,
-   "direnc_yuzde": 2.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 0.44,
+   "direnc": 0.43,
+   "direnc_yuzde": -2.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7286,7 +7570,7 @@
      "bas_fiyat": 0.89,
      "bit": "2026-11-17",
      "bit_fiyat": 0.56,
-     "bugun": 0.44,
+     "bugun": 0.43,
      "kesik": false
     },
     {
@@ -7322,16 +7606,29 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 0.44,
+     "seviye": 0.43,
+     "cizgi_bas": "2026-09-09",
+     "cizgi_bit": "2026-11-17",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ADGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 45.84,
-   "direnc": 52.36,
-   "direnc_yuzde": 14.2,
-   "destek": 43.08,
-   "destek_yuzde": -6.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 45.86,
+   "direnc": 52.22,
+   "direnc_yuzde": 13.9,
+   "destek": 43.36,
+   "destek_yuzde": -5.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -7339,7 +7636,7 @@
      "bas_fiyat": 72.5,
      "bit": "2026-08-25",
      "bit_fiyat": 65.85,
-     "bugun": 62.27,
+     "bugun": 62.22,
      "kesik": false
     },
     {
@@ -7348,7 +7645,7 @@
      "bas_fiyat": 60.95,
      "bit": "2026-11-13",
      "bit_fiyat": 55.0,
-     "bugun": 52.36,
+     "bugun": 52.22,
      "kesik": false
     },
     {
@@ -7357,7 +7654,7 @@
      "bas_fiyat": 58.6,
      "bit": "2026-11-13",
      "bit_fiyat": 55.0,
-     "bugun": 52.94,
+     "bugun": 52.84,
      "kesik": false
     }
    ],
@@ -7368,7 +7665,7 @@
      "bas_fiyat": 26.02,
      "bit": "2025-05-27",
      "bit_fiyat": 26.72,
-     "bugun": 33.2,
+     "bugun": 33.22,
      "kesik": false
     },
     {
@@ -7377,7 +7674,7 @@
      "bas_fiyat": 35.12,
      "bit": "2026-12-08",
      "bit_fiyat": 42.26,
-     "bugun": 43.08,
+     "bugun": 43.36,
      "kesik": false
     }
    ],
@@ -7398,10 +7695,10 @@
   },
   {
    "hisse": "AFYON",
-   "son_tarih": "2026-12-11",
-   "kapanis": 10.14,
-   "direnc": 11.46,
-   "direnc_yuzde": 13.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 10.32,
+   "direnc": 11.42,
+   "direnc_yuzde": 10.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7411,7 +7708,7 @@
      "bas_fiyat": 14.48,
      "bit": "2026-06-22",
      "bit_fiyat": 13.88,
-     "bugun": 11.95,
+     "bugun": 11.94,
      "kesik": false
     },
     {
@@ -7420,7 +7717,7 @@
      "bas_fiyat": 13.88,
      "bit": "2026-08-24",
      "bit_fiyat": 13.39,
-     "bugun": 12.52,
+     "bugun": 12.51,
      "kesik": false
     },
     {
@@ -7429,7 +7726,7 @@
      "bas_fiyat": 18.25,
      "bit": "2026-10-13",
      "bit_fiyat": 13.07,
-     "bugun": 11.47,
+     "bugun": 11.43,
      "kesik": false
     },
     {
@@ -7438,7 +7735,7 @@
      "bas_fiyat": 13.39,
      "bit": "2026-10-13",
      "bit_fiyat": 13.07,
-     "bugun": 12.7,
+     "bugun": 12.69,
      "kesik": false
     },
     {
@@ -7447,7 +7744,7 @@
      "bas_fiyat": 18.25,
      "bit": "2026-11-17",
      "bit_fiyat": 12.15,
-     "bugun": 11.46,
+     "bugun": 11.43,
      "kesik": false
     },
     {
@@ -7456,7 +7753,7 @@
      "bas_fiyat": 13.07,
      "bit": "2026-11-17",
      "bit_fiyat": 12.15,
-     "bugun": 11.46,
+     "bugun": 11.42,
      "kesik": false
     }
    ],
@@ -7466,12 +7763,12 @@
   },
   {
    "hisse": "AGESA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 199.5,
-   "direnc": 203.22,
-   "direnc_yuzde": 1.9,
-   "destek": 192.43,
-   "destek_yuzde": -3.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 200.2,
+   "direnc": 202.31,
+   "direnc_yuzde": 1.1,
+   "destek": 194.11,
+   "destek_yuzde": -3.0,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -7479,7 +7776,7 @@
      "bas_fiyat": 246.0,
      "bit": "2026-10-14",
      "bit_fiyat": 237.0,
-     "bugun": 213.94,
+     "bugun": 213.38,
      "kesik": false
     },
     {
@@ -7488,7 +7785,7 @@
      "bas_fiyat": 263.5,
      "bit": "2026-12-03",
      "bit_fiyat": 208.7,
-     "bugun": 203.22,
+     "bugun": 202.31,
      "kesik": false
     },
     {
@@ -7497,7 +7794,7 @@
      "bas_fiyat": 237.0,
      "bit": "2026-12-03",
      "bit_fiyat": 208.7,
-     "bugun": 203.85,
+     "bugun": 203.04,
      "kesik": false
     },
     {
@@ -7506,7 +7803,7 @@
      "bas_fiyat": 215.3,
      "bit": "2026-12-03",
      "bit_fiyat": 208.7,
-     "bugun": 205.65,
+     "bugun": 205.15,
      "kesik": false
     }
    ],
@@ -7517,7 +7814,7 @@
      "bas_fiyat": 164.2,
      "bit": "2026-10-23",
      "bit_fiyat": 189.3,
-     "bugun": 192.43,
+     "bugun": 192.52,
      "kesik": false
     },
     {
@@ -7526,7 +7823,16 @@
      "bas_fiyat": 184.0,
      "bit": "2026-10-23",
      "bit_fiyat": 189.3,
-     "bugun": 190.01,
+     "bugun": 190.03,
+     "kesik": false
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-10-23",
+     "bas_fiyat": 189.3,
+     "bit": "2026-12-09",
+     "bit_fiyat": 193.7,
+     "bugun": 194.11,
      "kesik": false
     }
    ],
@@ -7547,10 +7853,10 @@
   },
   {
    "hisse": "AGROT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.02,
    "direnc": 1.16,
-   "direnc_yuzde": 16.0,
+   "direnc_yuzde": 13.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7560,7 +7866,7 @@
      "bas_fiyat": 4.25,
      "bit": "2026-04-21",
      "bit_fiyat": 3.88,
-     "bugun": 3.33,
+     "bugun": 3.32,
      "kesik": false
     },
     {
@@ -7569,7 +7875,7 @@
      "bas_fiyat": 3.88,
      "bit": "2026-08-21",
      "bit_fiyat": 2.98,
-     "bugun": 2.1,
+     "bugun": 2.09,
      "kesik": false
     },
     {
@@ -7578,7 +7884,7 @@
      "bas_fiyat": 3.28,
      "bit": "2026-08-21",
      "bit_fiyat": 2.98,
-     "bugun": 2.64,
+     "bugun": 2.63,
      "kesik": false
     },
     {
@@ -7596,7 +7902,7 @@
      "bas_fiyat": 3.01,
      "bit": "2026-07-27",
      "bit_fiyat": 2.87,
-     "bugun": 2.52,
+     "bugun": 2.51,
      "kesik": false
     }
    ],
@@ -7606,10 +7912,10 @@
   },
   {
    "hisse": "AGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 5.53,
-   "direnc": 6.05,
-   "direnc_yuzde": 9.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 5.64,
+   "direnc": 6.02,
+   "direnc_yuzde": 6.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7619,7 +7925,7 @@
      "bas_fiyat": 9.1,
      "bit": "2026-07-21",
      "bit_fiyat": 8.7,
-     "bugun": 7.07,
+     "bugun": 7.05,
      "kesik": false
     },
     {
@@ -7628,7 +7934,7 @@
      "bas_fiyat": 7.41,
      "bit": "2026-11-16",
      "bit_fiyat": 6.66,
-     "bugun": 6.07,
+     "bugun": 6.04,
      "kesik": false
     },
     {
@@ -7637,7 +7943,7 @@
      "bas_fiyat": 6.84,
      "bit": "2026-11-16",
      "bit_fiyat": 6.66,
-     "bugun": 6.48,
+     "bugun": 6.47,
      "kesik": false
     },
     {
@@ -7646,7 +7952,7 @@
      "bas_fiyat": 10.12,
      "bit": "2026-09-11",
      "bit_fiyat": 8.1,
-     "bugun": 6.56,
+     "bugun": 6.54,
      "kesik": false
     },
     {
@@ -7655,7 +7961,7 @@
      "bas_fiyat": 8.7,
      "bit": "2026-09-11",
      "bit_fiyat": 8.1,
-     "bugun": 7.09,
+     "bugun": 7.07,
      "kesik": false
     },
     {
@@ -7664,7 +7970,7 @@
      "bas_fiyat": 8.1,
      "bit": "2026-11-16",
      "bit_fiyat": 6.66,
-     "bugun": 6.05,
+     "bugun": 6.02,
      "kesik": false
     }
    ],
@@ -7686,10 +7992,10 @@
   },
   {
    "hisse": "AHSGY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 7.18,
-   "direnc": 12.06,
-   "direnc_yuzde": 68.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 7.38,
+   "direnc": 11.96,
+   "direnc_yuzde": 62.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7699,7 +8005,7 @@
      "bas_fiyat": 26.24,
      "bit": "2026-05-12",
      "bit_fiyat": 25.7,
-     "bugun": 24.44,
+     "bugun": 24.43,
      "kesik": false
     },
     {
@@ -7708,7 +8014,7 @@
      "bas_fiyat": 23.2,
      "bit": "2026-08-24",
      "bit_fiyat": 19.96,
-     "bugun": 12.06,
+     "bugun": 11.96,
      "kesik": false
     },
     {
@@ -7717,7 +8023,7 @@
      "bas_fiyat": 25.7,
      "bit": "2026-09-15",
      "bit_fiyat": 20.1,
-     "bugun": 16.02,
+     "bugun": 15.95,
      "kesik": false
     },
     {
@@ -7726,7 +8032,7 @@
      "bas_fiyat": 21.68,
      "bit": "2026-09-15",
      "bit_fiyat": 20.1,
-     "bugun": 17.59,
+     "bugun": 17.55,
      "kesik": false
     }
    ],
@@ -7748,12 +8054,12 @@
   },
   {
    "hisse": "AKENR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 7.11,
-   "direnc": 7.33,
-   "direnc_yuzde": 3.1,
-   "destek": 6.05,
-   "destek_yuzde": -14.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 7.17,
+   "direnc": 7.31,
+   "direnc_yuzde": 2.0,
+   "destek": 6.06,
+   "destek_yuzde": -15.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -7761,7 +8067,7 @@
      "bas_fiyat": 11.74,
      "bit": "2026-09-10",
      "bit_fiyat": 10.87,
-     "bugun": 7.73,
+     "bugun": 7.68,
      "kesik": false
     },
     {
@@ -7770,7 +8076,7 @@
      "bas_fiyat": 8.04,
      "bit": "2026-11-26",
      "bit_fiyat": 7.53,
-     "bugun": 7.33,
+     "bugun": 7.31,
      "kesik": false
     },
     {
@@ -7779,7 +8085,7 @@
      "bas_fiyat": 15.53,
      "bit": "2026-12-08",
      "bit_fiyat": 8.39,
-     "bugun": 8.22,
+     "bugun": 8.17,
      "kesik": false
     },
     {
@@ -7788,7 +8094,7 @@
      "bas_fiyat": 10.87,
      "bit": "2026-12-08",
      "bit_fiyat": 8.39,
-     "bugun": 8.27,
+     "bugun": 8.23,
      "kesik": false
     }
    ],
@@ -7799,7 +8105,7 @@
      "bas_fiyat": 3.9,
      "bit": "2023-12-26",
      "bit_fiyat": 3.99,
-     "bugun": 4.43,
+     "bugun": 4.44,
      "kesik": false
     },
     {
@@ -7808,7 +8114,7 @@
      "bas_fiyat": 5.76,
      "bit": "2026-11-23",
      "bit_fiyat": 5.91,
-     "bugun": 6.05,
+     "bugun": 6.06,
      "kesik": false
     }
    ],
@@ -7822,7 +8128,7 @@
      "cizgi_bas": "2026-06-23",
      "cizgi_bit": "2026-08-28",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     },
     {
      "ayar": "ikisi",
@@ -7833,17 +8139,17 @@
      "cizgi_bas": "2026-06-08",
      "cizgi_bit": "2026-11-26",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "AKFGY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.85,
-   "direnc": 2.2,
-   "direnc_yuzde": 18.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.87,
+   "direnc": 2.18,
+   "direnc_yuzde": 16.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7862,7 +8168,7 @@
      "bas_fiyat": 3.09,
      "bit": "2026-11-19",
      "bit_fiyat": 2.42,
-     "bugun": 2.2,
+     "bugun": 2.18,
      "kesik": false
     },
     {
@@ -7871,7 +8177,7 @@
      "bas_fiyat": 2.53,
      "bit": "2026-11-19",
      "bit_fiyat": 2.42,
-     "bugun": 2.35,
+     "bugun": 2.34,
      "kesik": false
     },
     {
@@ -7880,7 +8186,7 @@
      "bas_fiyat": 2.62,
      "bit": "2026-11-09",
      "bit_fiyat": 2.43,
-     "bugun": 2.24,
+     "bugun": 2.23,
      "kesik": false
     }
    ],
@@ -7890,12 +8196,12 @@
   },
   {
    "hisse": "AKFIS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 14.55,
-   "direnc": 17.48,
-   "direnc_yuzde": 20.1,
-   "destek": 13.04,
-   "destek_yuzde": -10.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 15.23,
+   "direnc": 17.45,
+   "direnc_yuzde": 14.6,
+   "destek": 13.09,
+   "destek_yuzde": -14.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -7903,7 +8209,7 @@
      "bas_fiyat": 19.52,
      "bit": "2026-12-07",
      "bit_fiyat": 17.59,
-     "bugun": 17.48,
+     "bugun": 17.45,
      "kesik": false
     },
     {
@@ -7912,7 +8218,7 @@
      "bas_fiyat": 18.02,
      "bit": "2026-12-07",
      "bit_fiyat": 17.59,
-     "bugun": 17.55,
+     "bugun": 17.53,
      "kesik": false
     }
    ],
@@ -7923,7 +8229,7 @@
      "bas_fiyat": 3.97,
      "bit": "2026-11-03",
      "bit_fiyat": 11.76,
-     "bugun": 13.04,
+     "bugun": 13.09,
      "kesik": false
     },
     {
@@ -7932,7 +8238,7 @@
      "bas_fiyat": 10.0,
      "bit": "2026-11-03",
      "bit_fiyat": 11.76,
-     "bugun": 12.3,
+     "bugun": 12.32,
      "kesik": false
     }
    ],
@@ -7953,10 +8259,10 @@
   },
   {
    "hisse": "AKGRT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 4.08,
-   "direnc": 4.47,
-   "direnc_yuzde": 9.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 4.07,
+   "direnc": 4.44,
+   "direnc_yuzde": 9.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7966,7 +8272,7 @@
      "bas_fiyat": 7.6,
      "bit": "2026-07-21",
      "bit_fiyat": 7.25,
-     "bugun": 5.76,
+     "bugun": 5.75,
      "kesik": false
     },
     {
@@ -7975,7 +8281,7 @@
      "bas_fiyat": 7.25,
      "bit": "2026-09-09",
      "bit_fiyat": 6.29,
-     "bugun": 4.53,
+     "bugun": 4.5,
      "kesik": false
     },
     {
@@ -7984,7 +8290,7 @@
      "bas_fiyat": 7.02,
      "bit": "2026-09-09",
      "bit_fiyat": 6.29,
-     "bugun": 4.57,
+     "bugun": 4.54,
      "kesik": false
     },
     {
@@ -7993,7 +8299,7 @@
      "bas_fiyat": 6.29,
      "bit": "2026-11-13",
      "bit_fiyat": 5.02,
-     "bugun": 4.47,
+     "bugun": 4.44,
      "kesik": false
     },
     {
@@ -8002,7 +8308,7 @@
      "bas_fiyat": 5.33,
      "bit": "2026-11-13",
      "bit_fiyat": 5.02,
-     "bugun": 4.72,
+     "bugun": 4.71,
      "kesik": false
     },
     {
@@ -8011,7 +8317,7 @@
      "bas_fiyat": 7.78,
      "bit": "2026-07-21",
      "bit_fiyat": 7.25,
-     "bugun": 5.61,
+     "bugun": 5.6,
      "kesik": false
     },
     {
@@ -8020,7 +8326,7 @@
      "bas_fiyat": 7.25,
      "bit": "2026-11-13",
      "bit_fiyat": 5.02,
-     "bugun": 4.48,
+     "bugun": 4.45,
      "kesik": false
     }
    ],
@@ -8030,12 +8336,12 @@
   },
   {
    "hisse": "AKHAN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 27.84,
-   "direnc": 27.14,
-   "direnc_yuzde": -2.5,
-   "destek": 22.8,
-   "destek_yuzde": -18.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 27.82,
+   "direnc": 26.9,
+   "direnc_yuzde": -3.3,
+   "destek": 22.91,
+   "destek_yuzde": -17.6,
    "direncler": [
     {
      "ayar": "siki",
@@ -8043,7 +8349,7 @@
      "bas_fiyat": 43.48,
      "bit": "2026-09-08",
      "bit_fiyat": 41.2,
-     "bugun": 32.21,
+     "bugun": 32.08,
      "kesik": false
     },
     {
@@ -8052,7 +8358,7 @@
      "bas_fiyat": 31.0,
      "bit": "2026-12-01",
      "bit_fiyat": 29.08,
-     "bugun": 28.64,
+     "bugun": 28.59,
      "kesik": false
     },
     {
@@ -8061,7 +8367,7 @@
      "bas_fiyat": 43.48,
      "bit": "2026-08-31",
      "bit_fiyat": 42.0,
-     "bugun": 32.18,
+     "bugun": 32.04,
      "kesik": false
     },
     {
@@ -8070,7 +8376,7 @@
      "bas_fiyat": 42.64,
      "bit": "2026-09-08",
      "bit_fiyat": 41.2,
-     "bugun": 32.43,
+     "bugun": 32.3,
      "kesik": false
     },
     {
@@ -8079,7 +8385,7 @@
      "bas_fiyat": 49.7,
      "bit": "2026-12-01",
      "bit_fiyat": 29.08,
-     "bugun": 27.14,
+     "bugun": 26.9,
      "kesik": true
     }
    ],
@@ -8090,7 +8396,7 @@
      "bas_fiyat": 19.66,
      "bit": "2026-11-27",
      "bit_fiyat": 21.68,
-     "bugun": 22.8,
+     "bugun": 22.91,
      "kesik": false
     }
    ],
@@ -8111,23 +8417,23 @@
     {
      "ayar": "esnek",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 27.84,
-     "seviye": 27.14,
+     "tarih": "2026-12-14",
+     "kapanis": 27.82,
+     "seviye": 26.9,
      "cizgi_bas": "2026-08-03",
      "cizgi_bit": "2026-12-01",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "AKMGY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 174.0,
-   "direnc": 182.65,
-   "direnc_yuzde": 5.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 174.5,
+   "direnc": 181.35,
+   "direnc_yuzde": 3.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8137,7 +8443,7 @@
      "bas_fiyat": 266.75,
      "bit": "2026-11-09",
      "bit_fiyat": 213.7,
-     "bugun": 182.65,
+     "bugun": 181.35,
      "kesik": false
     },
     {
@@ -8146,7 +8452,7 @@
      "bas_fiyat": 221.4,
      "bit": "2026-11-09",
      "bit_fiyat": 213.7,
-     "bugun": 206.0,
+     "bugun": 205.68,
      "kesik": false
     },
     {
@@ -8155,7 +8461,7 @@
      "bas_fiyat": 345.0,
      "bit": "2026-08-26",
      "bit_fiyat": 279.0,
-     "bugun": 225.64,
+     "bugun": 224.94,
      "kesik": false
     },
     {
@@ -8164,7 +8470,7 @@
      "bas_fiyat": 295.0,
      "bit": "2026-08-26",
      "bit_fiyat": 279.0,
-     "bugun": 258.39,
+     "bugun": 258.12,
      "kesik": false
     },
     {
@@ -8173,7 +8479,7 @@
      "bas_fiyat": 279.0,
      "bit": "2026-11-09",
      "bit_fiyat": 213.7,
-     "bugun": 183.56,
+     "bugun": 182.31,
      "kesik": false
     }
    ],
@@ -8183,10 +8489,10 @@
   },
   {
    "hisse": "AKSGY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 7.82,
-   "direnc": 9.21,
-   "direnc_yuzde": 17.8,
+   "son_tarih": "2026-12-14",
+   "kapanis": 7.89,
+   "direnc": 9.2,
+   "direnc_yuzde": 16.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8196,7 +8502,7 @@
      "bas_fiyat": 10.2,
      "bit": "2026-11-13",
      "bit_fiyat": 9.52,
-     "bugun": 9.21,
+     "bugun": 9.2,
      "kesik": false
     },
     {
@@ -8205,7 +8511,7 @@
      "bas_fiyat": 10.34,
      "bit": "2026-11-13",
      "bit_fiyat": 9.52,
-     "bugun": 9.22,
+     "bugun": 9.21,
      "kesik": false
     }
    ],
@@ -8227,12 +8533,12 @@
   },
   {
    "hisse": "AKSUE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 11.58,
-   "direnc": 13.46,
-   "direnc_yuzde": 16.2,
-   "destek": 11.03,
-   "destek_yuzde": -4.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 11.83,
+   "direnc": 13.34,
+   "direnc_yuzde": 12.8,
+   "destek": 11.09,
+   "destek_yuzde": -6.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -8240,7 +8546,7 @@
      "bas_fiyat": 51.5,
      "bit": "2026-08-26",
      "bit_fiyat": 45.2,
-     "bugun": 22.4,
+     "bugun": 22.1,
      "kesik": false
     },
     {
@@ -8249,7 +8555,7 @@
      "bas_fiyat": 19.75,
      "bit": "2026-11-10",
      "bit_fiyat": 16.09,
-     "bugun": 13.46,
+     "bugun": 13.34,
      "kesik": false
     },
     {
@@ -8258,7 +8564,7 @@
      "bas_fiyat": 18.62,
      "bit": "2026-11-10",
      "bit_fiyat": 16.09,
-     "bugun": 13.56,
+     "bugun": 13.45,
      "kesik": false
     }
    ],
@@ -8269,7 +8575,7 @@
      "bas_fiyat": 9.28,
      "bit": "2026-12-08",
      "bit_fiyat": 10.85,
-     "bugun": 11.03,
+     "bugun": 11.09,
      "kesik": false
     }
    ],
@@ -8278,12 +8584,12 @@
   },
   {
    "hisse": "AKYHO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 1.52,
-   "direnc": 1.59,
-   "direnc_yuzde": 4.6,
-   "destek": 1.44,
-   "destek_yuzde": -5.3,
+   "son_tarih": "2026-12-14",
+   "kapanis": 1.54,
+   "direnc": 1.58,
+   "direnc_yuzde": 2.6,
+   "destek": 1.45,
+   "destek_yuzde": -5.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -8300,7 +8606,7 @@
      "bas_fiyat": 2.71,
      "bit": "2026-08-18",
      "bit_fiyat": 2.48,
-     "bugun": 1.89,
+     "bugun": 1.88,
      "kesik": false
     },
     {
@@ -8309,7 +8615,7 @@
      "bas_fiyat": 2.48,
      "bit": "2026-09-10",
      "bit_fiyat": 2.32,
-     "bugun": 1.71,
+     "bugun": 1.7,
      "kesik": false
     },
     {
@@ -8327,7 +8633,7 @@
      "bas_fiyat": 2.32,
      "bit": "2026-12-02",
      "bit_fiyat": 1.67,
-     "bugun": 1.59,
+     "bugun": 1.58,
      "kesik": false
     },
     {
@@ -8336,7 +8642,7 @@
      "bas_fiyat": 4.01,
      "bit": "2026-08-18",
      "bit_fiyat": 2.48,
-     "bugun": 1.93,
+     "bugun": 1.92,
      "kesik": false
     },
     {
@@ -8356,7 +8662,7 @@
      "bas_fiyat": 1.22,
      "bit": "2026-12-08",
      "bit_fiyat": 1.42,
-     "bugun": 1.44,
+     "bugun": 1.45,
      "kesik": false
     }
    ],
@@ -8365,12 +8671,12 @@
   },
   {
    "hisse": "ALBTN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 19.07,
-   "direnc": 22.42,
-   "direnc_yuzde": 17.6,
-   "destek": 19.65,
-   "destek_yuzde": 3.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 19.41,
+   "direnc": 20.15,
+   "direnc_yuzde": 3.8,
+   "destek": 19.74,
+   "destek_yuzde": 1.7,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -8378,7 +8684,25 @@
      "bas_fiyat": 24.78,
      "bit": "2026-11-09",
      "bit_fiyat": 23.6,
-     "bugun": 22.42,
+     "bugun": 22.37,
+     "kesik": false
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-09-08",
+     "bas_fiyat": 35.8,
+     "bit": "2026-12-09",
+     "bit_fiyat": 20.84,
+     "bugun": 20.15,
+     "kesik": false
+    },
+    {
+     "ayar": "ikisi",
+     "bas": "2026-11-09",
+     "bas_fiyat": 23.6,
+     "bit": "2026-12-09",
+     "bit_fiyat": 20.84,
+     "bugun": 20.46,
      "kesik": false
     }
    ],
@@ -8389,7 +8713,7 @@
      "bas_fiyat": 18.3,
      "bit": "2026-12-04",
      "bit_fiyat": 19.19,
-     "bugun": 19.38,
+     "bugun": 19.41,
      "kesik": true
     },
     {
@@ -8398,7 +8722,7 @@
      "bas_fiyat": 16.54,
      "bit": "2026-12-04",
      "bit_fiyat": 19.19,
-     "bugun": 19.65,
+     "bugun": 19.74,
      "kesik": true
     }
    ],
@@ -8424,65 +8748,43 @@
      "cizgi_bit": "2026-11-30",
      "ilk_gorulme": "08.12.2026 15:53",
      "geri_dondu": false
-    },
-    {
-     "ayar": "siki",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 19.07,
-     "seviye": 19.38,
-     "cizgi_bas": "2026-11-02",
-     "cizgi_bit": "2026-12-04",
-     "ilk_gorulme": "11.12.2026 11:04",
-     "geri_dondu": true
-    },
-    {
-     "ayar": "esnek",
-     "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 19.07,
-     "seviye": 19.65,
-     "cizgi_bas": "2026-10-23",
-     "cizgi_bit": "2026-12-04",
-     "ilk_gorulme": "11.12.2026 11:04",
-     "geri_dondu": true
     }
    ],
    "bekleyen": [
     {
      "ayar": "ikisi",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 19.07,
-     "seviye": 19.38,
+     "tarih": "2026-12-14",
+     "kapanis": 19.41,
+     "seviye": 19.41,
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-12-04",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     },
     {
      "ayar": "esnek",
      "tur": "destek",
-     "tarih": "2026-12-11",
-     "kapanis": 19.07,
-     "seviye": 19.65,
+     "tarih": "2026-12-14",
+     "kapanis": 19.41,
+     "seviye": 19.74,
      "cizgi_bas": "2026-10-23",
      "cizgi_bit": "2026-12-04",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "ALCAR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 673.0,
-   "direnc": 624.06,
-   "direnc_yuzde": -7.3,
-   "destek": 548.11,
-   "destek_yuzde": -18.6,
+   "son_tarih": "2026-12-14",
+   "kapanis": 682.5,
+   "direnc": 622.57,
+   "direnc_yuzde": -8.8,
+   "destek": 549.04,
+   "destek_yuzde": -19.6,
    "direncler": [
     {
      "ayar": "siki",
@@ -8490,7 +8792,7 @@
      "bas_fiyat": 1064.0,
      "bit": "2026-02-16",
      "bit_fiyat": 1010.0,
-     "bugun": 902.52,
+     "bugun": 902.0,
      "kesik": false
     },
     {
@@ -8499,7 +8801,7 @@
      "bas_fiyat": 1403.0,
      "bit": "2026-07-07",
      "bit_fiyat": 972.0,
-     "bugun": 818.66,
+     "bugun": 817.28,
      "kesik": false
     },
     {
@@ -8508,7 +8810,7 @@
      "bas_fiyat": 1010.0,
      "bit": "2026-07-07",
      "bit_fiyat": 972.0,
-     "bugun": 927.13,
+     "bugun": 926.72,
      "kesik": false
     },
     {
@@ -8517,7 +8819,7 @@
      "bas_fiyat": 683.5,
      "bit": "2026-12-07",
      "bit_fiyat": 630.0,
-     "bugun": 624.06,
+     "bugun": 622.57,
      "kesik": true
     }
    ],
@@ -8528,7 +8830,7 @@
      "bas_fiyat": 345.0,
      "bit": "2023-05-03",
      "bit_fiyat": 364.5,
-     "bugun": 484.55,
+     "bugun": 484.68,
      "kesik": false
     },
     {
@@ -8537,22 +8839,11 @@
      "bas_fiyat": 521.0,
      "bit": "2026-12-03",
      "bit_fiyat": 542.5,
-     "bugun": 548.11,
+     "bugun": 549.04,
      "kesik": false
     }
    ],
    "kirilimlar": [
-    {
-     "ayar": "siki",
-     "tur": "direnc",
-     "tarih": "2026-12-07",
-     "kapanis": 613.5,
-     "seviye": 545.11,
-     "cizgi_bas": "2026-07-07",
-     "cizgi_bit": "2026-09-14",
-     "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
-    },
     {
      "ayar": "ikisi",
      "tur": "direnc",
@@ -8565,6 +8856,17 @@
      "geri_dondu": false
     },
     {
+     "ayar": "siki",
+     "tur": "direnc",
+     "tarih": "2026-12-07",
+     "kapanis": 613.5,
+     "seviye": 545.11,
+     "cizgi_bas": "2026-07-07",
+     "cizgi_bit": "2026-09-14",
+     "ilk_gorulme": "14.12.2026 09:10",
+     "geri_dondu": true
+    },
+    {
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-07",
@@ -8573,7 +8875,7 @@
      "cizgi_bas": "2026-07-16",
      "cizgi_bit": "2026-09-14",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     },
     {
      "ayar": "esnek",
@@ -8584,7 +8886,7 @@
      "cizgi_bas": "2026-07-07",
      "cizgi_bit": "2026-11-16",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     },
     {
      "ayar": "esnek",
@@ -8602,23 +8904,23 @@
     {
      "ayar": "esnek",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 673.0,
-     "seviye": 624.06,
+     "tarih": "2026-12-14",
+     "kapanis": 682.5,
+     "seviye": 622.57,
      "cizgi_bas": "2026-10-15",
      "cizgi_bit": "2026-12-07",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "ALCTL",
-   "son_tarih": "2026-12-11",
-   "kapanis": 58.2,
-   "direnc": 64.67,
-   "direnc_yuzde": 11.1,
+   "son_tarih": "2026-12-14",
+   "kapanis": 60.4,
+   "direnc": 64.19,
+   "direnc_yuzde": 6.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8628,7 +8930,7 @@
      "bas_fiyat": 87.5,
      "bit": "2026-11-30",
      "bit_fiyat": 68.95,
-     "bugun": 64.67,
+     "bugun": 64.19,
      "kesik": false
     },
     {
@@ -8637,7 +8939,7 @@
      "bas_fiyat": 73.0,
      "bit": "2026-11-30",
      "bit_fiyat": 68.95,
-     "bugun": 65.31,
+     "bugun": 64.9,
      "kesik": false
     }
    ],
@@ -8652,17 +8954,17 @@
      "cizgi_bas": "2026-11-02",
      "cizgi_bit": "2026-11-25",
      "ilk_gorulme": "14.12.2026 09:10",
-     "geri_dondu": false
+     "geri_dondu": true
     }
    ],
    "bekleyen": []
   },
   {
    "hisse": "ALFAS",
-   "son_tarih": "2026-12-11",
-   "kapanis": 20.36,
-   "direnc": 21.48,
-   "direnc_yuzde": 5.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 20.74,
+   "direnc": 21.18,
+   "direnc_yuzde": 2.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8672,7 +8974,7 @@
      "bas_fiyat": 47.94,
      "bit": "2026-08-21",
      "bit_fiyat": 45.6,
-     "bugun": 37.56,
+     "bugun": 37.46,
      "kesik": false
     },
     {
@@ -8681,7 +8983,7 @@
      "bas_fiyat": 45.6,
      "bit": "2026-12-02",
      "bit_fiyat": 23.62,
-     "bugun": 21.48,
+     "bugun": 21.18,
      "kesik": false
     },
     {
@@ -8690,7 +8992,7 @@
      "bas_fiyat": 33.26,
      "bit": "2026-12-02",
      "bit_fiyat": 23.62,
-     "bugun": 22.01,
+     "bugun": 21.78,
      "kesik": false
     }
    ],
@@ -8700,10 +9002,10 @@
   },
   {
    "hisse": "ALGYO",
-   "son_tarih": "2026-12-11",
-   "kapanis": 2.41,
-   "direnc": 2.42,
-   "direnc_yuzde": 0.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 2.43,
+   "direnc": 2.4,
+   "direnc_yuzde": -1.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8722,7 +9024,7 @@
      "bas_fiyat": 3.85,
      "bit": "2026-11-24",
      "bit_fiyat": 2.71,
-     "bugun": 2.42,
+     "bugun": 2.4,
      "kesik": false
     },
     {
@@ -8731,7 +9033,7 @@
      "bas_fiyat": 2.91,
      "bit": "2026-11-24",
      "bit_fiyat": 2.71,
-     "bugun": 2.47,
+     "bugun": 2.46,
      "kesik": false
     },
     {
@@ -8740,7 +9042,7 @@
      "bas_fiyat": 3.08,
      "bit": "2026-11-09",
      "bit_fiyat": 2.91,
-     "bugun": 2.74,
+     "bugun": 2.73,
      "kesik": false
     }
    ],
@@ -8769,14 +9071,27 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 2.43,
+     "seviye": 2.4,
+     "cizgi_bas": "2026-09-10",
+     "cizgi_bit": "2026-11-24",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ALKA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 4.22,
-   "direnc": 4.19,
-   "direnc_yuzde": -0.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 4.29,
+   "direnc": 4.13,
+   "direnc_yuzde": -3.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8786,7 +9101,7 @@
      "bas_fiyat": 14.0,
      "bit": "2026-04-08",
      "bit_fiyat": 13.19,
-     "bugun": 9.49,
+     "bugun": 9.47,
      "kesik": false
     },
     {
@@ -8795,7 +9110,7 @@
      "bas_fiyat": 15.3,
      "bit": "2026-05-13",
      "bit_fiyat": 12.35,
-     "bugun": 6.53,
+     "bugun": 6.49,
      "kesik": false
     },
     {
@@ -8804,7 +9119,7 @@
      "bas_fiyat": 13.19,
      "bit": "2026-05-13",
      "bit_fiyat": 12.35,
-     "bugun": 7.02,
+     "bugun": 6.98,
      "kesik": false
     },
     {
@@ -8813,7 +9128,7 @@
      "bas_fiyat": 10.02,
      "bit": "2026-07-23",
      "bit_fiyat": 9.78,
-     "bugun": 8.82,
+     "bugun": 8.81,
      "kesik": false
     },
     {
@@ -8822,7 +9137,7 @@
      "bas_fiyat": 5.3,
      "bit": "2026-12-02",
      "bit_fiyat": 4.6,
-     "bugun": 4.19,
+     "bugun": 4.13,
      "kesik": true
     },
     {
@@ -8831,7 +9146,7 @@
      "bas_fiyat": 9.78,
      "bit": "2026-08-27",
      "bit_fiyat": 8.67,
-     "bugun": 5.34,
+     "bugun": 5.3,
      "kesik": false
     }
    ],
@@ -8841,23 +9156,23 @@
     {
      "ayar": "ikisi",
      "tur": "direnc",
-     "tarih": "2026-12-11",
-     "kapanis": 4.22,
-     "seviye": 4.19,
+     "tarih": "2026-12-14",
+     "kapanis": 4.29,
+     "seviye": 4.13,
      "cizgi_bas": "2026-11-16",
      "cizgi_bit": "2026-12-02",
-     "onay": 1,
+     "onay": 2,
      "gerekli": 2,
-     "canli": false
+     "canli": true
     }
    ]
   },
   {
    "hisse": "ALKIM",
-   "son_tarih": "2026-12-11",
-   "kapanis": 10.06,
-   "direnc": 10.94,
-   "direnc_yuzde": 8.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 10.34,
+   "direnc": 10.9,
+   "direnc_yuzde": 5.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8867,7 +9182,7 @@
      "bas_fiyat": 25.34,
      "bit": "2026-05-11",
      "bit_fiyat": 21.44,
-     "bugun": 17.72,
+     "bugun": 17.69,
      "kesik": false
     },
     {
@@ -8876,7 +9191,7 @@
      "bas_fiyat": 24.24,
      "bit": "2026-05-11",
      "bit_fiyat": 21.44,
-     "bugun": 18.7,
+     "bugun": 18.68,
      "kesik": false
     },
     {
@@ -8885,7 +9200,7 @@
      "bas_fiyat": 21.44,
      "bit": "2026-09-08",
      "bit_fiyat": 16.5,
-     "bugun": 12.41,
+     "bugun": 12.35,
      "kesik": false
     },
     {
@@ -8894,7 +9209,7 @@
      "bas_fiyat": 17.05,
      "bit": "2026-09-08",
      "bit_fiyat": 16.5,
-     "bugun": 14.96,
+     "bugun": 14.94,
      "kesik": false
     },
     {
@@ -8903,7 +9218,7 @@
      "bas_fiyat": 12.23,
      "bit": "2026-11-17",
      "bit_fiyat": 11.55,
-     "bugun": 11.14,
+     "bugun": 11.12,
      "kesik": false
     },
     {
@@ -8912,7 +9227,7 @@
      "bas_fiyat": 11.55,
      "bit": "2026-12-01",
      "bit_fiyat": 11.21,
-     "bugun": 10.94,
+     "bugun": 10.9,
      "kesik": false
     }
    ],
@@ -8934,8 +9249,8 @@
   },
   {
    "hisse": "ALKLC",
-   "son_tarih": "2026-12-11",
-   "kapanis": 28.2,
+   "son_tarih": "2026-12-14",
+   "kapanis": 29.22,
    "direnc": null,
    "direnc_yuzde": null,
    "destek": null,
@@ -8947,10 +9262,10 @@
   },
   {
    "hisse": "ALTNY",
-   "son_tarih": "2026-12-11",
-   "kapanis": 10.23,
-   "direnc": 10.54,
-   "direnc_yuzde": 3.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 10.65,
+   "direnc": 10.47,
+   "direnc_yuzde": -1.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8960,7 +9275,7 @@
      "bas_fiyat": 24.02,
      "bit": "2026-05-11",
      "bit_fiyat": 20.96,
-     "bugun": 18.68,
+     "bugun": 18.67,
      "kesik": false
     },
     {
@@ -8969,7 +9284,7 @@
      "bas_fiyat": 20.96,
      "bit": "2026-08-24",
      "bit_fiyat": 19.73,
-     "bugun": 18.36,
+     "bugun": 18.34,
      "kesik": false
     },
     {
@@ -8978,7 +9293,7 @@
      "bas_fiyat": 19.73,
      "bit": "2026-09-10",
      "bit_fiyat": 18.71,
-     "bugun": 13.61,
+     "bugun": 13.53,
      "kesik": false
     },
     {
@@ -8987,7 +9302,7 @@
      "bas_fiyat": 13.82,
      "bit": "2026-11-16",
      "bit_fiyat": 11.85,
-     "bugun": 10.64,
+     "bugun": 10.58,
      "kesik": false
     },
     {
@@ -8996,7 +9311,7 @@
      "bas_fiyat": 11.85,
      "bit": "2026-12-02",
      "bit_fiyat": 11.02,
-     "bugun": 10.54,
+     "bugun": 10.47,
      "kesik": false
     },
     {
@@ -9005,20 +9320,57 @@
      "bas_fiyat": 13.82,
      "bit": "2026-12-02",
      "bit_fiyat": 11.02,
-     "bugun": 10.56,
+     "bugun": 10.5,
      "kesik": false
     }
    ],
    "destekler": [],
    "kirilimlar": [],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "siki",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 10.65,
+     "seviye": 10.58,
+     "cizgi_bas": "2026-10-01",
+     "cizgi_bit": "2026-11-16",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 10.65,
+     "seviye": 10.47,
+     "cizgi_bas": "2026-11-16",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 10.65,
+     "seviye": 10.5,
+     "cizgi_bas": "2026-10-01",
+     "cizgi_bit": "2026-12-02",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ALVES",
-   "son_tarih": "2026-12-11",
-   "kapanis": 0.36,
-   "direnc": 0.51,
-   "direnc_yuzde": 41.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 0.37,
+   "direnc": 0.48,
+   "direnc_yuzde": 29.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9028,7 +9380,7 @@
      "bas_fiyat": 4.04,
      "bit": "2026-05-13",
      "bit_fiyat": 3.78,
-     "bugun": 0.88,
+     "bugun": 0.86,
      "kesik": false
     },
     {
@@ -9037,7 +9389,7 @@
      "bas_fiyat": 3.02,
      "bit": "2026-07-23",
      "bit_fiyat": 2.58,
-     "bugun": 0.51,
+     "bugun": 0.48,
      "kesik": false
     }
    ],
@@ -9047,8 +9399,8 @@
   },
   {
    "hisse": "ANELE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 14.17,
+   "son_tarih": "2026-12-14",
+   "kapanis": 15.02,
    "direnc": null,
    "direnc_yuzde": null,
    "destek": null,
@@ -9060,12 +9412,12 @@
   },
   {
    "hisse": "ANGEN",
-   "son_tarih": "2026-12-11",
-   "kapanis": 5.84,
-   "direnc": 6.0,
-   "direnc_yuzde": 2.7,
-   "destek": 5.29,
-   "destek_yuzde": -9.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 6.42,
+   "direnc": 5.94,
+   "direnc_yuzde": -7.5,
+   "destek": 5.3,
+   "destek_yuzde": -17.4,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -9073,7 +9425,7 @@
      "bas_fiyat": 16.0,
      "bit": "2026-09-15",
      "bit_fiyat": 10.22,
-     "bugun": 6.0,
+     "bugun": 5.94,
      "kesik": false
     },
     {
@@ -9082,7 +9434,7 @@
      "bas_fiyat": 10.73,
      "bit": "2026-09-15",
      "bit_fiyat": 10.22,
-     "bugun": 9.48,
+     "bugun": 9.47,
      "kesik": false
     }
    ],
@@ -9093,7 +9445,7 @@
      "bas_fiyat": 5.14,
      "bit": "2026-12-01",
      "bit_fiyat": 5.25,
-     "bugun": 5.29,
+     "bugun": 5.3,
      "kesik": false
     }
    ],
@@ -9110,14 +9462,27 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-14",
+     "kapanis": 6.42,
+     "seviye": 5.94,
+     "cizgi_bas": "2026-05-12",
+     "cizgi_bit": "2026-09-15",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ANHYT",
-   "son_tarih": "2026-12-11",
-   "kapanis": 76.0,
-   "direnc": 88.89,
-   "direnc_yuzde": 17.0,
+   "son_tarih": "2026-12-14",
+   "kapanis": 76.5,
+   "direnc": 88.46,
+   "direnc_yuzde": 15.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9127,7 +9492,7 @@
      "bas_fiyat": 125.7,
      "bit": "2026-08-05",
      "bit_fiyat": 122.5,
-     "bugun": 119.3,
+     "bugun": 119.26,
      "kesik": false
     },
     {
@@ -9136,7 +9501,7 @@
      "bas_fiyat": 122.5,
      "bit": "2026-10-14",
      "bit_fiyat": 106.5,
-     "bugun": 93.38,
+     "bugun": 93.06,
      "kesik": false
     },
     {
@@ -9145,7 +9510,7 @@
      "bas_fiyat": 110.0,
      "bit": "2026-10-14",
      "bit_fiyat": 106.5,
-     "bugun": 99.98,
+     "bugun": 99.82,
      "kesik": false
     },
     {
@@ -9154,7 +9519,7 @@
      "bas_fiyat": 106.5,
      "bit": "2026-11-16",
      "bit_fiyat": 97.05,
-     "bugun": 88.89,
+     "bugun": 88.46,
      "kesik": false
     },
     {
@@ -9163,7 +9528,7 @@
      "bas_fiyat": 125.7,
      "bit": "2026-08-05",
      "bit_fiyat": 122.5,
-     "bugun": 119.95,
+     "bugun": 119.92,
      "kesik": false
     }
    ],
@@ -9173,10 +9538,10 @@
   },
   {
    "hisse": "ANSGR",
-   "son_tarih": "2026-12-11",
-   "kapanis": 20.08,
-   "direnc": 20.97,
-   "direnc_yuzde": 4.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 20.1,
+   "direnc": 20.88,
+   "direnc_yuzde": 3.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9186,7 +9551,7 @@
      "bas_fiyat": 31.52,
      "bit": "2026-08-11",
      "bit_fiyat": 29.68,
-     "bugun": 27.33,
+     "bugun": 27.3,
      "kesik": false
     },
     {
@@ -9195,7 +9560,7 @@
      "bas_fiyat": 31.24,
      "bit": "2026-08-11",
      "bit_fiyat": 29.68,
-     "bugun": 27.34,
+     "bugun": 27.31,
      "kesik": false
     },
     {
@@ -9204,7 +9569,7 @@
      "bas_fiyat": 28.88,
      "bit": "2026-09-15",
      "bit_fiyat": 27.22,
-     "bugun": 21.5,
+     "bugun": 21.41,
      "kesik": false
     },
     {
@@ -9213,7 +9578,7 @@
      "bas_fiyat": 24.76,
      "bit": "2026-11-05",
      "bit_fiyat": 23.26,
-     "bugun": 20.97,
+     "bugun": 20.88,
      "kesik": false
     }
    ],
@@ -9223,10 +9588,10 @@
   },
   {
    "hisse": "ARASE",
-   "son_tarih": "2026-12-11",
-   "kapanis": 48.22,
-   "direnc": 53.26,
-   "direnc_yuzde": 10.5,
+   "son_tarih": "2026-12-14",
+   "kapanis": 49.46,
+   "direnc": 52.09,
+   "direnc_yuzde": 5.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9236,7 +9601,7 @@
      "bas_fiyat": 128.9,
      "bit": "2026-11-06",
      "bit_fiyat": 82.35,
-     "bugun": 53.26,
+     "bugun": 52.09,
      "kesik": false
     }
    ],
@@ -9246,10 +9611,10 @@
   },
   {
    "hisse": "ARCLK",
-   "son_tarih": "2026-12-11",
-   "kapanis": 59.0,
-   "direnc": 61.01,
-   "direnc_yuzde": 3.4,
+   "son_tarih": "2026-12-14",
+   "kapanis": 59.55,
+   "direnc": 60.54,
+   "direnc_yuzde": 1.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9259,7 +9624,7 @@
      "bas_fiyat": 104.8,
      "bit": "2026-08-06",
      "bit_fiyat": 100.8,
-     "bugun": 87.94,
+     "bugun": 87.8,
      "kesik": false
     },
     {
@@ -9268,7 +9633,7 @@
      "bas_fiyat": 136.0,
      "bit": "2026-09-09",
      "bit_fiyat": 97.7,
-     "bugun": 79.38,
+     "bugun": 79.11,
      "kesik": false
     },
     {
@@ -9277,7 +9642,7 @@
      "bas_fiyat": 100.8,
      "bit": "2026-09-09",
      "bit_fiyat": 97.7,
-     "bugun": 89.18,
+     "bugun": 89.05,
      "kesik": false
     },
     {
@@ -9286,7 +9651,7 @@
      "bas_fiyat": 81.65,
      "bit": "2026-12-02",
      "bit_fiyat": 65.8,
-     "bugun": 62.72,
+     "bugun": 62.28,
      "kesik": false
     },
     {
@@ -9295,7 +9660,7 @@
      "bas_fiyat": 71.8,
      "bit": "2026-12-02",
      "bit_fiyat": 65.8,
-     "bugun": 63.17,
+     "bugun": 62.8,
      "kesik": false
     },
     {
@@ -9304,7 +9669,7 @@
      "bas_fiyat": 77.9,
      "bit": "2026-11-10",
      "bit_fiyat": 71.8,
-     "bugun": 61.01,
+     "bugun": 60.54,
      "kesik": false
     },
     {
@@ -9313,7 +9678,7 @@
      "bas_fiyat": 97.7,
      "bit": "2026-12-02",
      "bit_fiyat": 65.8,
-     "bugun": 62.02,
+     "bugun": 61.47,
      "kesik": false
     }
    ],
@@ -9323,12 +9688,12 @@
   },
   {
    "hisse": "ARDYZ",
-   "son_tarih": "2026-12-11",
-   "kapanis": 43.0,
-   "direnc": 46.04,
-   "direnc_yuzde": 7.1,
-   "destek": 39.61,
-   "destek_yuzde": -7.9,
+   "son_tarih": "2026-12-14",
+   "kapanis": 44.18,
+   "direnc": 45.38,
+   "direnc_yuzde": 2.7,
+   "destek": 39.67,
+   "destek_yuzde": -10.2,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -9336,7 +9701,7 @@
      "bas_fiyat": 97.9,
      "bit": "2026-11-09",
      "bit_fiyat": 62.0,
-     "bugun": 46.04,
+     "bugun": 45.38,
      "kesik": false
     },
     {
@@ -9345,7 +9710,7 @@
      "bas_fiyat": 73.05,
      "bit": "2026-11-09",
      "bit_fiyat": 62.0,
-     "bugun": 50.95,
+     "bugun": 50.49,
      "kesik": false
     }
    ],
@@ -9356,7 +9721,7 @@
      "bas_fiyat": 32.08,
      "bit": "2026-12-07",
      "bit_fiyat": 39.4,
-     "bugun": 39.53,
+     "bugun": 39.56,
      "kesik": false
     },
     {
@@ -9374,7 +9739,7 @@
      "bas_fiyat": 25.04,
      "bit": "2026-12-07",
      "bit_fiyat": 39.4,
-     "bugun": 39.61,
+     "bugun": 39.67,
      "kesik": false
     }
    ],
@@ -9383,10 +9748,10 @@
   },
   {
    "hisse": "ARENA",
-   "son_tarih": "2026-12-11",
-   "kapanis": 9.9,
-   "direnc": 10.56,
-   "direnc_yuzde": 6.7,
+   "son_tarih": "2026-12-14",
+   "kapanis": 10.23,
+   "direnc": 10.33,
+   "direnc_yuzde": 1.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9396,7 +9761,7 @@
      "bas_fiyat": 50.0,
      "bit": "2026-04-28",
      "bit_fiyat": 45.0,
-     "bugun": 41.84,
+     "bugun": 41.82,
      "kesik": false
     },
     {
@@ -9405,7 +9770,7 @@
      "bas_fiyat": 26.3,
      "bit": "2026-08-31",
      "bit_fiyat": 22.66,
-     "bugun": 12.44,
+     "bugun": 12.3,
      "kesik": false
     },
     {
@@ -9414,7 +9779,7 @@
      "bas_fiyat": 15.55,
      "bit": "2026-11-16",
      "bit_fiyat": 13.0,
-     "bugun": 10.98,
+     "bugun": 10.88,
      "kesik": false
     },
     {
@@ -9423,7 +9788,7 @@
      "bas_fiyat": 39.66,
      "bit": "2026-12-03",
      "bit_fiyat": 11.88,
-     "bugun": 10.67,
+     "bugun": 10.47,
      "kesik": false
     },
     {
@@ -9432,7 +9797,7 @@
      "bas_fiyat": 13.0,
      "bit": "2026-12-03",
      "bit_fiyat": 11.88,
-     "bugun": 11.36,
+     "bugun": 11.28,
      "kesik": false
     },
     {
@@ -9441,7 +9806,7 @@
      "bas_fiyat": 45.0,
      "bit": "2026-12-03",
      "bit_fiyat": 11.88,
-     "bugun": 10.56,
+     "bugun": 10.33,
      "kesik": false
     }
    ],
