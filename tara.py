@@ -20,7 +20,7 @@ ONAY = 2          # kırılım için art arda kaç kapanış çizginin ötesinde
 KISA_CIZGI = True # her yeni pivot için en uzun çizginin yanında en yakın geçerli çizgiyi de çiz
 LOG_HESAP = True  # True: logaritmik (yüzde bazlı) çizgi, False: doğrusal. TradingView'deki "Logaritmik hesap" ayarıyla aynı olsun
 
-KIRILIM_GUN = 5   # son kaç işlem gününün kırılımları gösterilsin
+KIRILIM_GUN = 130   # son kaç işlem gününün kırılımları gösterilsin
 HAFIZA_GUN = 3    # kaybolan kırılımlar kaç gün hatırlansın
 
 HISSELER = ["ASELS", "GARAN", "AEFES", "ENKAI", "TUPRS", "FROTO", "BIMAS", "THYAO", "EREGL", "AKBNK", "AHGAZ", "AGHOL", "AKCNS", "AKFYE", "AKSA", "AKSEN", "ALARK", "ALBRK", "ALTNY", "ANHYT",
