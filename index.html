@@ -15,7 +15,7 @@ h1{font-size:21px;margin:4px 0 2px}
 .tabs button{flex:1;padding:9px 2px;border-radius:12px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font:inherit;font-size:12px;line-height:1.2;white-space:normal}
 .tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 @media (prefers-color-scheme:dark){.tabs button.on{color:#04201a}}
-input[type=text],select{width:100%;padding:11px;border-radius:12px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font:inherit;margin-bottom:6px}
+input[type=text],input[type=date],select{width:100%;padding:11px;border-radius:12px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font:inherit;margin-bottom:6px}
 .chk{display:flex;align-items:center;gap:8px;font-size:14px;margin:6px 2px}
 .chk input{width:20px;height:20px}
 .cd{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:12px 14px;margin-top:10px}
@@ -26,6 +26,11 @@ summary::-webkit-details-marker{display:none}
 .gr{color:var(--gr)}.rd{color:var(--rd)}
 .dt{margin-top:10px;border-top:1px solid var(--bd);padding-top:8px;font-size:13px}
 .dt div{padding:4px 0}
+.tarihSatir{display:flex;gap:8px}
+.tarihSatir label{flex:1;font-size:12px;color:var(--mu)}
+.tarihSatir input{margin-top:3px}
+.hizli{display:flex;gap:6px;margin:2px 0 8px}
+.hizli button{flex:1;padding:8px 2px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font:inherit;font-size:12px}
 .rz.ok{background:var(--okbg)}
 .rz{display:inline-block;margin-top:8px;margin-right:6px;padding:3px 8px;border-radius:8px;background:var(--rz);font-size:12px}
 </style>
@@ -48,7 +53,16 @@ summary::-webkit-details-marker{display:none}
     <option value="bekliyor">Sadece onay bekleyenler</option>
     <option value="onayli">Sadece onaylı kırılımlar</option>
   </select>
-  <label class="chk"><input type="checkbox" id="bugunSec"> Sadece bugünkü kırılımlar</label>
+  <div class="tarihSatir">
+    <label>Başlangıç<input type="date" id="tBas"></label>
+    <label>Bitiş<input type="date" id="tBit"></label>
+  </div>
+  <div class="hizli">
+    <button type="button" data-g="bugun">Bugün</button>
+    <button type="button" data-g="7">Son 7 gün</button>
+    <button type="button" data-g="30">Son 30 gün</button>
+    <button type="button" data-g="hepsi">Tümü</button>
+  </div>
 </div>
 <div id="temelKontrol" style="display:none">
   <select id="sektorSec"></select>
@@ -57,7 +71,7 @@ summary::-webkit-details-marker{display:none}
 <div id="liste"></div>
 
 <script>
-let veri = null, temel = null, temelDurum = "yok", mod = "kirilim", ara = "", sadeceBugun = false, bugunISO = "";
+let veri = null, temel = null, temelDurum = "yok", mod = "kirilim", ara = "", bugunISO = "", tBas = "", tBit = "";
 let sektor = "", siraKey = "fk", durumSuz = "";
 let kat = {}, katOf = {}, katSecili = "", katIst = null;
 
@@ -77,6 +91,18 @@ function f(x){ return n(x, 2); }
 function p(x){ return x == null ? "" : " (" + (x > 0 ? "+" : "") + String(x).replace(".", ",") + "%)"; }
 function yz(x){ return x == null ? "-" : "<span class='" + (x >= 0 ? "gr" : "rd") + "'>" + (x > 0 ? "+" : "") + n(x, 1) + "%</span>"; }
 function isoGun(g){ const m = (g || "").match(/^(\d\d)\.(\d\d)\.(\d{4})/); return m ? m[3] + "-" + m[2] + "-" + m[1] : ""; }
+function gunEkle(iso, adet){
+  const p = iso.split("-").map(Number);
+  const d = new Date(p[0], p[1] - 1, p[2] + adet);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function aralikAyarla(g){
+  if (g === "bugun"){ tBas = bugunISO; tBit = bugunISO; }
+  else if (g === "hepsi"){ tBas = ""; tBit = ""; }
+  else { tBas = gunEkle(bugunISO, -(Number(g) - 1)); tBit = bugunISO; }
+  document.getElementById("tBas").value = tBas;
+  document.getElementById("tBit").value = tBit;
+}
 function sirala(s){ const m = (s || "").match(/(\d\d)\.(\d\d)\.(\d{4}) (\d\d):(\d\d)/); return m ? m[3] + m[2] + m[1] + m[4] + m[5] : ""; }
 function ayarEt(a){ return a === "ikisi" ? "Sıkı + Esnek" : a === "siki" ? "Sıkı (tol. 0)" : a === "esnek" ? "Esnek (tol. 0,6)" : ""; }
 
@@ -128,7 +154,7 @@ function kkart(x){
     "<div class='sm'>" + (yk ? "Direnç" : "Destek") + " çizgisi: " + k.cizgi_bas + " → " + k.cizgi_bit + (a ? " · " + a : "") + "</div>" +
     "<div class='ln'><span>Çizgi seviyesi <b>" + f(k.seviye) + "</b></span><span>Fiyat <b>" + f(k.kapanis) + "</b></span></div>" +
     (bek ? "<div class='sm' style='margin-top:6px'>" + bekMetni(k) + "</div>" : "") +
-    "<div class='sm' style='margin-top:6px'>" + (bek ? "Son mum: " : "Kırılım günü: ") + k.tarih + (k.ilk_gorulme ? " · ilk görülme: " + k.ilk_gorulme : "") + "</div>" + rozet + "</div>";
+    "<div class='sm' style='margin-top:6px'>" + (bek ? "Son mum: " : "Kırılım günü: ") + k.tarih + (k.ilk_gorulme && isoGun(k.ilk_gorulme) === k.tarih ? " · ilk görülme: " + k.ilk_gorulme : "") + "</div>" + rozet + "</div>";
 }
 
 
@@ -278,10 +304,10 @@ function render(){
       (h.bekleyen || []).forEach(k => l.push({h: h.hisse, k: k, durum: "bekliyor"}));
     });
     if (durumSuz) l = l.filter(x => x.durum === durumSuz);
-    if (sadeceBugun) l = l.filter(x => x.k.tarih === bugunISO);
+    l = l.filter(x => (!tBas || x.k.tarih >= tBas) && (!tBit || x.k.tarih <= tBit));
     l.sort((a, b) => b.k.tarih.localeCompare(a.k.tarih) || (a.durum === b.durum ? 0 : (a.durum === "bekliyor" ? -1 : 1)) || sirala(b.k.ilk_gorulme).localeCompare(sirala(a.k.ilk_gorulme)));
     html = l.map(kkart).join("");
-    if (!l.length) html = "<div class='sm' style='margin-top:14px'>" + (sadeceBugun ? "Bugün kırılım yok." : "Son günlerde kırılım yok.") + "</div>";
+    if (!l.length) html = "<div class='sm' style='margin-top:14px'>" + "Seçtiğin tarih aralığında kırılım yok." + "</div>";
   } else {
     let l = veri.hisseler.filter(h => !h.hata && h.hisse.includes(ar) && katUygun(h.hisse));
     if (mod === "direnc") l = l.filter(h => h.direnc_yuzde != null).sort((a, b) => a.direnc_yuzde - b.direnc_yuzde);
@@ -304,7 +330,9 @@ document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
   render();
 });
 document.getElementById("ara").oninput = e => { ara = e.target.value.trim(); render(); };
-document.getElementById("bugunSec").onchange = e => { sadeceBugun = e.target.checked; render(); };
+document.getElementById("tBas").onchange = e => { tBas = e.target.value; render(); };
+document.getElementById("tBit").onchange = e => { tBit = e.target.value; render(); };
+document.querySelectorAll(".hizli button").forEach(b => b.onclick = () => { aralikAyarla(b.dataset.g); render(); });
 document.getElementById("durumSec").onchange = e => { durumSuz = e.target.value; render(); };
 document.getElementById("sektorSec").onchange = e => { sektor = e.target.value; render(); };
 document.getElementById("katSec").onchange = e => { katSecili = e.target.value; render(); };
@@ -320,6 +348,7 @@ fetch("veri.json?v=" + Date.now())
   .then(v => {
     veri = v;
     bugunISO = isoGun(v.guncelleme);
+    aralikAyarla("7");
     document.getElementById("gun").textContent = "Son güncelleme: " + v.guncelleme;
     render();
   })
