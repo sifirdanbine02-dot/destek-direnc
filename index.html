@@ -35,6 +35,23 @@ summary::-webkit-details-marker{display:none}
 .yonlar button{flex:1;padding:9px 2px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font:inherit;font-size:12px;line-height:1.2}
 .yonlar button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 @media (prefers-color-scheme:dark){.yonlar button.on{color:#04201a}}
+.pdfbtn{width:100%;padding:11px;border-radius:12px;border:1px solid var(--ac);background:var(--cd);color:var(--ac);font:inherit;font-weight:600;margin:2px 0 8px}
+#yazdir{display:none}
+@page{size:A4 landscape;margin:10mm}
+@media print{
+  body>*:not(#yazdir){display:none !important}
+  html,body{background:#fff !important;color:#000 !important;max-width:none !important;padding:0 !important;margin:0 !important}
+  #yazdir{display:block !important;color:#000;font-family:system-ui,-apple-system,Roboto,Arial,sans-serif}
+  #yazdir h2{font-size:16px;margin:0 0 4px}
+  #yazdir .ozet{font-size:11px;color:#333;margin:2px 0}
+  #yazdir table{width:100%;border-collapse:collapse;font-size:11px;margin:8px 0}
+  #yazdir th,#yazdir td{border:1px solid #888;padding:4px 6px;vertical-align:top;text-align:left}
+  #yazdir th{background:#e8e8e8}
+  #yazdir td.kod{font-weight:700;font-size:12px}
+  #yazdir td.sag{text-align:right}
+  #yazdir thead{display:table-header-group}
+  #yazdir tr{page-break-inside:avoid}
+}
 .rz.ok{background:var(--okbg)}
 .rz{display:inline-block;margin-top:8px;margin-right:6px;padding:3px 8px;border-radius:8px;background:var(--rz);font-size:12px}
 </style>
@@ -72,12 +89,14 @@ summary::-webkit-details-marker{display:none}
     <button type="button" data-g="30">Son 30 gün</button>
     <button type="button" data-g="hepsi">Tümü</button>
   </div>
+  <button type="button" class="pdfbtn" id="pdfBtn">PDF olarak al</button>
 </div>
 <div id="temelKontrol" style="display:none">
   <select id="sektorSec"></select>
   <select id="siraSec"></select>
 </div>
 <div id="liste"></div>
+<div id="yazdir"></div>
 
 <script>
 let veri = null, temel = null, temelDurum = "yok", mod = "kirilim", ara = "", bugunISO = "", tBas = "", tBit = "";
@@ -150,6 +169,67 @@ function yonDugmeleri(top, yu, as){
   document.querySelector('.yonlar [data-y="destek"]').textContent = "▼ Aşağı kırılım (" + as + ")";
 }
 
+function kirilimSuz(){
+  const ar = ara.toUpperCase();
+  let l = [];
+  veri.hisseler.forEach(h => {
+    if (!(h.hisse.includes(ar) && katUygun(h.hisse))) return;
+    (h.kirilimlar || []).forEach(k => l.push({h: h.hisse, k: k, durum: "onayli"}));
+    (h.bekleyen || []).forEach(k => l.push({h: h.hisse, k: k, durum: "bekliyor"}));
+  });
+  if (durumSuz) l = l.filter(x => x.durum === durumSuz);
+  l = l.filter(x => (!tBas || x.k.tarih >= tBas) && (!tBit || x.k.tarih <= tBit));
+  const yukari = l.filter(x => x.k.tur === "direnc").length;
+  const sayilar = {top: l.length, yu: yukari, as: l.length - yukari};
+  if (yonSuz) l = l.filter(x => x.k.tur === yonSuz);
+  return {l: l, sayilar: sayilar};
+}
+
+function trTarih(iso){
+  const p = (iso || "").split("-");
+  return p.length === 3 ? p[2] + "." + p[1] + "." + p[0] : (iso || "-");
+}
+
+function pdfAl(){
+  if (!veri) return;
+  const l = kirilimSuz().l.slice();
+  if (!l.length){ alert("Seçtiğin süzgeçlere uyan kırılım yok."); return; }
+  l.sort((a, b) => a.h.localeCompare(b.h) || b.k.tarih.localeCompare(a.k.tarih) || (a.durum === b.durum ? 0 : (a.durum === "bekliyor" ? -1 : 1)));
+  const gruplar = {};
+  l.forEach(x => { (gruplar[x.h] = gruplar[x.h] || []).push(x); });
+  let satirlar = "";
+  Object.keys(gruplar).forEach(h => {
+    gruplar[h].forEach((x, i) => {
+      const k = x.k, bek = x.durum === "bekliyor";
+      const durum = bek ? "Onay bekliyor (" + k.onay + "/" + k.gerekli + ")" : "Onaylı kırılım" + (k.geri_dondu ? " (geri döndü)" : "");
+      satirlar += "<tr>" + (i === 0 ? "<td class='kod' rowspan='" + gruplar[h].length + "'>" + h + "</td>" : "") +
+        "<td>" + (k.tur === "direnc" ? "▲ Yukarı" : "▼ Aşağı") + "</td>" +
+        "<td>" + trTarih(k.cizgi_bas) + (k.bas_fiyat != null ? "<br>" + f(k.bas_fiyat) : "") + "</td>" +
+        "<td>" + trTarih(k.cizgi_bit) + (k.bit_fiyat != null ? "<br>" + f(k.bit_fiyat) : "") + "</td>" +
+        "<td class='sag'>" + f(k.seviye) + "</td>" +
+        "<td>" + trTarih(k.tarih) + "</td>" +
+        "<td class='sag'>" + (k.mum_sonra != null ? k.mum_sonra : "-") + "</td>" +
+        "<td>" + durum + "</td></tr>";
+    });
+  });
+  const ozet = [];
+  ozet.push("Tarih: " + (tBas ? trTarih(tBas) : "en eski") + " – " + (tBit ? trTarih(tBit) : "en yeni"));
+  ozet.push("Yön: " + (yonSuz === "direnc" ? "Yukarı kırılımlar" : yonSuz === "destek" ? "Aşağı kırılımlar" : "Yukarı ve aşağı"));
+  ozet.push("Durum: " + (durumSuz === "bekliyor" ? "Onay bekleyenler" : durumSuz === "onayli" ? "Onaylı kırılımlar" : "Onaylı ve onay bekleyen"));
+  if (katSecili) ozet.push("Kategori: " + katSecili);
+  if (ara) ozet.push("Arama: " + ara);
+  document.getElementById("yazdir").innerHTML =
+    "<h2>Kırılım listesi</h2>" +
+    "<div class='ozet'>" + ozet.join(" · ") + "</div>" +
+    "<div class='ozet'>" + l.length + " kırılım · " + Object.keys(gruplar).length + " hisse · veri: " + veri.guncelleme + "</div>" +
+    "<table><thead><tr><th>BİST kodu</th><th>Yön</th><th>Temas 1</th><th>Temas 2</th><th>Çizgi fiyatı</th><th>Kırılım günü</th><th>Mum*</th><th>Durum</th></tr></thead><tbody>" + satirlar + "</tbody></table>" +
+    "<div class='ozet'>* Temas 2'den kırılıma kadar geçen günlük mum sayısı. Çizgi fiyatı, çizginin kırılım gününde bulunduğu seviyedir.</div>";
+  const eskiBaslik = document.title;
+  document.title = "Kirilimlar_" + bugunISO;
+  window.onafterprint = () => { document.title = eskiBaslik; };
+  window.print();
+}
+
 function bekMetni(k){
   if (k.canli) return k.onay >= k.gerekli
     ? "Gün içi: bugün çizginin ötesinde kapanırsa kırılım onaylanır."
@@ -167,6 +247,7 @@ function kkart(x){
   if (k.geri_dondu) rozet += "<span class='rz'>Geri döndü: fiyat çizginin içine döndü</span>";
   return "<div class='cd'><div class='kh'><b>" + x.h + "</b><span class='" + (yk ? "gr" : "rd") + "'>" + baslik + "</span></div>" +
     "<div class='sm'>" + (yk ? "Direnç" : "Destek") + " çizgisi: " + k.cizgi_bas + " → " + k.cizgi_bit + (a ? " · " + a : "") + "</div>" +
+    (k.mum_sonra != null ? "<div class='sm'>Son temastan " + k.mum_sonra + " mum sonra " + (bek ? "çizginin ötesinde" : "kırıldı") + " · çizgi " + k.cizgi_yas + " mumluk</div>" : "") +
     "<div class='ln'><span>Çizgi seviyesi <b>" + f(k.seviye) + "</b></span><span>Fiyat <b>" + f(k.kapanis) + "</b></span></div>" +
     (bek ? "<div class='sm' style='margin-top:6px'>" + bekMetni(k) + "</div>" : "") +
     "<div class='sm' style='margin-top:6px'>" + (bek ? "Son mum: " : "Kırılım günü: ") + k.tarih + (k.ilk_gorulme && isoGun(k.ilk_gorulme) === k.tarih ? " · ilk görülme: " + k.ilk_gorulme : "") + "</div>" + rozet + "</div>";
@@ -312,20 +393,12 @@ function render(){
   const ar = ara.toUpperCase();
 
   if (mod === "kirilim"){
-    let l = [];
-    veri.hisseler.forEach(h => {
-      if (!(h.hisse.includes(ar) && katUygun(h.hisse))) return;
-      (h.kirilimlar || []).forEach(k => l.push({h: h.hisse, k: k, durum: "onayli"}));
-      (h.bekleyen || []).forEach(k => l.push({h: h.hisse, k: k, durum: "bekliyor"}));
-    });
-    if (durumSuz) l = l.filter(x => x.durum === durumSuz);
-    l = l.filter(x => (!tBas || x.k.tarih >= tBas) && (!tBit || x.k.tarih <= tBit));
-    const yukari = l.filter(x => x.k.tur === "direnc").length;
-    yonDugmeleri(l.length, yukari, l.length - yukari);
-    if (yonSuz) l = l.filter(x => x.k.tur === yonSuz);
+    const r = kirilimSuz();
+    const l = r.l;
+    yonDugmeleri(r.sayilar.top, r.sayilar.yu, r.sayilar.as);
     l.sort((a, b) => b.k.tarih.localeCompare(a.k.tarih) || (a.durum === b.durum ? 0 : (a.durum === "bekliyor" ? -1 : 1)) || sirala(b.k.ilk_gorulme).localeCompare(sirala(a.k.ilk_gorulme)));
     html = l.map(kkart).join("");
-    if (!l.length) html = "<div class='sm' style='margin-top:14px'>" + "Seçtiğin süzgeçlere uyan kırılım yok." + "</div>";
+    if (!l.length) html = "<div class='sm' style='margin-top:14px'>Seçtiğin süzgeçlere uyan kırılım yok.</div>";
   } else {
     let l = veri.hisseler.filter(h => !h.hata && h.hisse.includes(ar) && katUygun(h.hisse));
     if (mod === "direnc") l = l.filter(h => h.direnc_yuzde != null).sort((a, b) => a.direnc_yuzde - b.direnc_yuzde);
@@ -356,6 +429,7 @@ document.querySelectorAll(".yonlar button").forEach(b => b.onclick = () => {
   document.querySelectorAll(".yonlar button").forEach(x => x.classList.toggle("on", x === b));
   render();
 });
+document.getElementById("pdfBtn").onclick = pdfAl;
 document.getElementById("durumSec").onchange = e => { durumSuz = e.target.value; render(); };
 document.getElementById("sektorSec").onchange = e => { sektor = e.target.value; render(); };
 document.getElementById("katSec").onchange = e => { katSecili = e.target.value; render(); };
