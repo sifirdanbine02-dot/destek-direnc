@@ -1,0 +1,295 @@
+name: İşlem takip
+
+on:
+  workflow_dispatch:
+    inputs:
+      islem:
+        description: "Ne yapılsın?"
+        type: choice
+        default: "sadece-fiyat"
+        options:
+          - sadece-fiyat
+          - ekle
+          - duzenle
+          - sil
+      id:
+        description: "İşlem no (düzenle / sil için)"
+        required: false
+      hisse:
+        description: "BİST kodu (ekle için, örn. ASELS)"
+        required: false
+      giris_tarihi:
+        description: "Giriş tarihi (örn. 17.12.2026)"
+        required: false
+      giris:
+        description: "Giriş fiyatı"
+        required: false
+      stop:
+        description: "Stop seviyesi"
+        required: false
+      hedef1:
+        description: "1. hedef"
+        required: false
+      hedef2:
+        description: "2. hedef (boş bırakılabilir)"
+        required: false
+  schedule:
+    - cron: "*/20 7-15 * * 1-5"
+    - cron: "40 16 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: islem-takip
+  cancel-in-progress: false
+
+jobs:
+  islem:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q borsapy pandas numpy
+      - name: İşlemleri güncelle
+        env:
+          G_ISLEM: ${{ github.event.inputs.islem }}
+          G_ID: ${{ github.event.inputs.id }}
+          G_HISSE: ${{ github.event.inputs.hisse }}
+          G_GIRIS_TARIHI: ${{ github.event.inputs.giris_tarihi }}
+          G_GIRIS: ${{ github.event.inputs.giris }}
+          G_STOP: ${{ github.event.inputs.stop }}
+          G_HEDEF1: ${{ github.event.inputs.hedef1 }}
+          G_HEDEF2: ${{ github.event.inputs.hedef2 }}
+        run: |
+          cat > islem.py << 'EOF'
+          import json
+          import os
+          import sys
+          from datetime import datetime, date, timedelta, time as dtime
+          from zoneinfo import ZoneInfo
+
+          import borsapy as bp
+
+          # --- AYARLAR ---
+          SURE_GUN = 7        # çıkış: giriş gününden kaç iş günü sonra
+          T1_KAPAT = False    # True: 1. hedefte işlem kapanır. False: 1. hedef işaretlenir, işlem 2. hedefe (yoksa 1. hedefe) kadar sürer
+
+          TZ = ZoneInfo("Europe/Istanbul")
+          SIMDI = datetime.now(TZ)
+          SIMDI_STR = SIMDI.strftime("%d.%m.%Y %H:%M")
+          DOSYA = "islemler.json"
+          DURUM = "islem_durum.json"
+
+
+          def hata(mesaj):
+              print("HATA: " + mesaj)
+              sys.exit(1)
+
+
+          def sayi(s):
+              s = (s or "").strip().replace(" ", "")
+              if not s:
+                  return None
+              if "," in s and "." in s:
+                  s = s.replace(".", "").replace(",", ".")
+              else:
+                  s = s.replace(",", ".")
+              try:
+                  return float(s)
+              except ValueError:
+                  hata("Sayı okunamadı: " + s)
+
+
+          def tarih_oku(s):
+              s = (s or "").strip()
+              for bicim in ("%d.%m.%Y", "%Y-%m-%d", "%d/%m/%Y"):
+                  try:
+                      return datetime.strptime(s, bicim).date()
+                  except ValueError:
+                      pass
+              hata("Tarih okunamadı: '" + s + "' (GG.AA.YYYY şeklinde yaz, örn. 17.12.2026)")
+
+
+          def is_gunu_ekle(d, n):
+              k = 0
+              while k < n:
+                  d += timedelta(days=1)
+                  if d.weekday() < 5:
+                      k += 1
+              return d
+
+
+          def dogrula(t):
+              if not t["hisse"]:
+                  hata("Hisse kodu boş")
+              if not (t["stop"] < t["giris"]):
+                  hata("Stop, giriş fiyatından düşük olmalı (şimdilik sadece alım işlemleri)")
+              if t["hedef1"] is None or not (t["hedef1"] > t["giris"]):
+                  hata("1. hedef, giriş fiyatından yüksek olmalı")
+              if t["hedef2"] is not None and not (t["hedef2"] > t["hedef1"]):
+                  hata("2. hedef, 1. hedeften yüksek olmalı")
+
+
+          def canli_mi(son_tarih):
+              return son_tarih == SIMDI.date() and SIMDI.weekday() < 5 and SIMDI.time() < dtime(18, 20)
+
+
+          def degerlendir(t, v):
+              out = dict(t)
+              gd = date.fromisoformat(t["giris_tarihi"])
+              giris, stop, h1, h2 = t["giris"], t["stop"], t["hedef1"], t["hedef2"]
+              kapatan = h1 if (T1_KAPAT or h2 is None) else h2
+              kapatan_ad = "hedef1" if kapatan == h1 else "hedef2"
+
+              tarihler = [x.date() for x in v.index]
+              O = v["Open"].values; H = v["High"].values; L = v["Low"].values; C = v["Close"].values
+              son = len(v) - 1
+              son_tarih = tarihler[son]
+              canli = canli_mi(son_tarih)
+              out["son_fiyat"] = round(float(C[son]), 2)
+              out["son_tarih"] = son_tarih.isoformat()
+              out["canli"] = bool(canli)
+
+              idx = [i for i, d in enumerate(tarihler) if d >= gd]
+              if not idx:
+                  out.update(durum="bekliyor", sebep="giris_gelmedi", plan_cikis=is_gunu_ekle(gd, SURE_GUN).isoformat(), plan_tahmini=True)
+                  return out
+              i0 = idx[0]
+              out["giris_gunu"] = tarihler[i0].isoformat()
+
+              if len(v) - 1 - i0 >= SURE_GUN:
+                  cikis_idx = i0 + SURE_GUN
+                  out["plan_cikis"] = tarihler[cikis_idx].isoformat()
+                  out["plan_tahmini"] = False
+              else:
+                  cikis_idx = None
+                  kalan = SURE_GUN - (son - i0)
+                  out["plan_cikis"] = is_gunu_ekle(son_tarih, kalan).isoformat()
+                  out["plan_tahmini"] = True
+
+              t1_tarih = None
+              kapandi = None
+              for i in range(i0, son + 1):
+                  d = tarihler[i]
+                  kesin = not (canli and i == son)      # günün mumu kapandı mı?
+                  if i == i0:                            # giriş günü: gün içi sıra bilinmiyor, sadece kapanışa bak
+                      op = hi = lo = float(C[i])
+                  else:
+                      op, hi, lo = float(O[i]), float(H[i]), float(L[i])
+                  stop_vurdu = lo <= stop
+                  hedef_vurdu = hi >= kapatan
+                  if h2 is not None and not T1_KAPAT and hi >= h1 and t1_tarih is None and not stop_vurdu:
+                      t1_tarih = d
+                  if stop_vurdu:
+                      fiyat = op if op <= stop else stop
+                      kapandi = ("stop", d, fiyat, bool(hedef_vurdu), i)
+                      break
+                  if hedef_vurdu:
+                      fiyat = op if op >= kapatan else kapatan
+                      kapandi = (kapatan_ad, d, fiyat, False, i)
+                      break
+                  if cikis_idx is not None and i == cikis_idx and kesin:
+                      kapandi = ("sure", d, float(C[i]), False, i)
+                      break
+
+              if h2 is None and not T1_KAPAT:
+                  t1_tarih = None
+              out["t1_tarih"] = t1_tarih.isoformat() if t1_tarih else None
+
+              risk = giris - stop
+              if kapandi:
+                  sebep, d, fiyat, belirsiz, i = kapandi
+                  out.update(durum="kapandi", sebep=sebep, cikis_tarihi=d.isoformat(), cikis_fiyati=round(fiyat, 2),
+                             getiri_yuzde=round((fiyat / giris - 1) * 100, 2), r_kat=round((fiyat - giris) / risk, 2),
+                             belirsiz_gun=belirsiz, tutulan_gun=int(i - i0))
+              else:
+                  fiyat = float(C[son])
+                  out.update(durum="acik", getiri_yuzde=round((fiyat / giris - 1) * 100, 2), r_kat=round((fiyat - giris) / risk, 2),
+                             stopa_mesafe_yuzde=round((stop / fiyat - 1) * 100, 2),
+                             hedefe_mesafe_yuzde=round((kapatan / fiyat - 1) * 100, 2), tutulan_gun=int(son - i0))
+              return out
+
+
+          # --- işlem listesini oku ---
+          try:
+              with open(DOSYA, encoding="utf-8") as f:
+                  islemler = json.load(f)
+          except Exception:
+              islemler = []
+
+          # --- girdiye göre ekle / düzenle / sil ---
+          emir = (os.environ.get("G_ISLEM") or "sadece-fiyat").strip().lower()
+          emir_id = (os.environ.get("G_ID") or "").strip()
+
+          if emir == "ekle":
+              yeni = {
+                  "id": str(max([int(x["id"]) for x in islemler if str(x.get("id", "")).isdigit()] + [0]) + 1),
+                  "hisse": (os.environ.get("G_HISSE") or "").strip().upper().replace(".IS", ""),
+                  "giris_tarihi": tarih_oku(os.environ.get("G_GIRIS_TARIHI")).isoformat(),
+                  "giris": sayi(os.environ.get("G_GIRIS")),
+                  "stop": sayi(os.environ.get("G_STOP")),
+                  "hedef1": sayi(os.environ.get("G_HEDEF1")),
+                  "hedef2": sayi(os.environ.get("G_HEDEF2")),
+                  "eklenme": SIMDI_STR,
+              }
+              if yeni["giris"] is None or yeni["stop"] is None:
+                  hata("Giriş ve stop fiyatı zorunlu")
+              dogrula(yeni)
+              islemler.append(yeni)
+              print("Eklendi: #" + yeni["id"] + " " + yeni["hisse"])
+          elif emir == "duzenle":
+              hedef = [x for x in islemler if str(x["id"]) == emir_id]
+              if not hedef:
+                  hata("Bu numarada işlem yok: '" + emir_id + "'")
+              x = hedef[0]
+              for alan, env in (("giris", "G_GIRIS"), ("stop", "G_STOP"), ("hedef1", "G_HEDEF1"), ("hedef2", "G_HEDEF2")):
+                  deger = sayi(os.environ.get(env))
+                  if deger is not None:
+                      x[alan] = deger
+              if (os.environ.get("G_GIRIS_TARIHI") or "").strip():
+                  x["giris_tarihi"] = tarih_oku(os.environ.get("G_GIRIS_TARIHI")).isoformat()
+              dogrula(x)
+              print("Düzenlendi: #" + x["id"] + " " + x["hisse"])
+          elif emir == "sil":
+              onceki = len(islemler)
+              islemler = [x for x in islemler if str(x["id"]) != emir_id]
+              if len(islemler) == onceki:
+                  hata("Bu numarada işlem yok: '" + emir_id + "'")
+              print("Silindi: #" + emir_id)
+
+          # --- fiyatları çek ve her işlemi değerlendir ---
+          fiyat_cache = {}
+          sonuclar = []
+          for t in islemler:
+              h = t["hisse"]
+              if h not in fiyat_cache:
+                  try:
+                      fiyat_cache[h] = bp.Ticker(h).history(period="1y", interval="1d")[["Open", "High", "Low", "Close"]].dropna()
+                  except Exception as e:
+                      print(h, "fiyat alınamadı:", e)
+                      fiyat_cache[h] = None
+              v = fiyat_cache[h]
+              if v is None or len(v) == 0:
+                  s = dict(t); s.update(durum="veri_yok")
+                  sonuclar.append(s)
+                  continue
+              sonuclar.append(degerlendir(t, v))
+
+          with open(DOSYA, "w", encoding="utf-8") as f:
+              json.dump(islemler, f, ensure_ascii=False, indent=1)
+          with open(DURUM, "w", encoding="utf-8") as f:
+              json.dump({"guncelleme": SIMDI_STR, "islemler": sonuclar}, f, ensure_ascii=False, indent=1)
+          print(len(sonuclar), "işlem değerlendirildi")
+          EOF
+          python islem.py
+      - name: Sonucu kaydet
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add islemler.json islem_durum.json
+          git commit -m "İşlem takip güncellendi" || true
+          git pull --rebase origin main || true
+          git push
