@@ -1,5 +1,5 @@
 {
- "guncelleme": "30.12.2026 13:08",
+ "guncelleme": "30.12.2026 14:04",
  "olcek": "logaritmik",
  "hisseler": [
   {
@@ -331,11 +331,11 @@
   {
    "hisse": "GARAN",
    "son_tarih": "2026-12-30",
-   "kapanis": 142.2,
+   "kapanis": 142.0,
    "direnc": 139.9,
-   "direnc_yuzde": -1.6,
+   "direnc_yuzde": -1.5,
    "destek": 140.89,
-   "destek_yuzde": -0.9,
+   "destek_yuzde": -0.8,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -641,7 +641,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 142.2,
+     "kapanis": 142.0,
      "seviye": 139.9,
      "cizgi_bas": "2026-11-12",
      "cizgi_bit": "2026-12-21",
@@ -654,9 +654,9 @@
   {
    "hisse": "AEFES",
    "son_tarih": "2026-12-30",
-   "kapanis": 14.62,
+   "kapanis": 14.51,
    "direnc": 14.79,
-   "direnc_yuzde": 1.2,
+   "direnc_yuzde": 1.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -954,11 +954,11 @@
   {
    "hisse": "ENKAI",
    "son_tarih": "2026-12-30",
-   "kapanis": 81.95,
+   "kapanis": 81.65,
    "direnc": 79.56,
-   "direnc_yuzde": -2.9,
+   "direnc_yuzde": -2.6,
    "destek": 75.86,
-   "destek_yuzde": -7.4,
+   "destek_yuzde": -7.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -1381,7 +1381,7 @@
      "ayar": "siki",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 81.95,
+     "kapanis": 81.65,
      "seviye": 79.56,
      "cizgi_bas": "2026-09-23",
      "cizgi_bit": "2026-11-13",
@@ -1393,19 +1393,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 81.95,
-     "seviye": 81.86,
-     "cizgi_bas": "2026-10-05",
-     "cizgi_bit": "2026-11-13",
-     "onay": 2,
-     "gerekli": 2,
-     "canli": true
-    },
-    {
-     "ayar": "ikisi",
-     "tur": "direnc",
-     "tarih": "2026-12-30",
-     "kapanis": 81.95,
+     "kapanis": 81.65,
      "seviye": 80.09,
      "cizgi_bas": "2026-05-08",
      "cizgi_bit": "2026-12-22",
@@ -1417,7 +1405,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 81.95,
+     "kapanis": 81.65,
      "seviye": 80.51,
      "cizgi_bas": "2026-11-13",
      "cizgi_bit": "2026-12-22",
@@ -1430,11 +1418,11 @@
   {
    "hisse": "TUPRS",
    "son_tarih": "2026-12-30",
-   "kapanis": 359.75,
+   "kapanis": 360.25,
    "direnc": null,
    "direnc_yuzde": null,
    "destek": 329.56,
-   "destek_yuzde": -8.4,
+   "destek_yuzde": -8.5,
    "direncler": [],
    "destekler": [
     {
@@ -1642,9 +1630,9 @@
   {
    "hisse": "FROTO",
    "son_tarih": "2026-12-30",
-   "kapanis": 61.9,
+   "kapanis": 61.8,
    "direnc": 61.6,
-   "direnc_yuzde": -0.5,
+   "direnc_yuzde": -0.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -1867,7 +1855,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 61.9,
+     "kapanis": 61.8,
      "seviye": 61.6,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -1880,11 +1868,11 @@
   {
    "hisse": "BIMAS",
    "son_tarih": "2026-12-30",
-   "kapanis": 407.75,
+   "kapanis": 406.75,
    "direnc": 395.19,
-   "direnc_yuzde": -3.1,
+   "direnc_yuzde": -2.8,
    "destek": 372.83,
-   "destek_yuzde": -8.6,
+   "destek_yuzde": -8.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -2095,7 +2083,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 407.75,
+     "kapanis": 406.75,
      "seviye": 395.19,
      "cizgi_bas": "2026-09-22",
      "cizgi_bit": "2026-12-21",
@@ -2107,7 +2095,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 407.75,
+     "kapanis": 406.75,
      "seviye": 397.6,
      "cizgi_bas": "2026-10-14",
      "cizgi_bit": "2026-12-21",
@@ -2120,9 +2108,9 @@
   {
    "hisse": "THYAO",
    "son_tarih": "2026-12-30",
-   "kapanis": 342.75,
+   "kapanis": 342.5,
    "direnc": 344.4,
-   "direnc_yuzde": 0.5,
+   "direnc_yuzde": 0.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -2364,11 +2352,11 @@
   {
    "hisse": "EREGL",
    "son_tarih": "2026-12-30",
-   "kapanis": 31.88,
+   "kapanis": 32.06,
    "direnc": 31.05,
-   "direnc_yuzde": -2.6,
+   "direnc_yuzde": -3.2,
    "destek": 29.97,
-   "destek_yuzde": -6.0,
+   "destek_yuzde": -6.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -2650,7 +2638,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 31.88,
+     "kapanis": 32.06,
      "seviye": 31.05,
      "cizgi_bas": "2026-10-12",
      "cizgi_bit": "2026-11-30",
@@ -2663,11 +2651,11 @@
   {
    "hisse": "AKBNK",
    "son_tarih": "2026-12-30",
-   "kapanis": 59.6,
+   "kapanis": 59.7,
    "direnc": 67.3,
-   "direnc_yuzde": 12.9,
+   "direnc_yuzde": 12.7,
    "destek": 55.09,
-   "destek_yuzde": -7.6,
+   "destek_yuzde": -7.7,
    "direncler": [
     {
      "ayar": "siki",
@@ -3187,7 +3175,7 @@
   {
    "hisse": "AGHOL",
    "son_tarih": "2026-12-30",
-   "kapanis": 23.76,
+   "kapanis": 23.78,
    "direnc": 23.58,
    "direnc_yuzde": -0.8,
    "destek": null,
@@ -3465,7 +3453,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 23.76,
+     "kapanis": 23.78,
      "seviye": 23.58,
      "cizgi_bas": "2026-10-12",
      "cizgi_bit": "2026-12-21",
@@ -3477,7 +3465,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 23.76,
+     "kapanis": 23.78,
      "seviye": 23.7,
      "cizgi_bas": "2026-11-09",
      "cizgi_bit": "2026-12-21",
@@ -3490,7 +3478,7 @@
   {
    "hisse": "AKCNS",
    "son_tarih": "2026-12-30",
-   "kapanis": 144.9,
+   "kapanis": 145.0,
    "direnc": 183.37,
    "direnc_yuzde": 26.5,
    "destek": null,
@@ -3712,9 +3700,9 @@
   {
    "hisse": "AKFYE",
    "son_tarih": "2026-12-30",
-   "kapanis": 2.66,
+   "kapanis": 2.65,
    "direnc": 2.55,
-   "direnc_yuzde": -4.1,
+   "direnc_yuzde": -3.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -3965,7 +3953,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 2.66,
+     "kapanis": 2.65,
      "seviye": 2.55,
      "cizgi_bas": "2026-11-09",
      "cizgi_bit": "2026-12-21",
@@ -3977,7 +3965,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 2.66,
+     "kapanis": 2.65,
      "seviye": 2.61,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -3990,9 +3978,9 @@
   {
    "hisse": "AKSA",
    "son_tarih": "2026-12-30",
-   "kapanis": 9.95,
+   "kapanis": 9.94,
    "direnc": 11.33,
-   "direnc_yuzde": 13.9,
+   "direnc_yuzde": 14.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -4212,11 +4200,11 @@
   {
    "hisse": "AKSEN",
    "son_tarih": "2026-12-30",
-   "kapanis": 63.8,
+   "kapanis": 63.55,
    "direnc": 63.14,
-   "direnc_yuzde": -1.0,
+   "direnc_yuzde": -0.6,
    "destek": 61.2,
-   "destek_yuzde": -4.1,
+   "destek_yuzde": -3.7,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -4560,7 +4548,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 63.8,
+     "kapanis": 63.55,
      "seviye": 63.14,
      "cizgi_bas": "2026-07-22",
      "cizgi_bit": "2026-12-18",
@@ -4573,11 +4561,11 @@
   {
    "hisse": "ALARK",
    "son_tarih": "2026-12-30",
-   "kapanis": 107.2,
+   "kapanis": 106.5,
    "direnc": 107.37,
-   "direnc_yuzde": 0.2,
+   "direnc_yuzde": 0.8,
    "destek": 105.23,
-   "destek_yuzde": -1.8,
+   "destek_yuzde": -1.2,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -4808,9 +4796,9 @@
   {
    "hisse": "ALBRK",
    "son_tarih": "2026-12-30",
-   "kapanis": 6.94,
+   "kapanis": 6.93,
    "direnc": 8.31,
-   "direnc_yuzde": 19.7,
+   "direnc_yuzde": 19.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5022,11 +5010,11 @@
   {
    "hisse": "ALTNY",
    "son_tarih": "2026-12-30",
-   "kapanis": 13.59,
+   "kapanis": 13.64,
    "direnc": 13.61,
-   "direnc_yuzde": 0.1,
+   "direnc_yuzde": -0.2,
    "destek": 10.31,
-   "destek_yuzde": -24.1,
+   "destek_yuzde": -24.4,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -5192,14 +5180,27 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-30",
+     "kapanis": 13.64,
+     "seviye": 13.61,
+     "cizgi_bas": "2026-08-24",
+     "cizgi_bit": "2026-09-10",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ANHYT",
    "son_tarih": "2026-12-30",
-   "kapanis": 83.5,
+   "kapanis": 83.65,
    "direnc": 87.96,
-   "direnc_yuzde": 5.3,
+   "direnc_yuzde": 5.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5455,9 +5456,9 @@
   {
    "hisse": "ANSGR",
    "son_tarih": "2026-12-30",
-   "kapanis": 22.96,
+   "kapanis": 23.04,
    "direnc": 27.17,
-   "direnc_yuzde": 18.3,
+   "direnc_yuzde": 17.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5796,9 +5797,9 @@
   {
    "hisse": "ARCLK",
    "son_tarih": "2026-12-30",
-   "kapanis": 57.85,
+   "kapanis": 57.55,
    "direnc": 57.29,
-   "direnc_yuzde": -1.0,
+   "direnc_yuzde": -0.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -5931,7 +5932,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 57.85,
+     "kapanis": 57.55,
      "seviye": 57.29,
      "cizgi_bas": "2026-10-21",
      "cizgi_bit": "2026-11-10",
@@ -5943,7 +5944,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 57.85,
+     "kapanis": 57.55,
      "seviye": 57.55,
      "cizgi_bas": "2026-09-09",
      "cizgi_bit": "2026-12-02",
@@ -5956,11 +5957,11 @@
   {
    "hisse": "ASTOR",
    "son_tarih": "2026-12-30",
-   "kapanis": 144.2,
+   "kapanis": 143.2,
    "direnc": 151.58,
-   "direnc_yuzde": 5.1,
+   "direnc_yuzde": 5.9,
    "destek": 116.98,
-   "destek_yuzde": -18.9,
+   "destek_yuzde": -18.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -6273,11 +6274,11 @@
   {
    "hisse": "AYGAZ",
    "son_tarih": "2026-12-30",
-   "kapanis": 258.5,
+   "kapanis": 259.0,
    "direnc": 267.46,
-   "direnc_yuzde": 3.5,
+   "direnc_yuzde": 3.3,
    "destek": 223.78,
-   "destek_yuzde": -13.4,
+   "destek_yuzde": -13.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -6650,9 +6651,9 @@
   {
    "hisse": "BINHO",
    "son_tarih": "2026-12-30",
-   "kapanis": 2.88,
+   "kapanis": 2.92,
    "direnc": 3.28,
-   "direnc_yuzde": 13.9,
+   "direnc_yuzde": 12.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -6833,11 +6834,11 @@
   {
    "hisse": "BRSAN",
    "son_tarih": "2026-12-30",
-   "kapanis": 723.0,
+   "kapanis": 719.5,
    "direnc": 698.87,
-   "direnc_yuzde": -3.3,
+   "direnc_yuzde": -2.9,
    "destek": 674.72,
-   "destek_yuzde": -6.7,
+   "destek_yuzde": -6.2,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -7106,7 +7107,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 723.0,
+     "kapanis": 719.5,
      "seviye": 698.87,
      "cizgi_bas": "2026-08-24",
      "cizgi_bit": "2026-12-18",
@@ -7118,7 +7119,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 723.0,
+     "kapanis": 719.5,
      "seviye": 701.06,
      "cizgi_bas": "2026-09-08",
      "cizgi_bit": "2026-12-18",
@@ -7131,9 +7132,9 @@
   {
    "hisse": "BRYAT",
    "son_tarih": "2026-12-30",
-   "kapanis": 1163.0,
+   "kapanis": 1158.0,
    "direnc": 1160.34,
-   "direnc_yuzde": -0.2,
+   "direnc_yuzde": 0.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -7285,29 +7286,16 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": [
-    {
-     "ayar": "ikisi",
-     "tur": "direnc",
-     "tarih": "2026-12-30",
-     "kapanis": 1163.0,
-     "seviye": 1160.34,
-     "cizgi_bas": "2026-10-05",
-     "cizgi_bit": "2026-11-05",
-     "onay": 1,
-     "gerekli": 2,
-     "canli": true
-    }
-   ]
+   "bekleyen": []
   },
   {
    "hisse": "BTCIM",
    "son_tarih": "2026-12-30",
-   "kapanis": 1.6,
+   "kapanis": 1.63,
    "direnc": 1.74,
-   "direnc_yuzde": 8.7,
+   "direnc_yuzde": 6.7,
    "destek": 1.45,
-   "destek_yuzde": -9.4,
+   "destek_yuzde": -11.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -7715,11 +7703,11 @@
   {
    "hisse": "CCOLA",
    "son_tarih": "2026-12-30",
-   "kapanis": 79.1,
+   "kapanis": 78.55,
    "direnc": 79.25,
-   "direnc_yuzde": 0.2,
+   "direnc_yuzde": 0.9,
    "destek": 75.8,
-   "destek_yuzde": -4.2,
+   "destek_yuzde": -3.5,
    "direncler": [
     {
      "ayar": "siki",
@@ -8122,9 +8110,9 @@
   {
    "hisse": "CIMSA",
    "son_tarih": "2026-12-30",
-   "kapanis": 39.02,
+   "kapanis": 39.24,
    "direnc": 40.25,
-   "direnc_yuzde": 3.2,
+   "direnc_yuzde": 2.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -8457,11 +8445,11 @@
   {
    "hisse": "CVKMD",
    "son_tarih": "2026-12-30",
-   "kapanis": 10.9,
+   "kapanis": 10.96,
    "direnc": 11.08,
-   "direnc_yuzde": 1.7,
+   "direnc_yuzde": 1.1,
    "destek": 8.98,
-   "destek_yuzde": -17.6,
+   "destek_yuzde": -18.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -8888,11 +8876,11 @@
   {
    "hisse": "CWENE",
    "son_tarih": "2026-12-30",
-   "kapanis": 15.79,
+   "kapanis": 15.89,
    "direnc": 17.18,
-   "direnc_yuzde": 8.8,
+   "direnc_yuzde": 8.1,
    "destek": 13.93,
-   "destek_yuzde": -11.8,
+   "destek_yuzde": -12.3,
    "direncler": [
     {
      "ayar": "siki",
@@ -9193,9 +9181,9 @@
   {
    "hisse": "DOAS",
    "son_tarih": "2026-12-30",
-   "kapanis": 99.15,
+   "kapanis": 98.85,
    "direnc": 100.63,
-   "direnc_yuzde": 1.5,
+   "direnc_yuzde": 1.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9381,9 +9369,9 @@
   {
    "hisse": "DOHOL",
    "son_tarih": "2026-12-30",
-   "kapanis": 19.21,
+   "kapanis": 19.19,
    "direnc": 20.28,
-   "direnc_yuzde": 5.6,
+   "direnc_yuzde": 5.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9711,9 +9699,9 @@
   {
    "hisse": "ECILC",
    "son_tarih": "2026-12-30",
-   "kapanis": 45.64,
+   "kapanis": 45.46,
    "direnc": 57.05,
-   "direnc_yuzde": 25.0,
+   "direnc_yuzde": 25.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -9982,9 +9970,9 @@
   {
    "hisse": "ECZYT",
    "son_tarih": "2026-12-30",
-   "kapanis": 141.3,
+   "kapanis": 140.9,
    "direnc": 146.77,
-   "direnc_yuzde": 3.9,
+   "direnc_yuzde": 4.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -10165,11 +10153,11 @@
   {
    "hisse": "EGEEN",
    "son_tarih": "2026-12-30",
-   "kapanis": 4092.5,
+   "kapanis": 4050.0,
    "direnc": 3792.22,
-   "direnc_yuzde": -7.3,
+   "direnc_yuzde": -6.4,
    "destek": 3761.65,
-   "destek_yuzde": -8.1,
+   "destek_yuzde": -7.1,
    "direncler": [
     {
      "ayar": "siki",
@@ -10317,7 +10305,7 @@
      "ayar": "siki",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 4092.5,
+     "kapanis": 4050.0,
      "seviye": 3869.51,
      "cizgi_bas": "2026-09-15",
      "cizgi_bit": "2026-11-11",
@@ -10329,7 +10317,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 4092.5,
+     "kapanis": 4050.0,
      "seviye": 3826.38,
      "cizgi_bas": "2026-09-15",
      "cizgi_bit": "2026-12-01",
@@ -10341,7 +10329,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 4092.5,
+     "kapanis": 4050.0,
      "seviye": 3792.22,
      "cizgi_bas": "2026-11-11",
      "cizgi_bit": "2026-12-01",
@@ -10354,9 +10342,9 @@
   {
    "hisse": "EGGUB",
    "son_tarih": "2026-12-30",
-   "kapanis": 73.35,
+   "kapanis": 73.0,
    "direnc": 83.95,
-   "direnc_yuzde": 14.5,
+   "direnc_yuzde": 15.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -10634,9 +10622,9 @@
   {
    "hisse": "EKGYO",
    "son_tarih": "2026-12-30",
-   "kapanis": 15.96,
+   "kapanis": 15.98,
    "direnc": 16.72,
-   "direnc_yuzde": 4.8,
+   "direnc_yuzde": 4.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -11025,11 +11013,11 @@
   {
    "hisse": "ENJSA",
    "son_tarih": "2026-12-30",
-   "kapanis": 113.1,
+   "kapanis": 112.8,
    "direnc": 105.41,
-   "direnc_yuzde": -6.8,
+   "direnc_yuzde": -6.6,
    "destek": 101.07,
-   "destek_yuzde": -10.6,
+   "destek_yuzde": -10.4,
    "direncler": [
     {
      "ayar": "siki",
@@ -11368,7 +11356,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 113.1,
+     "kapanis": 112.8,
      "seviye": 105.41,
      "cizgi_bas": "2026-12-03",
      "cizgi_bit": "2026-12-21",
@@ -11381,11 +11369,11 @@
   {
    "hisse": "ENTRA",
    "son_tarih": "2026-12-30",
-   "kapanis": 4.59,
+   "kapanis": 4.58,
    "direnc": 4.61,
-   "direnc_yuzde": 0.4,
+   "direnc_yuzde": 0.7,
    "destek": 4.63,
-   "destek_yuzde": 0.9,
+   "destek_yuzde": 1.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -11667,7 +11655,7 @@
      "ayar": "ikisi",
      "tur": "destek",
      "tarih": "2026-12-30",
-     "kapanis": 4.59,
+     "kapanis": 4.58,
      "seviye": 4.63,
      "cizgi_bas": "2026-12-04",
      "cizgi_bit": "2026-12-22",
@@ -11680,9 +11668,9 @@
   {
    "hisse": "EUREN",
    "son_tarih": "2026-12-30",
-   "kapanis": 2.1,
+   "kapanis": 2.12,
    "direnc": 2.22,
-   "direnc_yuzde": 5.7,
+   "direnc_yuzde": 4.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -12447,9 +12435,9 @@
   {
    "hisse": "GRSEL",
    "son_tarih": "2026-12-30",
-   "kapanis": 244.7,
+   "kapanis": 245.0,
    "direnc": 261.52,
-   "direnc_yuzde": 6.9,
+   "direnc_yuzde": 6.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -12698,11 +12686,11 @@
   {
    "hisse": "GUBRF",
    "son_tarih": "2026-12-30",
-   "kapanis": 274.5,
+   "kapanis": 273.75,
    "direnc": 256.7,
-   "direnc_yuzde": -6.5,
+   "direnc_yuzde": -6.2,
    "destek": 255.05,
-   "destek_yuzde": -7.1,
+   "destek_yuzde": -6.8,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -12979,7 +12967,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 274.5,
+     "kapanis": 273.75,
      "seviye": 256.7,
      "cizgi_bas": "2026-09-10",
      "cizgi_bit": "2026-12-21",
@@ -12991,7 +12979,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 274.5,
+     "kapanis": 273.75,
      "seviye": 262.71,
      "cizgi_bas": "2026-12-02",
      "cizgi_bit": "2026-12-21",
@@ -13004,9 +12992,9 @@
   {
    "hisse": "GWIND",
    "son_tarih": "2026-12-30",
-   "kapanis": 16.93,
+   "kapanis": 16.85,
    "direnc": 17.23,
-   "direnc_yuzde": 1.8,
+   "direnc_yuzde": 2.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -13203,11 +13191,11 @@
   {
    "hisse": "HALKB",
    "son_tarih": "2026-12-30",
-   "kapanis": 41.14,
+   "kapanis": 41.0,
    "direnc": 40.05,
-   "direnc_yuzde": -2.6,
+   "direnc_yuzde": -2.3,
    "destek": 34.84,
-   "destek_yuzde": -15.3,
+   "destek_yuzde": -15.0,
    "direncler": [
     {
      "ayar": "siki",
@@ -13552,7 +13540,7 @@
      "ayar": "siki",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 41.14,
+     "kapanis": 41.0,
      "seviye": 40.05,
      "cizgi_bas": "2026-09-17",
      "cizgi_bit": "2026-11-12",
@@ -13565,9 +13553,9 @@
   {
    "hisse": "HEKTS",
    "son_tarih": "2026-12-30",
-   "kapanis": 1.54,
+   "kapanis": 1.53,
    "direnc": 1.85,
-   "direnc_yuzde": 20.1,
+   "direnc_yuzde": 20.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -13697,9 +13685,9 @@
   {
    "hisse": "ISCTR",
    "son_tarih": "2026-12-30",
-   "kapanis": 13.78,
+   "kapanis": 13.83,
    "direnc": 14.18,
-   "direnc_yuzde": 2.9,
+   "direnc_yuzde": 2.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -13952,9 +13940,9 @@
   {
    "hisse": "ISDMR",
    "son_tarih": "2026-12-30",
-   "kapanis": 52.25,
+   "kapanis": 52.2,
    "direnc": 51.55,
-   "direnc_yuzde": -1.3,
+   "direnc_yuzde": -1.2,
    "destek": 47.94,
    "destek_yuzde": -8.2,
    "direncler": [
@@ -14264,7 +14252,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 52.25,
+     "kapanis": 52.2,
      "seviye": 51.55,
      "cizgi_bas": "2026-10-09",
      "cizgi_bit": "2026-12-18",
@@ -14277,7 +14265,7 @@
   {
    "hisse": "ISMEN",
    "son_tarih": "2026-12-30",
-   "kapanis": 26.86,
+   "kapanis": 26.88,
    "direnc": 25.77,
    "direnc_yuzde": -4.1,
    "destek": 25.61,
@@ -14552,7 +14540,19 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 26.86,
+     "kapanis": 26.88,
+     "seviye": 26.87,
+     "cizgi_bas": "2026-10-12",
+     "cizgi_bit": "2026-11-10",
+     "onay": 2,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-30",
+     "kapanis": 26.88,
      "seviye": 25.77,
      "cizgi_bas": "2026-09-09",
      "cizgi_bit": "2026-12-23",
@@ -14564,7 +14564,7 @@
      "ayar": "siki",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 26.86,
+     "kapanis": 26.88,
      "seviye": 25.98,
      "cizgi_bas": "2026-11-10",
      "cizgi_bit": "2026-12-23",
@@ -14576,7 +14576,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 26.86,
+     "kapanis": 26.88,
      "seviye": 26.05,
      "cizgi_bas": "2026-11-16",
      "cizgi_bit": "2026-12-23",
@@ -14896,11 +14896,11 @@
   {
    "hisse": "KATMR",
    "son_tarih": "2026-12-30",
-   "kapanis": 1.11,
+   "kapanis": 1.12,
    "direnc": 1.23,
-   "direnc_yuzde": 10.8,
+   "direnc_yuzde": 9.8,
    "destek": 1.04,
-   "destek_yuzde": -6.3,
+   "destek_yuzde": -7.1,
    "direncler": [
     {
      "ayar": "siki",
@@ -15096,11 +15096,11 @@
   {
    "hisse": "KCAER",
    "son_tarih": "2026-12-30",
-   "kapanis": 10.39,
+   "kapanis": 10.38,
    "direnc": 10.49,
-   "direnc_yuzde": 1.0,
+   "direnc_yuzde": 1.1,
    "destek": 8.75,
-   "destek_yuzde": -15.8,
+   "destek_yuzde": -15.7,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -15273,11 +15273,11 @@
   {
    "hisse": "KCHOL",
    "son_tarih": "2026-12-30",
-   "kapanis": 184.9,
+   "kapanis": 184.4,
    "direnc": 178.07,
-   "direnc_yuzde": -3.7,
+   "direnc_yuzde": -3.4,
    "destek": 179.01,
-   "destek_yuzde": -3.2,
+   "destek_yuzde": -2.9,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -15572,7 +15572,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 184.9,
+     "kapanis": 184.4,
      "seviye": 178.07,
      "cizgi_bas": "2026-11-10",
      "cizgi_bit": "2026-12-21",
@@ -15584,7 +15584,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 184.9,
+     "kapanis": 184.4,
      "seviye": 179.79,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -16090,9 +16090,9 @@
   {
    "hisse": "LMKDC",
    "son_tarih": "2026-12-30",
-   "kapanis": 18.8,
+   "kapanis": 18.85,
    "direnc": 20.47,
-   "direnc_yuzde": 8.9,
+   "direnc_yuzde": 8.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -16300,9 +16300,9 @@
   {
    "hisse": "MAVI",
    "son_tarih": "2026-12-30",
-   "kapanis": 26.16,
+   "kapanis": 26.1,
    "direnc": 25.3,
-   "direnc_yuzde": -3.3,
+   "direnc_yuzde": -3.1,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -16501,7 +16501,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 26.16,
+     "kapanis": 26.1,
      "seviye": 25.3,
      "cizgi_bas": "2026-11-18",
      "cizgi_bit": "2026-12-02",
@@ -16514,9 +16514,9 @@
   {
    "hisse": "MGROS",
    "son_tarih": "2026-12-30",
-   "kapanis": 417.25,
+   "kapanis": 415.0,
    "direnc": 405.96,
-   "direnc_yuzde": -2.7,
+   "direnc_yuzde": -2.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -16891,7 +16891,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 417.25,
+     "kapanis": 415.0,
      "seviye": 414.97,
      "cizgi_bas": "2026-08-10",
      "cizgi_bit": "2026-11-10",
@@ -16903,7 +16903,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 417.25,
+     "kapanis": 415.0,
      "seviye": 405.96,
      "cizgi_bas": "2026-11-10",
      "cizgi_bit": "2026-12-21",
@@ -16916,11 +16916,11 @@
   {
    "hisse": "MPARK",
    "son_tarih": "2026-12-30",
-   "kapanis": 463.75,
+   "kapanis": 463.25,
    "direnc": 450.59,
-   "direnc_yuzde": -2.8,
+   "direnc_yuzde": -2.7,
    "destek": 446.76,
-   "destek_yuzde": -3.7,
+   "destek_yuzde": -3.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -17246,7 +17246,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 463.75,
+     "kapanis": 463.25,
      "seviye": 450.59,
      "cizgi_bas": "2026-11-16",
      "cizgi_bit": "2026-12-15",
@@ -17259,11 +17259,11 @@
   {
    "hisse": "OBAMS",
    "son_tarih": "2026-12-30",
-   "kapanis": 3.22,
+   "kapanis": 3.23,
    "direnc": 3.13,
-   "direnc_yuzde": -2.8,
+   "direnc_yuzde": -3.1,
    "destek": 2.88,
-   "destek_yuzde": -10.6,
+   "destek_yuzde": -10.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -17375,7 +17375,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 3.22,
+     "kapanis": 3.23,
      "seviye": 3.13,
      "cizgi_bas": "2026-10-30",
      "cizgi_bit": "2026-11-17",
@@ -17628,9 +17628,9 @@
   {
    "hisse": "OTKAR",
    "son_tarih": "2026-12-30",
-   "kapanis": 290.25,
+   "kapanis": 289.5,
    "direnc": 299.21,
-   "direnc_yuzde": 3.1,
+   "direnc_yuzde": 3.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -17866,9 +17866,9 @@
   {
    "hisse": "OYAKC",
    "son_tarih": "2026-12-30",
-   "kapanis": 16.93,
+   "kapanis": 16.96,
    "direnc": 17.91,
-   "direnc_yuzde": 5.8,
+   "direnc_yuzde": 5.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -18217,9 +18217,9 @@
   {
    "hisse": "PETKM",
    "son_tarih": "2026-12-30",
-   "kapanis": 15.32,
+   "kapanis": 15.28,
    "direnc": 14.58,
-   "direnc_yuzde": -4.8,
+   "direnc_yuzde": -4.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -18534,7 +18534,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 15.32,
+     "kapanis": 15.28,
      "seviye": 14.76,
      "cizgi_bas": "2026-12-02",
      "cizgi_bit": "2026-12-21",
@@ -18546,7 +18546,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 15.32,
+     "kapanis": 15.28,
      "seviye": 14.58,
      "cizgi_bas": "2026-11-04",
      "cizgi_bit": "2026-12-21",
@@ -18559,11 +18559,11 @@
   {
    "hisse": "PGSUS",
    "son_tarih": "2026-12-30",
-   "kapanis": 169.6,
+   "kapanis": 169.0,
    "direnc": 171.39,
-   "direnc_yuzde": 1.1,
+   "direnc_yuzde": 1.4,
    "destek": 165.73,
-   "destek_yuzde": -2.3,
+   "destek_yuzde": -1.9,
    "direncler": [
     {
      "ayar": "siki",
@@ -18765,11 +18765,11 @@
   {
    "hisse": "RGYAS",
    "son_tarih": "2026-12-30",
-   "kapanis": 155.0,
+   "kapanis": 154.8,
    "direnc": 150.94,
-   "direnc_yuzde": -2.6,
+   "direnc_yuzde": -2.5,
    "destek": 149.98,
-   "destek_yuzde": -3.2,
+   "destek_yuzde": -3.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -19057,7 +19057,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 155.0,
+     "kapanis": 154.8,
      "seviye": 150.94,
      "cizgi_bas": "2026-11-17",
      "cizgi_bit": "2026-12-21",
@@ -19070,11 +19070,11 @@
   {
    "hisse": "RYSAS",
    "son_tarih": "2026-12-30",
-   "kapanis": 22.84,
+   "kapanis": 22.78,
    "direnc": 22.96,
-   "direnc_yuzde": 0.5,
+   "direnc_yuzde": 0.8,
    "destek": 22.01,
-   "destek_yuzde": -3.6,
+   "destek_yuzde": -3.4,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -19283,9 +19283,9 @@
   {
    "hisse": "SAHOL",
    "son_tarih": "2026-12-30",
-   "kapanis": 76.6,
+   "kapanis": 76.4,
    "direnc": 73.53,
-   "direnc_yuzde": -4.0,
+   "direnc_yuzde": -3.8,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -19572,7 +19572,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 76.6,
+     "kapanis": 76.4,
      "seviye": 74.51,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -19584,7 +19584,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 76.6,
+     "kapanis": 76.4,
      "seviye": 73.53,
      "cizgi_bas": "2026-11-10",
      "cizgi_bit": "2026-12-21",
@@ -19857,9 +19857,9 @@
   {
    "hisse": "SISE",
    "son_tarih": "2026-12-30",
-   "kapanis": 32.2,
+   "kapanis": 32.42,
    "direnc": 31.35,
-   "direnc_yuzde": -2.6,
+   "direnc_yuzde": -3.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -20152,7 +20152,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 32.2,
+     "kapanis": 32.42,
      "seviye": 31.35,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -20401,9 +20401,9 @@
   {
    "hisse": "SOKM",
    "son_tarih": "2026-12-30",
-   "kapanis": 36.98,
+   "kapanis": 36.94,
    "direnc": 55.84,
-   "direnc_yuzde": 51.0,
+   "direnc_yuzde": 51.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -20709,9 +20709,9 @@
   {
    "hisse": "TABGD",
    "son_tarih": "2026-12-30",
-   "kapanis": 176.0,
+   "kapanis": 175.7,
    "direnc": 168.12,
-   "direnc_yuzde": -4.5,
+   "direnc_yuzde": -4.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -20881,7 +20881,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 176.0,
+     "kapanis": 175.7,
      "seviye": 168.12,
      "cizgi_bas": "2026-10-09",
      "cizgi_bit": "2026-11-09",
@@ -20894,11 +20894,11 @@
   {
    "hisse": "TAVHL",
    "son_tarih": "2026-12-30",
-   "kapanis": 284.0,
+   "kapanis": 282.75,
    "direnc": 281.52,
-   "direnc_yuzde": -0.9,
+   "direnc_yuzde": -0.4,
    "destek": 252.14,
-   "destek_yuzde": -11.2,
+   "destek_yuzde": -10.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -21281,7 +21281,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 284.0,
+     "kapanis": 282.75,
      "seviye": 281.52,
      "cizgi_bas": "2026-12-03",
      "cizgi_bit": "2026-12-21",
@@ -21294,9 +21294,9 @@
   {
    "hisse": "TCELL",
    "son_tarih": "2026-12-30",
-   "kapanis": 83.6,
+   "kapanis": 83.2,
    "direnc": 79.93,
-   "direnc_yuzde": -4.4,
+   "direnc_yuzde": -3.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -21519,7 +21519,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 83.6,
+     "kapanis": 83.2,
      "seviye": 79.93,
      "cizgi_bas": "2026-11-18",
      "cizgi_bit": "2026-12-21",
@@ -21531,7 +21531,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 83.6,
+     "kapanis": 83.2,
      "seviye": 80.78,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -21544,11 +21544,11 @@
   {
    "hisse": "TCKRC",
    "son_tarih": "2026-12-30",
-   "kapanis": 113.3,
+   "kapanis": 113.2,
    "direnc": 106.5,
-   "direnc_yuzde": -6.0,
+   "direnc_yuzde": -5.9,
    "destek": 102.54,
-   "destek_yuzde": -9.5,
+   "destek_yuzde": -9.4,
    "direncler": [
     {
      "ayar": "siki",
@@ -21760,7 +21760,7 @@
      "ayar": "siki",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 113.3,
+     "kapanis": 113.2,
      "seviye": 106.5,
      "cizgi_bas": "2026-11-13",
      "cizgi_bit": "2026-11-27",
@@ -21772,7 +21772,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 113.3,
+     "kapanis": 113.2,
      "seviye": 111.38,
      "cizgi_bas": "2026-11-13",
      "cizgi_bit": "2026-12-04",
@@ -21784,7 +21784,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 113.3,
+     "kapanis": 113.2,
      "seviye": 109.36,
      "cizgi_bas": "2026-12-04",
      "cizgi_bit": "2026-12-21",
@@ -21797,11 +21797,11 @@
   {
    "hisse": "TKFEN",
    "son_tarih": "2026-12-30",
-   "kapanis": 173.9,
+   "kapanis": 173.5,
    "direnc": 178.36,
-   "direnc_yuzde": 2.6,
+   "direnc_yuzde": 2.8,
    "destek": 170.8,
-   "destek_yuzde": -1.8,
+   "destek_yuzde": -1.6,
    "direncler": [
     {
      "ayar": "siki",
@@ -22347,11 +22347,11 @@
   {
    "hisse": "TRALT",
    "son_tarih": "2026-12-30",
-   "kapanis": 33.24,
+   "kapanis": 33.22,
    "direnc": 33.88,
-   "direnc_yuzde": 1.9,
+   "direnc_yuzde": 2.0,
    "destek": 32.55,
-   "destek_yuzde": -2.1,
+   "destek_yuzde": -2.0,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -22730,11 +22730,11 @@
   {
    "hisse": "TRENJ",
    "son_tarih": "2026-12-30",
-   "kapanis": 70.35,
+   "kapanis": 70.2,
    "direnc": 111.96,
-   "direnc_yuzde": 59.1,
+   "direnc_yuzde": 59.5,
    "destek": 66.6,
-   "destek_yuzde": -5.3,
+   "destek_yuzde": -5.1,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -23028,11 +23028,11 @@
   {
    "hisse": "TRGYO",
    "son_tarih": "2026-12-30",
-   "kapanis": 85.5,
+   "kapanis": 85.4,
    "direnc": 82.65,
-   "direnc_yuzde": -3.3,
+   "direnc_yuzde": -3.2,
    "destek": 78.34,
-   "destek_yuzde": -8.4,
+   "destek_yuzde": -8.3,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -23400,7 +23400,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 85.5,
+     "kapanis": 85.4,
      "seviye": 82.65,
      "cizgi_bas": "2026-11-10",
      "cizgi_bit": "2026-12-21",
@@ -23413,11 +23413,11 @@
   {
    "hisse": "TRMET",
    "son_tarih": "2026-12-30",
-   "kapanis": 104.0,
+   "kapanis": 103.5,
    "direnc": 103.88,
-   "direnc_yuzde": -0.1,
+   "direnc_yuzde": 0.4,
    "destek": 96.73,
-   "destek_yuzde": -7.0,
+   "destek_yuzde": -6.5,
    "direncler": [
     {
      "ayar": "siki",
@@ -23712,20 +23712,7 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": [
-    {
-     "ayar": "ikisi",
-     "tur": "direnc",
-     "tarih": "2026-12-30",
-     "kapanis": 104.0,
-     "seviye": 103.88,
-     "cizgi_bas": "2026-11-17",
-     "cizgi_bit": "2026-12-10",
-     "onay": 2,
-     "gerekli": 2,
-     "canli": true
-    }
-   ]
+   "bekleyen": []
   },
   {
    "hisse": "TSKB",
@@ -23933,9 +23920,9 @@
   {
    "hisse": "TTKOM",
    "son_tarih": "2026-12-30",
-   "kapanis": 42.16,
+   "kapanis": 42.06,
    "direnc": 40.13,
-   "direnc_yuzde": -4.8,
+   "direnc_yuzde": -4.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -24200,7 +24187,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 42.16,
+     "kapanis": 42.06,
      "seviye": 40.13,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-21",
@@ -24213,9 +24200,9 @@
   {
    "hisse": "TTRAK",
    "son_tarih": "2026-12-30",
-   "kapanis": 346.5,
+   "kapanis": 345.75,
    "direnc": 361.46,
-   "direnc_yuzde": 4.3,
+   "direnc_yuzde": 4.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -24405,9 +24392,9 @@
   {
    "hisse": "TUKAS",
    "son_tarih": "2026-12-30",
-   "kapanis": 1.76,
+   "kapanis": 1.77,
    "direnc": 2.11,
-   "direnc_yuzde": 19.9,
+   "direnc_yuzde": 19.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -24880,9 +24867,9 @@
   {
    "hisse": "ULKER",
    "son_tarih": "2026-12-30",
-   "kapanis": 63.65,
+   "kapanis": 63.45,
    "direnc": 70.4,
-   "direnc_yuzde": 10.6,
+   "direnc_yuzde": 11.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -25017,11 +25004,11 @@
   {
    "hisse": "VAKBN",
    "son_tarih": "2026-12-30",
-   "kapanis": 27.6,
+   "kapanis": 27.5,
    "direnc": 31.68,
-   "direnc_yuzde": 14.8,
+   "direnc_yuzde": 15.2,
    "destek": 25.43,
-   "destek_yuzde": -7.9,
+   "destek_yuzde": -7.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -25245,9 +25232,9 @@
   {
    "hisse": "VESTL",
    "son_tarih": "2026-12-30",
-   "kapanis": 11.82,
+   "kapanis": 11.78,
    "direnc": 11.86,
-   "direnc_yuzde": 0.3,
+   "direnc_yuzde": 0.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -25415,7 +25402,7 @@
   {
    "hisse": "YKBNK",
    "son_tarih": "2026-12-30",
-   "kapanis": 34.54,
+   "kapanis": 34.52,
    "direnc": 37.54,
    "direnc_yuzde": 8.7,
    "destek": 29.94,
@@ -26319,9 +26306,9 @@
   {
    "hisse": "AAGYO",
    "son_tarih": "2026-12-30",
-   "kapanis": 7.73,
+   "kapanis": 7.76,
    "direnc": 8.28,
-   "direnc_yuzde": 7.1,
+   "direnc_yuzde": 6.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -26436,11 +26423,11 @@
   {
    "hisse": "ACSEL",
    "son_tarih": "2026-12-30",
-   "kapanis": 78.8,
+   "kapanis": 78.75,
    "direnc": 82.23,
    "direnc_yuzde": 4.4,
    "destek": 74.08,
-   "destek_yuzde": -6.0,
+   "destek_yuzde": -5.9,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -26739,9 +26726,9 @@
   {
    "hisse": "ADEL",
    "son_tarih": "2026-12-30",
-   "kapanis": 18.73,
+   "kapanis": 18.55,
    "direnc": 20.89,
-   "direnc_yuzde": 11.5,
+   "direnc_yuzde": 12.6,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -27012,9 +26999,9 @@
   {
    "hisse": "ADESE",
    "son_tarih": "2026-12-30",
-   "kapanis": 0.43,
+   "kapanis": 0.42,
    "direnc": 0.42,
-   "direnc_yuzde": -2.3,
+   "direnc_yuzde": 0.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -27233,7 +27220,7 @@
      "ayar": "siki",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 0.43,
+     "kapanis": 0.42,
      "seviye": 0.42,
      "cizgi_bas": "2026-09-09",
      "cizgi_bit": "2026-11-10",
@@ -27245,7 +27232,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 0.43,
+     "kapanis": 0.42,
      "seviye": 0.42,
      "cizgi_bas": "2026-09-09",
      "cizgi_bit": "2026-11-17",
@@ -27258,11 +27245,11 @@
   {
    "hisse": "ADGYO",
    "son_tarih": "2026-12-30",
-   "kapanis": 48.38,
+   "kapanis": 49.32,
    "direnc": 49.56,
-   "direnc_yuzde": 2.4,
+   "direnc_yuzde": 0.5,
    "destek": 41.13,
-   "destek_yuzde": -15.0,
+   "destek_yuzde": -16.6,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -27530,9 +27517,9 @@
   {
    "hisse": "AFYON",
    "son_tarih": "2026-12-30",
-   "kapanis": 10.03,
+   "kapanis": 10.05,
    "direnc": 11.06,
-   "direnc_yuzde": 10.3,
+   "direnc_yuzde": 10.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -27722,11 +27709,11 @@
   {
    "hisse": "AGESA",
    "son_tarih": "2026-12-30",
-   "kapanis": 219.2,
+   "kapanis": 218.9,
    "direnc": null,
    "direnc_yuzde": null,
    "destek": 195.8,
-   "destek_yuzde": -10.7,
+   "destek_yuzde": -10.6,
    "direncler": [],
    "destekler": [
     {
@@ -28222,9 +28209,9 @@
   {
    "hisse": "AGYO",
    "son_tarih": "2026-12-30",
-   "kapanis": 5.66,
+   "kapanis": 5.67,
    "direnc": 5.72,
-   "direnc_yuzde": 1.1,
+   "direnc_yuzde": 0.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -28421,9 +28408,9 @@
   {
    "hisse": "AHSGY",
    "son_tarih": "2026-12-30",
-   "kapanis": 8.0,
+   "kapanis": 8.11,
    "direnc": 7.5,
-   "direnc_yuzde": -6.2,
+   "direnc_yuzde": -7.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -28697,7 +28684,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 8.0,
+     "kapanis": 8.11,
      "seviye": 7.5,
      "cizgi_bas": "2026-12-02",
      "cizgi_bit": "2026-12-16",
@@ -28972,9 +28959,9 @@
   {
    "hisse": "AKFGY",
    "son_tarih": "2026-12-30",
-   "kapanis": 1.78,
+   "kapanis": 1.79,
    "direnc": 1.76,
-   "direnc_yuzde": -1.1,
+   "direnc_yuzde": -1.7,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -29175,7 +29162,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 1.78,
+     "kapanis": 1.79,
      "seviye": 1.76,
      "cizgi_bas": "2026-11-19",
      "cizgi_bit": "2026-12-24",
@@ -29188,11 +29175,11 @@
   {
    "hisse": "AKFIS",
    "son_tarih": "2026-12-30",
-   "kapanis": 14.25,
+   "kapanis": 14.15,
    "direnc": 17.15,
-   "direnc_yuzde": 20.4,
+   "direnc_yuzde": 21.2,
    "destek": 13.46,
-   "destek_yuzde": -5.5,
+   "destek_yuzde": -4.9,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -29692,11 +29679,11 @@
   {
    "hisse": "AKHAN",
    "son_tarih": "2026-12-30",
-   "kapanis": 25.8,
+   "kapanis": 25.84,
    "direnc": 26.53,
-   "direnc_yuzde": 2.8,
+   "direnc_yuzde": 2.7,
    "destek": 24.57,
-   "destek_yuzde": -4.8,
+   "destek_yuzde": -4.9,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -29947,9 +29934,9 @@
   {
    "hisse": "AKMGY",
    "son_tarih": "2026-12-30",
-   "kapanis": 182.7,
+   "kapanis": 182.5,
    "direnc": 194.01,
-   "direnc_yuzde": 6.2,
+   "direnc_yuzde": 6.3,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -30528,11 +30515,11 @@
   {
    "hisse": "AKSUE",
    "son_tarih": "2026-12-30",
-   "kapanis": 13.75,
+   "kapanis": 13.74,
    "direnc": 14.78,
-   "direnc_yuzde": 7.5,
+   "direnc_yuzde": 7.6,
    "destek": 11.95,
-   "destek_yuzde": -13.1,
+   "destek_yuzde": -13.0,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -30723,11 +30710,11 @@
   {
    "hisse": "AKYHO",
    "son_tarih": "2026-12-30",
-   "kapanis": 1.37,
+   "kapanis": 1.39,
    "direnc": 1.52,
-   "direnc_yuzde": 10.9,
+   "direnc_yuzde": 9.4,
    "destek": 1.29,
-   "destek_yuzde": -5.8,
+   "destek_yuzde": -7.2,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -30879,11 +30866,11 @@
   {
    "hisse": "ALBTN",
    "son_tarih": "2026-12-30",
-   "kapanis": 18.94,
+   "kapanis": 19.13,
    "direnc": 18.74,
-   "direnc_yuzde": -1.1,
+   "direnc_yuzde": -2.0,
    "destek": 18.03,
-   "destek_yuzde": -4.8,
+   "destek_yuzde": -5.8,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -31061,9 +31048,21 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 18.94,
+     "kapanis": 19.13,
      "seviye": 18.74,
      "cizgi_bas": "2026-09-08",
+     "cizgi_bit": "2026-12-22",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    },
+    {
+     "ayar": "esnek",
+     "tur": "direnc",
+     "tarih": "2026-12-30",
+     "kapanis": 19.13,
+     "seviye": 18.99,
+     "cizgi_bas": "2026-11-09",
      "cizgi_bit": "2026-12-22",
      "onay": 1,
      "gerekli": 2,
@@ -31074,11 +31073,11 @@
   {
    "hisse": "ALCAR",
    "son_tarih": "2026-12-30",
-   "kapanis": 695.5,
+   "kapanis": 690.5,
    "direnc": 698.02,
-   "direnc_yuzde": 0.4,
+   "direnc_yuzde": 1.1,
    "destek": 560.93,
-   "destek_yuzde": -19.3,
+   "destek_yuzde": -18.8,
    "direncler": [
     {
      "ayar": "siki",
@@ -31307,9 +31306,9 @@
   {
    "hisse": "ALCTL",
    "son_tarih": "2026-12-30",
-   "kapanis": 62.7,
+   "kapanis": 63.95,
    "direnc": 57.9,
-   "direnc_yuzde": -7.7,
+   "direnc_yuzde": -9.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -31470,7 +31469,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 62.7,
+     "kapanis": 63.95,
      "seviye": 60.28,
      "cizgi_bas": "2026-10-05",
      "cizgi_bit": "2026-11-30",
@@ -31482,7 +31481,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 62.7,
+     "kapanis": 63.95,
      "seviye": 60.81,
      "cizgi_bas": "2026-11-16",
      "cizgi_bit": "2026-11-30",
@@ -31494,7 +31493,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 62.7,
+     "kapanis": 63.95,
      "seviye": 57.9,
      "cizgi_bas": "2026-11-30",
      "cizgi_bit": "2026-12-18",
@@ -31725,9 +31724,9 @@
   {
    "hisse": "ALGYO",
    "son_tarih": "2026-12-30",
-   "kapanis": 2.37,
+   "kapanis": 2.38,
    "direnc": 2.26,
-   "direnc_yuzde": -4.6,
+   "direnc_yuzde": -5.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -31972,7 +31971,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 2.37,
+     "kapanis": 2.38,
      "seviye": 2.29,
      "cizgi_bas": "2026-11-09",
      "cizgi_bit": "2026-11-24",
@@ -31984,7 +31983,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 2.37,
+     "kapanis": 2.38,
      "seviye": 2.26,
      "cizgi_bas": "2026-06-03",
      "cizgi_bit": "2026-12-14",
@@ -31996,7 +31995,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 2.37,
+     "kapanis": 2.38,
      "seviye": 2.33,
      "cizgi_bas": "2026-11-24",
      "cizgi_bit": "2026-12-14",
@@ -32177,11 +32176,11 @@
   {
    "hisse": "ALKIM",
    "son_tarih": "2026-12-30",
-   "kapanis": 10.02,
+   "kapanis": 10.0,
    "direnc": 9.99,
-   "direnc_yuzde": -0.3,
+   "direnc_yuzde": -0.1,
    "destek": 9.86,
-   "destek_yuzde": -1.6,
+   "destek_yuzde": -1.4,
    "direncler": [
     {
      "ayar": "siki",
@@ -32362,7 +32361,7 @@
      "ayar": "esnek",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 10.02,
+     "kapanis": 10.0,
      "seviye": 9.99,
      "cizgi_bas": "2026-12-01",
      "cizgi_bit": "2026-12-15",
@@ -32607,11 +32606,11 @@
   {
    "hisse": "ALTNY",
    "son_tarih": "2026-12-30",
-   "kapanis": 13.59,
+   "kapanis": 13.72,
    "direnc": 13.61,
-   "direnc_yuzde": 0.1,
+   "direnc_yuzde": -0.8,
    "destek": 10.31,
-   "destek_yuzde": -24.1,
+   "destek_yuzde": -24.9,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -32777,7 +32776,20 @@
      "geri_dondu": false
     }
    ],
-   "bekleyen": []
+   "bekleyen": [
+    {
+     "ayar": "ikisi",
+     "tur": "direnc",
+     "tarih": "2026-12-30",
+     "kapanis": 13.72,
+     "seviye": 13.61,
+     "cizgi_bas": "2026-08-24",
+     "cizgi_bit": "2026-09-10",
+     "onay": 1,
+     "gerekli": 2,
+     "canli": true
+    }
+   ]
   },
   {
    "hisse": "ALVES",
@@ -32897,9 +32909,9 @@
   {
    "hisse": "ANELE",
    "son_tarih": "2026-12-30",
-   "kapanis": 11.25,
+   "kapanis": 11.11,
    "direnc": 10.61,
-   "direnc_yuzde": -5.7,
+   "direnc_yuzde": -4.5,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -33053,7 +33065,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 11.25,
+     "kapanis": 11.11,
      "seviye": 10.61,
      "cizgi_bas": "2026-09-09",
      "cizgi_bit": "2026-12-22",
@@ -33321,9 +33333,9 @@
   {
    "hisse": "ANHYT",
    "son_tarih": "2026-12-30",
-   "kapanis": 83.4,
+   "kapanis": 83.65,
    "direnc": 87.96,
-   "direnc_yuzde": 5.5,
+   "direnc_yuzde": 5.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -33579,9 +33591,9 @@
   {
    "hisse": "ANSGR",
    "son_tarih": "2026-12-30",
-   "kapanis": 22.96,
+   "kapanis": 23.02,
    "direnc": 27.17,
-   "direnc_yuzde": 18.3,
+   "direnc_yuzde": 18.0,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -33920,9 +33932,9 @@
   {
    "hisse": "ARASE",
    "son_tarih": "2026-12-30",
-   "kapanis": 46.3,
+   "kapanis": 46.72,
    "direnc": 53.8,
-   "direnc_yuzde": 16.2,
+   "direnc_yuzde": 15.2,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -34142,9 +34154,9 @@
   {
    "hisse": "ARCLK",
    "son_tarih": "2026-12-30",
-   "kapanis": 57.9,
+   "kapanis": 57.5,
    "direnc": 57.29,
-   "direnc_yuzde": -1.1,
+   "direnc_yuzde": -0.4,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -34277,22 +34289,10 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 57.9,
+     "kapanis": 57.5,
      "seviye": 57.29,
      "cizgi_bas": "2026-10-21",
      "cizgi_bit": "2026-11-10",
-     "onay": 1,
-     "gerekli": 2,
-     "canli": true
-    },
-    {
-     "ayar": "esnek",
-     "tur": "direnc",
-     "tarih": "2026-12-30",
-     "kapanis": 57.9,
-     "seviye": 57.55,
-     "cizgi_bas": "2026-09-09",
-     "cizgi_bit": "2026-12-02",
      "onay": 1,
      "gerekli": 2,
      "canli": true
@@ -34302,11 +34302,11 @@
   {
    "hisse": "ARDYZ",
    "son_tarih": "2026-12-30",
-   "kapanis": 51.7,
+   "kapanis": 51.65,
    "direnc": 48.15,
-   "direnc_yuzde": -6.9,
+   "direnc_yuzde": -6.8,
    "destek": 40.54,
-   "destek_yuzde": -21.6,
+   "destek_yuzde": -21.5,
    "direncler": [
     {
      "ayar": "ikisi",
@@ -34596,7 +34596,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 51.7,
+     "kapanis": 51.65,
      "seviye": 48.15,
      "cizgi_bas": "2026-10-05",
      "cizgi_bit": "2026-11-09",
@@ -34609,9 +34609,9 @@
   {
    "hisse": "ARENA",
    "son_tarih": "2026-12-30",
-   "kapanis": 10.18,
+   "kapanis": 10.21,
    "direnc": 9.71,
-   "direnc_yuzde": -4.6,
+   "direnc_yuzde": -4.9,
    "destek": null,
    "destek_yuzde": null,
    "direncler": [
@@ -34757,7 +34757,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 10.18,
+     "kapanis": 10.21,
      "seviye": 9.89,
      "cizgi_bas": "2026-08-31",
      "cizgi_bit": "2026-12-03",
@@ -34769,7 +34769,7 @@
      "ayar": "ikisi",
      "tur": "direnc",
      "tarih": "2026-12-30",
-     "kapanis": 10.18,
+     "kapanis": 10.21,
      "seviye": 9.71,
      "cizgi_bas": "2026-12-03",
      "cizgi_bit": "2026-12-18",
